@@ -1,0 +1,2 @@
+# Verification compares exact bytes, including newlines in CSV and JSON.
+* -text

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; script-src 'self' file:; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Decision review · Right Yesterday</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="room.css"></head>
+<body><header><div class="wrap"><strong>Right Yesterday</strong><nav aria-label="Evidence"><a href="read.html">Reading exercise</a><a href="walk.html">Walkthrough</a><a href="policy-review.html">Finish test</a><a href="watch.html">Film</a></nav></div></header>
+<main class="wrap">
+<div class="mast"><div><small>Procurement &nbsp; / &nbsp; Review a recorded decision</small><h1>Was the buyer wrong?</h1></div><div class="count">9 histories · 2 finish sets<br>17 orders · 3 review dates</div></div>
+<p class="lead">The order stays on day 2. Change the review date to see what the buyer could know, which papers mattered and what to do next.</p>
+<section class="controls" aria-label="Choose a recorded review">
+<label>Approval history<select id="history"></select></label>
+<label>Finish set<select id="panel"><option value="0">Original</option><option value="1">Three finishes changed</option></select></label>
+<label>Order<select id="order"></select></label>
+<fieldset><legend>Review at end of day</legend><div class="days"><button data-day="2">2</button><button data-day="3">3</button><button data-day="4" aria-pressed="true">4</button></div></fieldset>
+</section>
+<noscript>JavaScript is required. Open the static <a href="policy-review.html">finish test</a> instead.</noscript>
+<div id="summary" class="sr" aria-live="polite"></div>
+<div id="case"></div>
+<section id="logs"></section>
+<div id="actions"></div>
+<footer><p>Recorded deterministic clients on Meko Local and a separate PostgreSQL service. Each view reads synthetic records from this folder. No new service call or order is sent.</p><p><a href="policy-runs.ndjson">Source runs</a> · <a href="policy-grid.csv">All 918 checks</a> · <a href="policy-sequence.csv">Call sequence</a> · <a href="operations.md">Separate five-role experiment</a></p></footer>
+</main>
+<script src="room-data.js"></script><script src="room-model.js"></script><script src="room.js"></script></body></html>

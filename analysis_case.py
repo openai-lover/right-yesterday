@@ -3,6 +3,9 @@ from pipeline import decisions,fixture
 from pathlib import Path
 import json,sys,time
 def validate(d):
+    # The worksheet has a strict three-field contract.
+    if type(d) is not dict or set(d)!={'when','applies','kind'}:
+        raise ValueError('Choose one arrival day, one effective day and one variant.')
     if any(type(d.get(k))!=int or d[k] not in [1,2,3,4] for k in ['when','applies']):raise ValueError('Use days 1 to 4.')
     if d.get('kind') not in ['Installation','Display','Missing','Conflict']:raise ValueError('Unsupported variant.')
     return {k:d[k] for k in ['when','applies','kind']}

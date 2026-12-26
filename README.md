@@ -1,5 +1,13 @@
 # Right Yesterday
 
+[Try the two-minute case](https://openai-lover.github.io/right-yesterday/read.html) · [Explore the evidence](https://openai-lover.github.io/right-yesterday/room.html) · [Watch the 2:13 walkthrough](https://openai-lover.github.io/right-yesterday/watch.html)
+
+A buyer keeps an order for 28 silver handles. A later reviewer blocks it. Reconstruct what each person could know without overwriting the first decision.
+
+**First visit:** try the case before watching the film. To skip the timer, open the evidence room. Select an approval history, finish set, order and review date. Follow the recorded message to its source, then export an audit of that decision.
+
+**Offline:** extract the full ZIP. Open `read.html`, `room.html` or `watch.html` directly. The player includes English captions, six chapter links and a searchable transcript. No sign-in or database is required to inspect recorded results. Running the original experiment requires the separate setup below.
+
 ## Start with a single decision
 
 Open [read.html](read.html) in a browser. Choose a file and explain the buyer’s decision to the next reviewer. You have two minutes to pair documents with their specific roles and write a note. The displayed decision and the reasons in the record are part of the task.
@@ -8,7 +16,26 @@ The note locks before you can compare your reasoning and try the optional untime
 
 [Reading protocol](reader-method.md) · [Original message references](reader-origins.txt) · [Role and timing checks](reader-controls.txt) · [Browser checks](reader-browser.txt) · [Input and date checks](reader-negative.txt)
 
-You can verify the stored reading data locally with Python 3.12 and optionally Node 22 or newer.
+### Explore without a timer
+
+After extracting the folder, open [the review desk](room.html) locally. Try order 09. Compare days 2 and 4 without changing the purchase date. Toggle the finish set, choose a different approval history, then expand the call sequence. The eight steps trace one decision within a longer recorded run. Timestamps and identifiers come from the archived clients. Stage names are reconstructed from their call order. The separate restart trial appears only where the inputs match. Exploring before the timed exercise counts as practice in the same browser tab when session storage is available.
+
+The desk indexes 918 dated positions across 18 controlled histories and 17 orders. There are 322 decision messages. Many positions reuse a decision. These are repeated synthetic scenarios. The exercise's two-minute limit is a design target with no measured human completion rate.
+
+### Check the evidence offline
+
+Keep the folder intact. From that folder, use Python 3.12 with assertions enabled and Node 22 or newer. No package installation or database connection is needed. The first command runs eight checks covering the exercise, the two-panel experiment, the new decision index and sample exports. For the second command, substitute the path of a JSON file saved with the review desk.
+
+~~~sh
+python -B verify-release.py
+node audit-file.js "my-review.json"
+~~~
+
+The comparison checks the parsed fields against this revision and the byte digests of four source files. It cannot authenticate the author, the time of a review or the archive itself. Keep the original line endings. Earlier browser reports in this folder describe the versions used in those experiments.
+
+If you prefer a local web server, run **python -B serve.py --open**. The root opens the reading exercise. Use **/room.html** for untimed review or **/index.html** for the original worksheet at the same address. Stop the server with Ctrl+C. Static copies support reading and exports. The worksheet’s optional simulation requires the loopback server.
+
+To check just the original reading data, run the following subset.
 
 ~~~sh
 python -B reader-ledger.py
@@ -176,7 +203,7 @@ python -B meko_local.py test
 python -B serve.py --open
 ```
 
-The server listens on a temporary loopback port. Close it with Ctrl+C. Windows reviewers can run Run.cmd. The What if control launches a fresh Python worker for each counterfactual. Change the receipt day, effective day or approval contents. The viewer labels the result as a local simulation and disables the Meko archive control until another recorded scenario is selected. The server has no operation that sends a notification or starts Meko.
+The server listens on a temporary loopback port. Close it with Ctrl+C. Windows reviewers can run Run.cmd. Open /index.html at the displayed address. The What if control validates three fields and runs a local calculation in the server process. Change the receipt day, effective day or approval contents. The viewer labels the result as a local simulation and disables the Meko archive control until another recorded scenario is selected. The server has no operation that sends a notification or starts Meko.
 
 The independent boundary suite checks 459 order outcomes, 192 combinations of the changed approval and nine altered evidence bundles. The local SQLite suite restarts processes and changes input ordering. The MCP fixture tests protocol failures. These are separate from the Linux service run.
 

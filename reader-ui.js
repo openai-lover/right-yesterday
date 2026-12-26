@@ -122,6 +122,10 @@
  }
  function feedback(r){
    const match=timing.agree(u.selection,r.expected)
+   const link=$('matching')
+   link.href='room.html#history='+r.case+'&panel=0&order=09&day=4'
+   link.hidden=false
+   link.textContent='Follow file '+r.letter+' in the later experiment ↗'
    const proof=r.days.map(d=>'<details class="proof"><summary>Day '+d.row.cutoff+' · '+esc(d.row.computed)+' · '+esc(d.row.decision)+'</summary><h3>'+esc(d.turn.value.reason)+'</h3><p>'+esc(d.turn.value.rejected)+'</p><p>'+esc(d.turn.value.next)+'</p><p>File '+r.letter+' · Meko message <code>'+esc(d.turn.id)+'</code> · SQL check <b>'+esc(d.row.computed)+'</b></p><pre>'+pretty(d)+'</pre></details>').join('')
    const pair=r.prompts.map((p,i)=>'<li>'+esc(p)+'<br><code>'+esc(r.expected[i])+'</code></li>').join('')
    const headline=u.ended==='expired'?'Time expired. The selections are for review only.':(match?'Both document roles match.':'Recheck the roles below.')
@@ -131,7 +135,7 @@
  }
  function end(){
    clearInterval(interval)
-   u=timing.report(active)
+   u=timing.report(active);$('matching').hidden=true
    const locked=u, rec=active.record
    const picks=rec.prompts.map((p,i)=>'<li>'+esc(p)+'<br><code>'+esc(u.selection[i]||'Not selected')+'</code></li>').join('')
    const heading=u.ended==='expired'?'Time elapsed. Your note is locked.':'Your handoff is locked.'
@@ -146,6 +150,11 @@
    }
  }
  $('note').oninput=()=>{if(!time())return; if(!timing.write(active,$('note').value))$('note').value=active.explanation;sync()}
+ $('untimed').onclick=()=>{
+   seen=true
+   try{sessionStorage.setItem(key,'1')}catch{storage=false}
+   $('first').checked=false;$('firstLabel').hidden=true
+ }
  $('finish').onclick=()=>{if(time()&&timing.finish(active))end()}
  for(const b of $('openers').querySelectorAll('button'))b.onclick=()=>begin(b.dataset.file)
  $('save').onclick=()=>{

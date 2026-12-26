@@ -10,11 +10,12 @@
 <section class="cover">
 <div><div class="label">The two-minute handoff</div>
 <h1>Tell the next buyer<br>why it happened.</h1>
-<p class="lede">Look at one order, its approval papers and the decision trail. Match two documents to their roles in the last review. Leave a short note in your own words.</p><p class="muted">Each file is a different history for the same synthetic order. Start with just one. The clock starts when you open it. After the note locks, you may try an untimed exercise.</p></div>
+<p class="lede">Look at one order, its approval papers and the decision trail. Match two documents to their roles in the last review. Leave a short note in your own words.</p><p class="muted">Start with one synthetic history. Your two minutes begin when you open A, B or C. You can review the evidence after the clock stops.</p></div>
 <aside class="folder"><div class="label">Procurement &nbsp; / &nbsp; B East</div>
 <div class="samples" aria-hidden="true"><span></span><span></span></div>
 <small>ORDER 09 &nbsp; · &nbsp; DRAWING R2</small><h2>Which records matter?</h2>
 <p>Evidence is local. Nothing is sent. Please leave out names and personal details.</p></aside></section>
+<aside class="free"><a id="untimed" href="room.html">Explore without a timer ↗</a><span>See one recorded decision at a time, trace its source and download an audit. Use this route for practice or after the timed exercise.</span></aside>
 <section class="launch"><div><h2>Choose one case</h2><p id="privacy" class="muted">If you were assigned a letter, use that file. Otherwise choose any one.</p>
 <label id="firstLabel"><input id="first" type="checkbox" autocomplete="off"> I have not seen the project, film or examples before.</label>
 <p class="small">Unchecked means practice. Switching tabs does not pause time. Reloading discards your note and counts as a previous start in this tab.</p></div>
@@ -27,15 +28,15 @@
 <aside class="ticket"><div class="label">The purchase stays on day 2</div><div id="facts"></div></aside>
 <div class="ledger">
 <div id="timeline"></div>
-<section class="inbox"><h3>Approval inbox</h3><p><span id="question"></span> Open a document to assign it a role.</p><div id="papers"></div></section>
+<section class="inbox"><h3>Approval inbox</h3><p><span id="question"></span> Open a document to assign it a role. Check the order number and both dates.</p><div id="papers"></div></section>
 </div>
 <aside class="pad"><div id="roles" aria-live="polite"></div>
 <h3>Your handoff note</h3><label for="note">Why did the reviewer reach this decision? Explain which dates matter and why another action would be wrong.</label>
 <textarea rows="5" id="note" maxlength="520" autocomplete="off" spellcheck="false" placeholder="For the next buyer…" aria-describedby="count"></textarea>
 <div id="count" class="small"></div><p id="picked" aria-live="polite"></p>
 <button id="finish" disabled>Finish and check</button><p class="small" id="feedback">Assign both roles and write a note to finish.</p></aside></div></section>
-<section id="result" hidden><div id="report"></div><section id="lab" hidden></section><div class="end"><button id="save">Save a local JSON copy</button><button class="ghost" id="again">Choose a practice file</button><a href="walk.html">See the guided case</a></div>
-<p class="small">A download includes your words, selected evidence, elapsed time and which notes you opened. It has no name or contact field. Nothing is uploaded. Your practice choices stay out of the report. Changing files discards this copy.</p></section>
+<section id="result" hidden><div id="report"></div><section id="lab" hidden></section><div class="end"><a id="matching" href="room.html" hidden>Trace this same order ↗</a><button id="save">Save a local JSON copy</button><button class="ghost" id="again">Choose a practice file</button><a href="walk.html">See the guided case</a></div>
+<p class="small">A download includes your words, selected evidence, elapsed time and which notes you opened. It has no name or contact field. Nothing is uploaded. Your practice choices stay out of the report. The trace link opens a separate review of identical input. Save your note before leaving. Changing files discards this copy.</p></section>
 <div id="notice" role="status" aria-live="polite"></div>
 </main>
 <footer><div class="bar"><span>Saved Meko Local messages &nbsp; / &nbsp; Separate PostgreSQL checks</span><span>Offline &nbsp; · &nbsp; No orders sent</span></div></footer>
