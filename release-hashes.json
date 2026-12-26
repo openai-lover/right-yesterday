@@ -1,0 +1,34 @@
+[
+  {
+    "sha256": "bf1f4e1f6b755ce4da092cfb0abe4ff997d3e72083f8232b6eaa1e20b1ad792c",
+    "bytes": 15677940,
+    "path": "pool/main/p/postgresql-16/postgresql-16_16.16-0ubuntu0.24.04.1_amd64.deb",
+    "version": "16.16-0ubuntu0.24.04.1",
+    "name": "postgresql-16",
+    "suite": "noble-updates"
+  },
+  {
+    "sha256": "035f46ef7c74e717ee1136f6483640ddd7295b516086d5c1df9bf5f840044587",
+    "bytes": 1303328,
+    "path": "pool/main/p/postgresql-16/postgresql-client-16_16.16-0ubuntu0.24.04.1_amd64.deb",
+    "version": "16.16-0ubuntu0.24.04.1",
+    "name": "postgresql-client-16",
+    "suite": "noble-updates"
+  },
+  {
+    "sha256": "d6277585db71a9e280b94129cd391df0f983c2dbc970da7c845e8f81e4cd6fe3",
+    "bytes": 154610,
+    "path": "pool/main/p/postgresql-16/libpq5_16.16-0ubuntu0.24.04.1_amd64.deb",
+    "version": "16.16-0ubuntu0.24.04.1",
+    "name": "libpq5",
+    "suite": "noble-updates"
+  },
+  {
+    "sha256": "e716daf96ea2526cab92e5cc4708739d5f2f4b89fb76782dfda7f49283eeeb40",
+    "bytes": 167806,
+    "path": "pool/main/libx/libxslt/libxslt1.1_1.1.39-0exp1ubuntu0.24.04.3_amd64.deb",
+    "version": "1.1.39-0exp1ubuntu0.24.04.3",
+    "name": "libxslt1.1",
+    "suite": "noble-updates"
+  }
+]

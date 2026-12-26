@@ -1,0 +1,4 @@
+PASS strict endpoint, unlinked cloud gate, three response shapes, four failure envelopes
+PASS stored fifth assessment before timeout, reconnected the same conversation, replayed five turns without duplicates
+PASS 3 roles, 3 immutable artifacts, 20 unique turns, 18 reviews, 14 eligible mock actions, zero duplicates
+PASS missing artifact, truncated payload and inconsistent procurement decision rejected

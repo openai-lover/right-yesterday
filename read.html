@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; script-src 'self' file:; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Order 09 · Right Yesterday</title><link rel="icon" href="data:,"><link rel="stylesheet" href="reader.css">
+</head><body>
+<header><div class="bar"><div class="brand"><i aria-hidden="true"></i>Right Yesterday</div><div class="tag" id="where">Reading room &nbsp; / &nbsp; 09</div></div></header>
+<main>
+<div id="intro">
+<section class="cover">
+<div><div class="label">The two-minute handoff</div>
+<h1>Tell the next buyer<br>why it happened.</h1>
+<p class="lede">Look at one order, its approval papers and the decision trail. Match two documents to their roles in the last review. Leave a short note in your own words.</p><p class="muted">Each file is a different history for the same synthetic order. Start with just one. The clock starts when you open it. After the note locks, you may try an untimed exercise.</p></div>
+<aside class="folder"><div class="label">Procurement &nbsp; / &nbsp; B East</div>
+<div class="samples" aria-hidden="true"><span></span><span></span></div>
+<small>ORDER 09 &nbsp; · &nbsp; DRAWING R2</small><h2>Which records matter?</h2>
+<p>Evidence is local. Nothing is sent. Please leave out names and personal details.</p></aside></section>
+<section class="launch"><div><h2>Choose one case</h2><p id="privacy" class="muted">If you were assigned a letter, use that file. Otherwise choose any one.</p>
+<label id="firstLabel"><input id="first" type="checkbox" autocomplete="off"> I have not seen the project, film or examples before.</label>
+<p class="small">Unchecked means practice. Switching tabs does not pause time. Reloading discards your note and counts as a previous start in this tab.</p></div>
+<div><div class="buttons" id="openers"><button data-file="A">Open A</button><button data-file="B">Open B</button><button data-file="C">Open C</button></div><p class="small" id="hint">Two minutes &nbsp; · &nbsp; Optional local download after review</p></div></section>
+<noscript>This local walkthrough requires JavaScript.</noscript></div>
+<section id="reading" hidden>
+<div class="strip"><div><div class="label" id="readingMode"></div><h2 id="verdict" tabindex="-1"></h2></div>
+<div class="timer" role="timer" aria-label="Time remaining" id="clock">2:00</div></div>
+<div class="cols">
+<aside class="ticket"><div class="label">The purchase stays on day 2</div><div id="facts"></div></aside>
+<div class="ledger">
+<div id="timeline"></div>
+<section class="inbox"><h3>Approval inbox</h3><p><span id="question"></span> Open a document to assign it a role.</p><div id="papers"></div></section>
+</div>
+<aside class="pad"><div id="roles" aria-live="polite"></div>
+<h3>Your handoff note</h3><label for="note">Why did the reviewer reach this decision? Explain which dates matter and why another action would be wrong.</label>
+<textarea rows="5" id="note" maxlength="520" autocomplete="off" spellcheck="false" placeholder="For the next buyer…" aria-describedby="count"></textarea>
+<div id="count" class="small"></div><p id="picked" aria-live="polite"></p>
+<button id="finish" disabled>Finish and check</button><p class="small" id="feedback">Assign both roles and write a note to finish.</p></aside></div></section>
+<section id="result" hidden><div id="report"></div><section id="lab" hidden></section><div class="end"><button id="save">Save a local JSON copy</button><button class="ghost" id="again">Choose a practice file</button><a href="walk.html">See the guided case</a></div>
+<p class="small">A download includes your words, selected evidence, elapsed time and which notes you opened. It has no name or contact field. Nothing is uploaded. Your practice choices stay out of the report. Changing files discards this copy.</p></section>
+<div id="notice" role="status" aria-live="polite"></div>
+</main>
+<footer><div class="bar"><span>Saved Meko Local messages &nbsp; / &nbsp; Separate PostgreSQL checks</span><span>Offline &nbsp; · &nbsp; No orders sent</span></div></footer>
+<script src="reader-records.js"></script><script src="reader-core.js"></script><script src="reader-ui.js"></script></body></html>
+

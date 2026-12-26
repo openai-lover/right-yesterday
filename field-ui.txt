@@ -1,0 +1,7 @@
+PASS file 1440px · 468 views · 1006 source opens · no horizontal overflow.
+PASS file 390px · 468 views · 1006 source opens · no horizontal overflow.
+PASS file · 9 rotated route/method cases, unanswered items, expired timer after reload, recorded opens and retained tab. Scripted interface checks only, no human readers.
+PASS loopback 1440px · 468 views · 1006 source opens · no horizontal overflow.
+PASS loopback 390px · 468 views · 1006 source opens · no horizontal overflow.
+PASS loopback · 9 rotated route/method cases, unanswered items, expired timer after reload, recorded opens and retained tab. Scripted interface checks only, no human readers.
+PASS no unhandled page errors or failed assets. No external service was used.

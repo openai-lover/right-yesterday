@@ -1,0 +1,58 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+One buyer can be right on both days. What changed after the purchase?
+
+00:00:05.000 --> 00:00:12.000
+This saved reminder was true when the 28 silver handles were ordered on Day 2.
+
+00:00:12.000 --> 00:00:19.000
+The assessor retrieves the old reminder and opens the original evidence. The date of the evidence still matters.
+
+00:00:19.000 --> 00:00:26.000
+The purchase date stays fixed at Day 2. R2 exempts display samples, so the first decision stands.
+
+00:00:26.000 --> 00:00:32.000
+The rule depends on intended use. A change from display to installation would change the result.
+
+00:00:32.000 --> 00:00:39.000
+In the standard history, I2 arrives on Day 3 but covers Day 2. The buyer must hold order 09.
+
+00:00:39.000 --> 00:00:46.000
+In a separate history, only the cover arrived. Day 3 cannot use a signature that appears tomorrow.
+
+00:00:46.000 --> 00:00:52.000
+Both records are effective on Day 2 and received on Day 3. One contains signed evidence.
+
+00:00:52.000 --> 00:00:59.000
+The original Day 3 review remains intact. Only the new cutoff can use the recovered page.
+
+00:00:59.000 --> 00:01:06.000
+PostgreSQL recomputed these three decisions. Each matches its saved Meko message.
+
+00:01:06.000 --> 00:01:14.000
+The buyer replaces the old reminder only after the evidence check. Both texts are written examples.
+
+00:01:14.000 --> 00:01:20.000
+The corrected text moves into shared knowledge. It points readers back to signed evidence.
+
+00:01:20.000 --> 00:01:27.000
+After Meko restarts, the old memory returns no match. The shared search finds one corrected lesson.
+
+00:01:27.000 --> 00:01:33.000
+The new client reopens the same artifact. The source identifier matches the assessor’s copy.
+
+00:01:33.000 --> 00:01:41.000
+Choose Keep, Verify or Hold for the 28 silver handles. This automated demo changes no saved decision.
+
+00:01:41.000 --> 00:01:48.000
+Installation requires bronze. Ask for a substitute and keep the earlier display decision in the audit trail.
+
+00:01:48.000 --> 00:01:55.000
+The next reader saves a checkpoint. A separate role reads that exact artifact and acknowledges receipt.
+
+00:01:55.000 --> 00:02:03.000
+Two writers competed for the remaining queue. Only one added notices. The queue was never dispatched.
+
+00:02:03.000 --> 00:02:13.000
+The signed installation order requires bronze. Hold the silver handles and retain both decisions.

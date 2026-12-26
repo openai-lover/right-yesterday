@@ -1,0 +1,4 @@
+PASS 459 order decisions against manually stated expected outcomes for 27 cutoffs.
+PASS 192 day, effective date, receipt date and approval combinations for order 09.
+PASS no approvals means Verify. No permission to act.
+PASS 9 modified evidence bundles rejected before output. No writes.

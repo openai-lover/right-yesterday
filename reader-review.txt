@@ -1,0 +1,4 @@
+PASS 1440 px. First reading link visible, answer sections closed initially, original video and revision evidence visible on request.
+PASS 768 px. First reading link visible, answer sections closed initially, original video and revision evidence visible on request.
+PASS 390 px. First reading link visible, answer sections closed initially, original video and revision evidence visible on request.
+PASS 320 px. First reading link visible, answer sections closed initially, original video and revision evidence visible on request.

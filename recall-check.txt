@@ -1,0 +1,7 @@
+PASS Install memory rank 1 shared rank 1 decision Hold
+PASS Missing memory rank 1 shared rank 1 decision Verify
+PASS Conflict memory rank 1 shared rank 1 decision Verify
+PASS Future memory rank 1 shared rank 1 decision Keep
+PASS Display memory rank 1 shared rank 1 decision Keep
+First-rank hits 5 of 5 before promotion, 5 of 5 after server restart.
+Median measured MCP knowledge search 46.0 ms. Five authored questions only. No user speed comparison.

@@ -1,0 +1,11 @@
+PASS 0 Standard 18 trace decisions, 2 concurrent readers / 1 final acknowledgment, invalid action blocked
+PASS 1 Missing attachment 18 trace decisions, 2 concurrent readers / 1 final acknowledgment, invalid action blocked
+PASS 2 Conflicting approvals 18 trace decisions, 2 concurrent readers / 1 final acknowledgment, invalid action blocked
+PASS 3 Different order 17 trace decisions, 2 concurrent readers / 1 final acknowledgment, invalid action blocked
+PASS 4 Resent twice 18 trace decisions, 2 concurrent readers / 1 final acknowledgment, invalid action blocked
+PASS 5 Late older approval 18 trace decisions, 2 concurrent readers / 1 final acknowledgment, invalid action blocked
+PASS 6 Future effect 17 trace decisions, 2 concurrent readers / 1 final acknowledgment, invalid action blocked
+PASS 7 Recovered on day 4 19 trace decisions, 2 concurrent readers / 1 final acknowledgment, invalid action blocked
+PASS 8 Same ID, opposite claims 18 trace decisions, 2 concurrent readers / 1 final acknowledgment, invalid action blocked
+PASS 161 decision versions, 9 server restarts, 18 concurrent workers, 9 repeat reads, 9 invalid receipts blocked, 5 changed records rejected.
+PASS 0 external dispatches. Reusing an opaque label requires the original private Meko context.

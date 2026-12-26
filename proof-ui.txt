@@ -1,0 +1,6 @@
+PASS local page 1440 pixels, 36 stage views, complete records, no horizontal overflow.
+PASS local page 390 pixels, 36 stage views, complete records, no horizontal overflow.
+PASS independent what-if run disables the recorded restart button.
+PASS loopback 1440 pixels, 36 stage views, complete records, no horizontal overflow.
+PASS loopback 390 pixels, 36 stage views, complete records, no horizontal overflow.
+PASS no unhandled page errors.

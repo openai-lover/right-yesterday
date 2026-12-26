@@ -1,0 +1,344 @@
+{
+  "scope": "Interactive replay of saved Meko Local and PostgreSQL results from synthetic orders. The next-reader answer in this recording was chosen programmatically, with no human performance claim.",
+  "fps": 24,
+  "frames": 3192,
+  "seconds": 133,
+  "view": [
+    1600,
+    1080
+  ],
+  "method": "Browser interactions on the packaged local walk.html with scripted clicks. Markers indicate measured target coordinates. Time is edited for reading. Processing times are not inferred from this video.",
+  "scenes": [
+    {
+      "start": 0,
+      "frames": 120,
+      "first": 0,
+      "last": 119,
+      "title": "Order 09 · Silver handles",
+      "chapter": "01    THE ORDER",
+      "caption": "One buyer can be right on both days. What changed after the purchase?",
+      "actions": [
+        {
+          "frame": 120,
+          "action": "#next",
+          "x": 1515.73203125,
+          "y": 959.086875
+        }
+      ]
+    },
+    {
+      "start": 5,
+      "frames": 168,
+      "first": 120,
+      "last": 287,
+      "title": "What did the buyer remember?",
+      "chapter": "01    THE ORDER",
+      "caption": "This saved reminder was true when the 28 silver handles were ordered on Day 2.",
+      "actions": [
+        {
+          "frame": 288,
+          "action": "#next",
+          "x": 1527.7021875,
+          "y": 959.086875
+        }
+      ]
+    },
+    {
+      "start": 12,
+      "frames": 168,
+      "first": 288,
+      "last": 455,
+      "title": "One match is a clue.",
+      "chapter": "01    THE ORDER",
+      "caption": "The assessor retrieves the old reminder and opens the original evidence. The date of the evidence still matters.",
+      "actions": [
+        {
+          "frame": 456,
+          "action": "#next",
+          "x": 1516.67046875,
+          "y": 959.086875
+        }
+      ]
+    },
+    {
+      "start": 19,
+      "frames": 168,
+      "first": 456,
+      "last": 623,
+      "title": "D1 approved a display sample.",
+      "chapter": "01    THE ORDER",
+      "caption": "The purchase date stays fixed at Day 2. R2 exempts display samples, so the first decision stands.",
+      "actions": [
+        {
+          "frame": 624,
+          "action": "#next",
+          "x": 1517.99484375,
+          "y": 959.086875
+        }
+      ]
+    },
+    {
+      "start": 26,
+      "frames": 144,
+      "first": 624,
+      "last": 767,
+      "title": "The drawing never changed.",
+      "chapter": "01    THE ORDER",
+      "caption": "The rule depends on intended use. A change from display to installation would change the result.",
+      "actions": [
+        {
+          "frame": 768,
+          "action": "#next",
+          "x": 1516.534375,
+          "y": 959.086875
+        }
+      ]
+    },
+    {
+      "start": 32,
+      "frames": 168,
+      "first": 768,
+      "last": 935,
+      "title": "Day 3 with a signed approval.",
+      "chapter": "02    TWO EVIDENCE HISTORIES",
+      "caption": "In the standard history, I2 arrives on Day 3 but covers Day 2. The buyer must hold order 09.",
+      "actions": [
+        {
+          "frame": 936,
+          "action": "#next",
+          "x": 1511.05203125,
+          "y": 959.086875
+        }
+      ]
+    },
+    {
+      "start": 39,
+      "frames": 168,
+      "first": 936,
+      "last": 1103,
+      "title": "Same date. Missing attachment.",
+      "chapter": "02    TWO EVIDENCE HISTORIES",
+      "caption": "In a separate history, only the cover arrived. Day 3 cannot use a signature that appears tomorrow.",
+      "actions": [
+        {
+          "frame": 1104,
+          "action": "#next",
+          "x": 1520.22921875,
+          "y": 959.086875
+        }
+      ]
+    },
+    {
+      "start": 46,
+      "frames": 144,
+      "first": 1104,
+      "last": 1247,
+      "title": "The missing page changes the answer.",
+      "chapter": "02    TWO EVIDENCE HISTORIES",
+      "caption": "Both records are effective on Day 2 and received on Day 3. One contains signed evidence.",
+      "actions": [
+        {
+          "frame": 1248,
+          "action": "#next",
+          "x": 1525.26875,
+          "y": 959.086875
+        }
+      ]
+    },
+    {
+      "start": 52,
+      "frames": 168,
+      "first": 1248,
+      "last": 1415,
+      "title": "Day 4 supplies the missing copy.",
+      "chapter": "02    TWO EVIDENCE HISTORIES",
+      "caption": "The original Day 3 review remains intact. Only the new cutoff can use the recovered page.",
+      "actions": [
+        {
+          "frame": 1416,
+          "action": "#next",
+          "x": 1517.0178125,
+          "y": 959.086875
+        }
+      ]
+    },
+    {
+      "start": 59,
+      "frames": 168,
+      "first": 1416,
+      "last": 1583,
+      "title": "Can the team trust the new advice?",
+      "chapter": "03    CORRECT THE MEMORY",
+      "caption": "PostgreSQL recomputed these three decisions. Each matches its saved Meko message.",
+      "actions": [
+        {
+          "frame": 1584,
+          "action": "#next",
+          "x": 1513.3717187500001,
+          "y": 959.086875
+        }
+      ]
+    },
+    {
+      "start": 66,
+      "frames": 192,
+      "first": 1584,
+      "last": 1775,
+      "title": "Repair the same memory.",
+      "chapter": "03    CORRECT THE MEMORY",
+      "caption": "The buyer replaces the old reminder only after the evidence check. Both texts are written examples.",
+      "actions": [
+        {
+          "frame": 1776,
+          "action": "#next",
+          "x": 1509.0634375,
+          "y": 959.086875
+        }
+      ]
+    },
+    {
+      "start": 74,
+      "frames": 144,
+      "first": 1776,
+      "last": 1919,
+      "title": "Share the rule, keep the sources.",
+      "chapter": "03    CORRECT THE MEMORY",
+      "caption": "The corrected text moves into shared knowledge. It points readers back to signed evidence.",
+      "actions": [
+        {
+          "frame": 1920,
+          "action": "#next",
+          "x": 1516.16875,
+          "y": 959.086875
+        }
+      ]
+    },
+    {
+      "start": 80,
+      "frames": 168,
+      "first": 1920,
+      "last": 2087,
+      "title": "A new reader looks for order 09.",
+      "chapter": "04    AFTER RESTART",
+      "caption": "After Meko restarts, the old memory returns no match. The shared search finds one corrected lesson.",
+      "actions": [
+        {
+          "frame": 2088,
+          "action": "#next",
+          "x": 1520.7146875,
+          "y": 959.086875
+        }
+      ]
+    },
+    {
+      "start": 87,
+      "frames": 144,
+      "first": 2088,
+      "last": 2231,
+      "title": "The lesson is a lead. Check the page.",
+      "chapter": "04    AFTER RESTART",
+      "caption": "The new client reopens the same artifact. The source identifier matches the assessor’s copy.",
+      "actions": [
+        {
+          "frame": 2232,
+          "action": "#next",
+          "x": 1518.63671875,
+          "y": 959.086875
+        }
+      ]
+    },
+    {
+      "start": 93,
+      "frames": 192,
+      "first": 2232,
+      "last": 2423,
+      "title": "What should happen to order 09?",
+      "chapter": "05    NEXT READER  /  YOUR DECISION",
+      "caption": "Choose Keep, Verify or Hold for the 28 silver handles. This automated demo changes no saved decision.",
+      "actions": [
+        {
+          "frame": 2328,
+          "action": "[data-pick=Hold]",
+          "x": 386.3809375,
+          "y": 686.118125
+        },
+        {
+          "frame": 2424,
+          "action": "#next",
+          "x": 1518.3421875,
+          "y": 959.086875
+        }
+      ]
+    },
+    {
+      "start": 101,
+      "frames": 168,
+      "first": 2424,
+      "last": 2591,
+      "title": "The next buyer can explain the hold.",
+      "chapter": "05    NEXT READER  /  YOUR DECISION",
+      "caption": "Installation requires bronze. Ask for a substitute and keep the earlier display decision in the audit trail.",
+      "actions": [
+        {
+          "frame": 2592,
+          "action": "#next",
+          "x": 1516.0103125,
+          "y": 959.086875
+        }
+      ]
+    },
+    {
+      "start": 108,
+      "frames": 168,
+      "first": 2592,
+      "last": 2759,
+      "title": "Quality control finds the same record.",
+      "chapter": "04    AFTER RESTART",
+      "caption": "The next reader saves a checkpoint. A separate role reads that exact artifact and acknowledges receipt.",
+      "actions": [
+        {
+          "frame": 2760,
+          "action": "#next",
+          "x": 1521.32609375,
+          "y": 959.086875
+        }
+      ]
+    },
+    {
+      "start": 115,
+      "frames": 192,
+      "first": 2760,
+      "last": 2951,
+      "title": "How many notices left the system?",
+      "chapter": "06    SEPARATE AUDIT  /  STANDARD HISTORY",
+      "caption": "Two writers competed for the remaining queue. Only one added notices. The queue was never dispatched.",
+      "actions": [
+        {
+          "frame": 2952,
+          "action": "#next",
+          "x": 1515.8071875,
+          "y": 959.086875
+        }
+      ]
+    },
+    {
+      "start": 123,
+      "frames": 240,
+      "first": 2952,
+      "last": 3191,
+      "title": "The display approval was valid.",
+      "chapter": "07    ORDER 09  /  THE SIGNED SOURCE",
+      "caption": "The signed installation order requires bronze. Hold the silver handles and retain both decisions.",
+      "actions": [
+        {
+          "frame": 3048,
+          "action": "#inspect",
+          "x": 1428.76125,
+          "y": 651.680625
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "requests": []
+}

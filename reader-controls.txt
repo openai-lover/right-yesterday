@@ -1,0 +1,3 @@
+PASS 8 mode checks and boundary clocks at 119999 ms, 120000 ms, a delayed wakeup and a backward wall clock.
+PASS 52 ordered source combinations across three files. Three file-specific keys. No file accepts the last two positions. Rejected 24 mixed-file bindings.
+PASS 63 untimed answer patterns. Three keys. Timed selections and note remain locked. No participants, scores or model calls.

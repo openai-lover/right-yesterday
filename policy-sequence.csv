@@ -1,0 +1,593 @@
+ndjson_line,panel,call_in_run,role,measured_mcp_operation,measured_microseconds,stage_by_replay,linked_message_id
+2,original,1,right-yesterday-buyer,conversation_create,3662,Open intake conversation,
+2,original,2,right-yesterday-buyer,artifact_put,1862,Save order documents,
+2,original,3,right-yesterday-buyer,artifact_get,1909,Read back saved source,
+2,original,4,right-yesterday-buyer,conversation_add_message,1921,Record source reference,
+2,original,5,right-yesterday-reviewer,conversation_create,2182,Open review conversation,
+2,original,6,right-yesterday-reviewer,artifact_get,2086,Retrieve order documents,
+2,original,7,right-yesterday-reviewer,conversation_add_message,3192,D2-PO01,2eaba711d8f8c147ff9e36e54334c28f
+2,original,8,right-yesterday-reviewer,conversation_add_message,1850,D2-PO02,6ce8d3ce02aca498f570e1cda641364d
+2,original,9,right-yesterday-reviewer,conversation_add_message,2172,D2-PO03,607b478217b3dbbf62f10fe1331a3607
+2,original,10,right-yesterday-reviewer,conversation_add_message,2917,D2-PO04,bedc1f7ebb3ecafc6e64445876b0c7ce
+2,original,11,right-yesterday-reviewer,conversation_add_message,2207,D2-PO05,f4c6efda238ddcfc26dd66754e6f25fe
+2,original,12,right-yesterday-reviewer,conversation_add_message,3813,D2-PO06,f25f0a1a63fca6c9f360a1eba8219f19
+2,original,13,right-yesterday-reviewer,conversation_add_message,4264,D2-PO07,32913ffcafcd17d68cbfb4caa924ebf9
+2,original,14,right-yesterday-reviewer,conversation_add_message,2105,D2-PO08,8d52648012b796542e223c258cc82781
+2,original,15,right-yesterday-reviewer,conversation_add_message,2292,D2-PO09,c86dc8a95cc426b983c739c83384cd46
+2,original,16,right-yesterday-reviewer,conversation_add_message,1865,D2-PO10,40b5c23ff00a69a734d57fc237f6db9a
+2,original,17,right-yesterday-reviewer,conversation_add_message,4677,D2-PO11,8a77acd555104f78422a161408b306e6
+2,original,18,right-yesterday-reviewer,conversation_add_message,1983,D2-PO12,15d58ddf0c31f4139852bb84639203a2
+2,original,19,right-yesterday-reviewer,conversation_add_message,3361,D2-PO13,d13c91fc7a043cf4e0edbb6e684b1d0e
+2,original,20,right-yesterday-reviewer,conversation_add_message,2110,D2-PO14,ce7eff8f0dd315d4e24c95c3cd8f1b06
+2,original,21,right-yesterday-reviewer,conversation_add_message,1375,D2-PO15,07cbef074d9cb5cd8151c31f1f75f4b5
+2,original,22,right-yesterday-reviewer,conversation_add_message,1422,D2-PO16,88888877e88fd3f22570743d12008c99
+2,original,23,right-yesterday-reviewer,conversation_add_message,1870,D2-PO17,698dcf506b7c91ec43382a8a70da0fb4
+2,original,24,right-yesterday-reviewer,conversation_add_message,1776,D3-PO09,9a10678a1b68637c1bfce74f1f303aee
+2,original,25,right-yesterday-reviewer,conversation_get,5636,Read all decision messages,
+2,original,26,right-yesterday-reviewer,artifact_put,2004,Save SQL comparison,
+2,original,27,right-yesterday-reviewer,artifact_get,2253,Read back comparison,
+2,original,28,right-yesterday-reviewer,conversation_add_message,1860,Record comparison reference,
+2,original,29,right-yesterday-quality,conversation_create,2044,Open quality conversation,
+2,original,30,right-yesterday-quality,artifact_get,2244,Retrieve comparison,
+2,original,31,right-yesterday-quality,artifact_get,1865,Reopen source,
+2,original,32,right-yesterday-quality,conversation_add_message,1866,Acknowledge both references,d3120409636469325b9ae28f6478cec2
+2,original,33,right-yesterday-quality,conversation_get,1494,Read back acknowledgment,
+3,original,1,right-yesterday-buyer,conversation_create,1627,Open intake conversation,
+3,original,2,right-yesterday-buyer,artifact_put,2387,Save order documents,
+3,original,3,right-yesterday-buyer,artifact_get,1699,Read back saved source,
+3,original,4,right-yesterday-buyer,conversation_add_message,6330,Record source reference,
+3,original,5,right-yesterday-reviewer,conversation_create,1806,Open review conversation,
+3,original,6,right-yesterday-reviewer,artifact_get,1815,Retrieve order documents,
+3,original,7,right-yesterday-reviewer,conversation_add_message,2215,D2-PO01,7157af1a3624cc8b59184e5ac4579f87
+3,original,8,right-yesterday-reviewer,conversation_add_message,1748,D2-PO02,177f6e739382ef69ad44867c558058e7
+3,original,9,right-yesterday-reviewer,conversation_add_message,4208,D2-PO03,1075f63bab9f02e1ed6136ceac447548
+3,original,10,right-yesterday-reviewer,conversation_add_message,2446,D2-PO04,0f12b55cba14a01e1780f28ab0d3100d
+3,original,11,right-yesterday-reviewer,conversation_add_message,1843,D2-PO05,f82ecee98b0f16c9d7f51b4b26941845
+3,original,12,right-yesterday-reviewer,conversation_add_message,1924,D2-PO06,d5416e8a2e404f4266fcc78291fb6bfa
+3,original,13,right-yesterday-reviewer,conversation_add_message,1877,D2-PO07,dbbf9f7d1fcd608fba58970d8beb6647
+3,original,14,right-yesterday-reviewer,conversation_add_message,1756,D2-PO08,36fc1654200bb411740afa7d458e3a26
+3,original,15,right-yesterday-reviewer,conversation_add_message,4125,D2-PO09,63fc2204d7654444909133cd4c1193ec
+3,original,16,right-yesterday-reviewer,conversation_add_message,4011,D2-PO10,3cb33c8d2e8676cefd8ec35ecbbc45be
+3,original,17,right-yesterday-reviewer,conversation_add_message,3237,D2-PO11,b3c60f62117ebcf0caea9a8d5c524c55
+3,original,18,right-yesterday-reviewer,conversation_add_message,2208,D2-PO12,216c276d5ac2d7b2c3878461a9d3376e
+3,original,19,right-yesterday-reviewer,conversation_add_message,1562,D2-PO13,393124d4189ceee31d1ae14f88e9dec5
+3,original,20,right-yesterday-reviewer,conversation_add_message,1704,D2-PO14,3138a49c1d07a9e8dd947b792b4e43cb
+3,original,21,right-yesterday-reviewer,conversation_add_message,2363,D2-PO15,355429b68591cca408fb6ff7a093c0fd
+3,original,22,right-yesterday-reviewer,conversation_add_message,4769,D2-PO16,ab4de60f3dac1ee8863578a3726e0d79
+3,original,23,right-yesterday-reviewer,conversation_add_message,5876,D2-PO17,2b8bc579e364fe679fe3e7bfac76824f
+3,original,24,right-yesterday-reviewer,conversation_add_message,2564,D3-PO09,9110eac0a629d4aa317d35c26c734ff3
+3,original,25,right-yesterday-reviewer,conversation_get,2647,Read all decision messages,
+3,original,26,right-yesterday-reviewer,artifact_put,2006,Save SQL comparison,
+3,original,27,right-yesterday-reviewer,artifact_get,3020,Read back comparison,
+3,original,28,right-yesterday-reviewer,conversation_add_message,2055,Record comparison reference,
+3,original,29,right-yesterday-quality,conversation_create,1516,Open quality conversation,
+3,original,30,right-yesterday-quality,artifact_get,3141,Retrieve comparison,
+3,original,31,right-yesterday-quality,artifact_get,2078,Reopen source,
+3,original,32,right-yesterday-quality,conversation_add_message,1833,Acknowledge both references,af8a5faf3577641050c2f409f0fdc0b5
+3,original,33,right-yesterday-quality,conversation_get,1813,Read back acknowledgment,
+4,original,1,right-yesterday-buyer,conversation_create,1888,Open intake conversation,
+4,original,2,right-yesterday-buyer,artifact_put,4960,Save order documents,
+4,original,3,right-yesterday-buyer,artifact_get,1995,Read back saved source,
+4,original,4,right-yesterday-buyer,conversation_add_message,1867,Record source reference,
+4,original,5,right-yesterday-reviewer,conversation_create,2217,Open review conversation,
+4,original,6,right-yesterday-reviewer,artifact_get,1533,Retrieve order documents,
+4,original,7,right-yesterday-reviewer,conversation_add_message,2806,D2-PO01,d70997b7b651957023669358badf8b32
+4,original,8,right-yesterday-reviewer,conversation_add_message,3250,D2-PO02,ce3b6c3a37db380cc21c553e86581bf9
+4,original,9,right-yesterday-reviewer,conversation_add_message,1767,D2-PO03,cfdba9b994deb060c34bc17849640917
+4,original,10,right-yesterday-reviewer,conversation_add_message,1444,D2-PO04,9e15323be02d3ee7bff7f08aac249e5e
+4,original,11,right-yesterday-reviewer,conversation_add_message,1689,D2-PO05,e750777e4cfe329df30f0f019f7c27a8
+4,original,12,right-yesterday-reviewer,conversation_add_message,4969,D2-PO06,a496f88c8958ac873ab2bdff35b5bcf1
+4,original,13,right-yesterday-reviewer,conversation_add_message,2317,D2-PO07,52645e5a638324950d9100cba6d0a87e
+4,original,14,right-yesterday-reviewer,conversation_add_message,3328,D2-PO08,4bf6311101a538c85752a7b5c23447ac
+4,original,15,right-yesterday-reviewer,conversation_add_message,2743,D2-PO09,a5057da83450d36529bc2f4b98d0f916
+4,original,16,right-yesterday-reviewer,conversation_add_message,1628,D2-PO10,6c773c1d01fef6c9bf32c870159126e8
+4,original,17,right-yesterday-reviewer,conversation_add_message,1803,D2-PO11,85c8c13dfee39cd4bc83e221de974bae
+4,original,18,right-yesterday-reviewer,conversation_add_message,27169,D2-PO12,b237690ce453738bbd4dc8ab166529fe
+4,original,19,right-yesterday-reviewer,conversation_add_message,1648,D2-PO13,a431107ff8a9d3ed598b5caf7b18964b
+4,original,20,right-yesterday-reviewer,conversation_add_message,1359,D2-PO14,5ffe221385e43b2f2818f8eae01d70f3
+4,original,21,right-yesterday-reviewer,conversation_add_message,3098,D2-PO15,2b4e2840d7339527b0049b47b4a66d7d
+4,original,22,right-yesterday-reviewer,conversation_add_message,7872,D2-PO16,bdf42eb395948495609342d318c2ddae
+4,original,23,right-yesterday-reviewer,conversation_add_message,1719,D2-PO17,602364a872774494c2c433394e40ef32
+4,original,24,right-yesterday-reviewer,conversation_add_message,2356,D3-PO09,39ceb35cf1ef1382c8da808d1760e583
+4,original,25,right-yesterday-reviewer,conversation_get,2425,Read all decision messages,
+4,original,26,right-yesterday-reviewer,artifact_put,3239,Save SQL comparison,
+4,original,27,right-yesterday-reviewer,artifact_get,5355,Read back comparison,
+4,original,28,right-yesterday-reviewer,conversation_add_message,1749,Record comparison reference,
+4,original,29,right-yesterday-quality,conversation_create,2040,Open quality conversation,
+4,original,30,right-yesterday-quality,artifact_get,6956,Retrieve comparison,
+4,original,31,right-yesterday-quality,artifact_get,1786,Reopen source,
+4,original,32,right-yesterday-quality,conversation_add_message,1934,Acknowledge both references,0463acb5092fa963c5526f421f367ef4
+4,original,33,right-yesterday-quality,conversation_get,1748,Read back acknowledgment,
+5,original,1,right-yesterday-buyer,conversation_create,1493,Open intake conversation,
+5,original,2,right-yesterday-buyer,artifact_put,1754,Save order documents,
+5,original,3,right-yesterday-buyer,artifact_get,1731,Read back saved source,
+5,original,4,right-yesterday-buyer,conversation_add_message,1843,Record source reference,
+5,original,5,right-yesterday-reviewer,conversation_create,1668,Open review conversation,
+5,original,6,right-yesterday-reviewer,artifact_get,1760,Retrieve order documents,
+5,original,7,right-yesterday-reviewer,conversation_add_message,3252,D2-PO01,f8f1b4b6d2bd90ecceab296abbcc8b89
+5,original,8,right-yesterday-reviewer,conversation_add_message,1835,D2-PO02,25e9ab65332a990985569baf24fd62d7
+5,original,9,right-yesterday-reviewer,conversation_add_message,1816,D2-PO03,4358ca179e16aaf37dec3e73db81a2b5
+5,original,10,right-yesterday-reviewer,conversation_add_message,3013,D2-PO04,ba437b223854796cc47ef8d1a66ccc6b
+5,original,11,right-yesterday-reviewer,conversation_add_message,2627,D2-PO05,c2a07f00b708f1d113cdaced56134da1
+5,original,12,right-yesterday-reviewer,conversation_add_message,12650,D2-PO06,ec71b5f2aa3308cbbdc0db47eea143b7
+5,original,13,right-yesterday-reviewer,conversation_add_message,1868,D2-PO07,0944d02e34df30b0797ec22a59181f8a
+5,original,14,right-yesterday-reviewer,conversation_add_message,2226,D2-PO08,57ccce4dc2a8ed12211118e91bfaad16
+5,original,15,right-yesterday-reviewer,conversation_add_message,1937,D2-PO09,7f4058b030a05db4345672f80647fbe4
+5,original,16,right-yesterday-reviewer,conversation_add_message,1736,D2-PO10,ba18cc9fb9c4d2d1482a3a139a01e743
+5,original,17,right-yesterday-reviewer,conversation_add_message,4630,D2-PO11,47e7cc72bd1dc980daf4db5e36a3964c
+5,original,18,right-yesterday-reviewer,conversation_add_message,2991,D2-PO12,9c8e2c961eb95285bf59c80b04e468e3
+5,original,19,right-yesterday-reviewer,conversation_add_message,1648,D2-PO13,aa9a6587931f7feaa3c16df086ba7bfc
+5,original,20,right-yesterday-reviewer,conversation_add_message,1739,D2-PO14,f915459059f039d68b80b6b210753b06
+5,original,21,right-yesterday-reviewer,conversation_add_message,2337,D2-PO15,c82fbeae87a3e9f58a4232690f61c931
+5,original,22,right-yesterday-reviewer,conversation_add_message,2957,D2-PO16,f55630268b2d2d5f6fd07f2f6ad37893
+5,original,23,right-yesterday-reviewer,conversation_add_message,3091,D2-PO17,41d44cdbc9bb5dcbad2dea6af4c87bda
+5,original,24,right-yesterday-reviewer,conversation_get,3026,Read all decision messages,
+5,original,25,right-yesterday-reviewer,artifact_put,2151,Save SQL comparison,
+5,original,26,right-yesterday-reviewer,artifact_get,5457,Read back comparison,
+5,original,27,right-yesterday-reviewer,conversation_add_message,4480,Record comparison reference,
+5,original,28,right-yesterday-quality,conversation_create,1492,Open quality conversation,
+5,original,29,right-yesterday-quality,artifact_get,3403,Retrieve comparison,
+5,original,30,right-yesterday-quality,artifact_get,1933,Reopen source,
+5,original,31,right-yesterday-quality,conversation_add_message,3122,Acknowledge both references,9ead1c4c1927b03ecbb29bb14822b233
+5,original,32,right-yesterday-quality,conversation_get,4304,Read back acknowledgment,
+6,original,1,right-yesterday-buyer,conversation_create,4743,Open intake conversation,
+6,original,2,right-yesterday-buyer,artifact_put,3009,Save order documents,
+6,original,3,right-yesterday-buyer,artifact_get,2384,Read back saved source,
+6,original,4,right-yesterday-buyer,conversation_add_message,5901,Record source reference,
+6,original,5,right-yesterday-reviewer,conversation_create,2827,Open review conversation,
+6,original,6,right-yesterday-reviewer,artifact_get,2023,Retrieve order documents,
+6,original,7,right-yesterday-reviewer,conversation_add_message,2098,D2-PO01,70d84f83b828ffff593f4f53d35d5a7f
+6,original,8,right-yesterday-reviewer,conversation_add_message,4720,D2-PO02,f0833c91935a9879414a9e1357cc3f67
+6,original,9,right-yesterday-reviewer,conversation_add_message,1677,D2-PO03,97f3085502f0ecbdbdc8ec296a268f7f
+6,original,10,right-yesterday-reviewer,conversation_add_message,2291,D2-PO04,56bde2e023606ccda175f1dce0587e21
+6,original,11,right-yesterday-reviewer,conversation_add_message,2212,D2-PO05,f4d22eda88fba7682ca3e0704caee8d1
+6,original,12,right-yesterday-reviewer,conversation_add_message,4334,D2-PO06,a5c36424fdefe7a76ef624e9ec89297b
+6,original,13,right-yesterday-reviewer,conversation_add_message,2941,D2-PO07,8852aa714374664e65ef2fcd1b7e6555
+6,original,14,right-yesterday-reviewer,conversation_add_message,2935,D2-PO08,1472dda1fb042866388baa710d0d83c8
+6,original,15,right-yesterday-reviewer,conversation_add_message,2256,D2-PO09,49f7120d3d7e8b4498bb7e02e6e8e1f7
+6,original,16,right-yesterday-reviewer,conversation_add_message,5282,D2-PO10,578d5f1622b8b5de67a052fd09b11bee
+6,original,17,right-yesterday-reviewer,conversation_add_message,2118,D2-PO11,cc76c28bb675425710d67e72ca72543b
+6,original,18,right-yesterday-reviewer,conversation_add_message,3564,D2-PO12,566a6351eb749eb6922681f20fd30bb6
+6,original,19,right-yesterday-reviewer,conversation_add_message,2220,D2-PO13,77f0a0571ae66dec6f9e4dcdeec86f91
+6,original,20,right-yesterday-reviewer,conversation_add_message,2235,D2-PO14,5f977a63c0e59ba0b8647c712b234cef
+6,original,21,right-yesterday-reviewer,conversation_add_message,1604,D2-PO15,35eba8180204cc539f333be44fbfddbd
+6,original,22,right-yesterday-reviewer,conversation_add_message,4338,D2-PO16,7a0fee642ef902f38a25598fb5e1beec
+6,original,23,right-yesterday-reviewer,conversation_add_message,3119,D2-PO17,2cc103223f69f996abc130da6795e732
+6,original,24,right-yesterday-reviewer,conversation_add_message,3021,D3-PO09,475e41f76ae9716bd0ead9fff320615a
+6,original,25,right-yesterday-reviewer,conversation_get,2938,Read all decision messages,
+6,original,26,right-yesterday-reviewer,artifact_put,3071,Save SQL comparison,
+6,original,27,right-yesterday-reviewer,artifact_get,1850,Read back comparison,
+6,original,28,right-yesterday-reviewer,conversation_add_message,1604,Record comparison reference,
+6,original,29,right-yesterday-quality,conversation_create,1550,Open quality conversation,
+6,original,30,right-yesterday-quality,artifact_get,1861,Retrieve comparison,
+6,original,31,right-yesterday-quality,artifact_get,1560,Reopen source,
+6,original,32,right-yesterday-quality,conversation_add_message,2139,Acknowledge both references,80f2248f10e450b5334c8522f5b206a8
+6,original,33,right-yesterday-quality,conversation_get,2372,Read back acknowledgment,
+7,original,1,right-yesterday-buyer,conversation_create,2589,Open intake conversation,
+7,original,2,right-yesterday-buyer,artifact_put,2404,Save order documents,
+7,original,3,right-yesterday-buyer,artifact_get,1863,Read back saved source,
+7,original,4,right-yesterday-buyer,conversation_add_message,2143,Record source reference,
+7,original,5,right-yesterday-reviewer,conversation_create,1424,Open review conversation,
+7,original,6,right-yesterday-reviewer,artifact_get,5215,Retrieve order documents,
+7,original,7,right-yesterday-reviewer,conversation_add_message,1668,D2-PO01,c8b431a28a2adf687a72e286d33d8992
+7,original,8,right-yesterday-reviewer,conversation_add_message,5098,D2-PO02,860fb9e251ee0c2c1dc5d5a01547a809
+7,original,9,right-yesterday-reviewer,conversation_add_message,4510,D2-PO03,e4c643a87d978eb9e0262efa905fa719
+7,original,10,right-yesterday-reviewer,conversation_add_message,3528,D2-PO04,754aaa913a9749e77fb13bdad535c7d1
+7,original,11,right-yesterday-reviewer,conversation_add_message,19925,D2-PO05,ee6ff8683e2d0881002997702bc6c174
+7,original,12,right-yesterday-reviewer,conversation_add_message,1596,D2-PO06,a356d598d3e1f348cf24a30b9adc1500
+7,original,13,right-yesterday-reviewer,conversation_add_message,2582,D2-PO07,8f967428872eebc4cb87ef7bababa16f
+7,original,14,right-yesterday-reviewer,conversation_add_message,1893,D2-PO08,6eb6bf8674155be2c65783556685edf9
+7,original,15,right-yesterday-reviewer,conversation_add_message,1568,D2-PO09,a7ec4b6f8af07fd3840895d14363aa27
+7,original,16,right-yesterday-reviewer,conversation_add_message,2669,D2-PO10,560c29b88eb4e306d2859636bd518718
+7,original,17,right-yesterday-reviewer,conversation_add_message,6943,D2-PO11,71381cfb1652cb2309c7b975dd0772fe
+7,original,18,right-yesterday-reviewer,conversation_add_message,4087,D2-PO12,6b03f218fe1eea4affc2bc63dcb9aae4
+7,original,19,right-yesterday-reviewer,conversation_add_message,3866,D2-PO13,46f3662be94138fff80230ae3ce67c76
+7,original,20,right-yesterday-reviewer,conversation_add_message,2978,D2-PO14,67dad4a07d23b323cbd5dc5eed83bad2
+7,original,21,right-yesterday-reviewer,conversation_add_message,2844,D2-PO15,2156b61ed3a57bb3a16521d0d1714927
+7,original,22,right-yesterday-reviewer,conversation_add_message,3968,D2-PO16,2c66bfb4fb444551b32528713ba5fbd9
+7,original,23,right-yesterday-reviewer,conversation_add_message,2394,D2-PO17,0e736fbd57fb54f3c164820a681c5cbd
+7,original,24,right-yesterday-reviewer,conversation_add_message,2982,D3-PO09,305511396959b3558b83f96751e7746f
+7,original,25,right-yesterday-reviewer,conversation_get,5610,Read all decision messages,
+7,original,26,right-yesterday-reviewer,artifact_put,3194,Save SQL comparison,
+7,original,27,right-yesterday-reviewer,artifact_get,2654,Read back comparison,
+7,original,28,right-yesterday-reviewer,conversation_add_message,1714,Record comparison reference,
+7,original,29,right-yesterday-quality,conversation_create,1490,Open quality conversation,
+7,original,30,right-yesterday-quality,artifact_get,3666,Retrieve comparison,
+7,original,31,right-yesterday-quality,artifact_get,2914,Reopen source,
+7,original,32,right-yesterday-quality,conversation_add_message,7711,Acknowledge both references,dccd1e9aa90950b026f665085a81a7a7
+7,original,33,right-yesterday-quality,conversation_get,1682,Read back acknowledgment,
+8,original,1,right-yesterday-buyer,conversation_create,2404,Open intake conversation,
+8,original,2,right-yesterday-buyer,artifact_put,1336,Save order documents,
+8,original,3,right-yesterday-buyer,artifact_get,1208,Read back saved source,
+8,original,4,right-yesterday-buyer,conversation_add_message,5441,Record source reference,
+8,original,5,right-yesterday-reviewer,conversation_create,2156,Open review conversation,
+8,original,6,right-yesterday-reviewer,artifact_get,2865,Retrieve order documents,
+8,original,7,right-yesterday-reviewer,conversation_add_message,4699,D2-PO01,3b43eb329820a3d23be7f323277bfdb3
+8,original,8,right-yesterday-reviewer,conversation_add_message,2232,D2-PO02,de360d0a843706a8842cc2f5d68b6b83
+8,original,9,right-yesterday-reviewer,conversation_add_message,3058,D2-PO03,e9d5d9590949075d0ead93ff109e5e55
+8,original,10,right-yesterday-reviewer,conversation_add_message,2326,D2-PO04,3a8e2e9867b993096b24c5f92fb12949
+8,original,11,right-yesterday-reviewer,conversation_add_message,4071,D2-PO05,2a5333c7b529aba453997a26820ce285
+8,original,12,right-yesterday-reviewer,conversation_add_message,2339,D2-PO06,cde00a5d88ab299bdc49b34ab2300706
+8,original,13,right-yesterday-reviewer,conversation_add_message,2165,D2-PO07,cb8d140755e47c67babd4bf681451e66
+8,original,14,right-yesterday-reviewer,conversation_add_message,2253,D2-PO08,9357deaa89cd999f246724ed7b2a6879
+8,original,15,right-yesterday-reviewer,conversation_add_message,1710,D2-PO09,a224dae3c44cf4094e43cddb1fd8ec1b
+8,original,16,right-yesterday-reviewer,conversation_add_message,2788,D2-PO10,ea58562edae0c6e2456de8cc10deec54
+8,original,17,right-yesterday-reviewer,conversation_add_message,4074,D2-PO11,10299c44857a36f5709615986dde941a
+8,original,18,right-yesterday-reviewer,conversation_add_message,1828,D2-PO12,3993022426e27ab71684aa81e291fc01
+8,original,19,right-yesterday-reviewer,conversation_add_message,1982,D2-PO13,b5193b63330ba9b7e359cb1dc56994bc
+8,original,20,right-yesterday-reviewer,conversation_add_message,1914,D2-PO14,63683ef455ef81c2c6237a1330b144e8
+8,original,21,right-yesterday-reviewer,conversation_add_message,4883,D2-PO15,29f68ed80f173b9ec9f228c8cb350a97
+8,original,22,right-yesterday-reviewer,conversation_add_message,2410,D2-PO16,5412c8bb0ad3e735b50e48097c31b9c8
+8,original,23,right-yesterday-reviewer,conversation_add_message,4338,D2-PO17,cf567bfcd4a895b16d8d083b082aa7a2
+8,original,24,right-yesterday-reviewer,conversation_get,6855,Read all decision messages,
+8,original,25,right-yesterday-reviewer,artifact_put,2106,Save SQL comparison,
+8,original,26,right-yesterday-reviewer,artifact_get,2727,Read back comparison,
+8,original,27,right-yesterday-reviewer,conversation_add_message,2536,Record comparison reference,
+8,original,28,right-yesterday-quality,conversation_create,1429,Open quality conversation,
+8,original,29,right-yesterday-quality,artifact_get,5659,Retrieve comparison,
+8,original,30,right-yesterday-quality,artifact_get,1744,Reopen source,
+8,original,31,right-yesterday-quality,conversation_add_message,5250,Acknowledge both references,ae095c0a2835bb749a2a70df2d8f5110
+8,original,32,right-yesterday-quality,conversation_get,1677,Read back acknowledgment,
+9,original,1,right-yesterday-buyer,conversation_create,1587,Open intake conversation,
+9,original,2,right-yesterday-buyer,artifact_put,4849,Save order documents,
+9,original,3,right-yesterday-buyer,artifact_get,9009,Read back saved source,
+9,original,4,right-yesterday-buyer,conversation_add_message,1688,Record source reference,
+9,original,5,right-yesterday-reviewer,conversation_create,6108,Open review conversation,
+9,original,6,right-yesterday-reviewer,artifact_get,2471,Retrieve order documents,
+9,original,7,right-yesterday-reviewer,conversation_add_message,7861,D2-PO01,c7f2fe1829c7e11770d7fe7a48e723ea
+9,original,8,right-yesterday-reviewer,conversation_add_message,3708,D2-PO02,675ca8a427edd0af3a421c5f3fa48f34
+9,original,9,right-yesterday-reviewer,conversation_add_message,2608,D2-PO03,f3aa4c046dea9ca1df52bc2951db682b
+9,original,10,right-yesterday-reviewer,conversation_add_message,1839,D2-PO04,a50d017bc21e7a692ff153d019908ad1
+9,original,11,right-yesterday-reviewer,conversation_add_message,1728,D2-PO05,4a3adb558493e8c03cdf83e35ffbfa57
+9,original,12,right-yesterday-reviewer,conversation_add_message,1514,D2-PO06,ba91a279d3c72dceb10b36600050681a
+9,original,13,right-yesterday-reviewer,conversation_add_message,1460,D2-PO07,e9ce2367d3edab1d8d02722c35c18f2a
+9,original,14,right-yesterday-reviewer,conversation_add_message,5445,D2-PO08,1a19a10b27d54ce9b7f84b2efb8bfdbb
+9,original,15,right-yesterday-reviewer,conversation_add_message,2651,D2-PO09,bf365f2e22dedbc01e2c8edb258fbe59
+9,original,16,right-yesterday-reviewer,conversation_add_message,1921,D2-PO10,b35bd0574622d268390dc2ac227ed660
+9,original,17,right-yesterday-reviewer,conversation_add_message,5208,D2-PO11,f08580ea2ab17958bb90164a88d53a05
+9,original,18,right-yesterday-reviewer,conversation_add_message,4119,D2-PO12,63f2f8637ddb0ec3bcaa7cca0e1964ae
+9,original,19,right-yesterday-reviewer,conversation_add_message,3461,D2-PO13,f0b1a9f6ea9a2950001dac1c11ff42ac
+9,original,20,right-yesterday-reviewer,conversation_add_message,3401,D2-PO14,c3f747e147606ce2bc4e039d52e04284
+9,original,21,right-yesterday-reviewer,conversation_add_message,3893,D2-PO15,8af57d2cb7edc6fc970e02beaf521932
+9,original,22,right-yesterday-reviewer,conversation_add_message,2010,D2-PO16,1cd33ff1f9fee206b8609c27dae9510c
+9,original,23,right-yesterday-reviewer,conversation_add_message,2486,D2-PO17,e50ab97878617d392ca317d1f11453bb
+9,original,24,right-yesterday-reviewer,conversation_add_message,2577,D3-PO09,af419a8f1410e50fd413b554c15e673b
+9,original,25,right-yesterday-reviewer,conversation_add_message,2159,D4-PO09,c8d86b4de01453676a3bb242fe2e65df
+9,original,26,right-yesterday-reviewer,conversation_get,8615,Read all decision messages,
+9,original,27,right-yesterday-reviewer,artifact_put,4713,Save SQL comparison,
+9,original,28,right-yesterday-reviewer,artifact_get,2153,Read back comparison,
+9,original,29,right-yesterday-reviewer,conversation_add_message,2176,Record comparison reference,
+9,original,30,right-yesterday-quality,conversation_create,3816,Open quality conversation,
+9,original,31,right-yesterday-quality,artifact_get,3366,Retrieve comparison,
+9,original,32,right-yesterday-quality,artifact_get,2553,Reopen source,
+9,original,33,right-yesterday-quality,conversation_add_message,7978,Acknowledge both references,3201d19cbc66f5a21fc3893f1860e7c5
+9,original,34,right-yesterday-quality,conversation_get,1710,Read back acknowledgment,
+10,original,1,right-yesterday-buyer,conversation_create,3559,Open intake conversation,
+10,original,2,right-yesterday-buyer,artifact_put,2315,Save order documents,
+10,original,3,right-yesterday-buyer,artifact_get,2506,Read back saved source,
+10,original,4,right-yesterday-buyer,conversation_add_message,2858,Record source reference,
+10,original,5,right-yesterday-reviewer,conversation_create,1126,Open review conversation,
+10,original,6,right-yesterday-reviewer,artifact_get,2595,Retrieve order documents,
+10,original,7,right-yesterday-reviewer,conversation_add_message,2012,D2-PO01,aad393a7ae935341483b128fee2d0bf1
+10,original,8,right-yesterday-reviewer,conversation_add_message,22161,D2-PO02,0659bb8b3c22031c918560998896d114
+10,original,9,right-yesterday-reviewer,conversation_add_message,1718,D2-PO03,98be8b6b881b8fbce7679270fd9c2833
+10,original,10,right-yesterday-reviewer,conversation_add_message,1655,D2-PO04,ed37672bffae9b72e7e7b5a4253943a2
+10,original,11,right-yesterday-reviewer,conversation_add_message,1580,D2-PO05,03a3ed19ea7dc521bfb8152bf6ad6505
+10,original,12,right-yesterday-reviewer,conversation_add_message,1568,D2-PO06,395b0fa62c6334f352f7e6d22bcad4c7
+10,original,13,right-yesterday-reviewer,conversation_add_message,2784,D2-PO07,b1b2929d6587f70e29dc6955919fe25c
+10,original,14,right-yesterday-reviewer,conversation_add_message,1706,D2-PO08,43ff985b333f94dfdbe5f9afb29936a1
+10,original,15,right-yesterday-reviewer,conversation_add_message,8066,D2-PO09,e755672b7d27726f3523776629319d44
+10,original,16,right-yesterday-reviewer,conversation_add_message,3963,D2-PO10,2519a7aaf8f22c87a6d662fc255c5a9b
+10,original,17,right-yesterday-reviewer,conversation_add_message,1613,D2-PO11,87f0c782a9f852d5508df33921c7d18a
+10,original,18,right-yesterday-reviewer,conversation_add_message,1585,D2-PO12,08613937517b9c43e38c206cb9cc5e02
+10,original,19,right-yesterday-reviewer,conversation_add_message,1549,D2-PO13,352f3bd8499865bef45c4732588318d7
+10,original,20,right-yesterday-reviewer,conversation_add_message,7000,D2-PO14,873479fec26a0adf5be85a3d04f44014
+10,original,21,right-yesterday-reviewer,conversation_add_message,2690,D2-PO15,8c10b9b6aedc81bb529e546fc2f041a3
+10,original,22,right-yesterday-reviewer,conversation_add_message,1780,D2-PO16,52477fd9255b8e4297783e450464d66a
+10,original,23,right-yesterday-reviewer,conversation_add_message,1775,D2-PO17,09411425ddb0213dc71b9715dc726d51
+10,original,24,right-yesterday-reviewer,conversation_add_message,1680,D3-PO09,b974a60a38f9fa4237043f821cfcdb75
+10,original,25,right-yesterday-reviewer,conversation_get,2879,Read all decision messages,
+10,original,26,right-yesterday-reviewer,artifact_put,3101,Save SQL comparison,
+10,original,27,right-yesterday-reviewer,artifact_get,2689,Read back comparison,
+10,original,28,right-yesterday-reviewer,conversation_add_message,2555,Record comparison reference,
+10,original,29,right-yesterday-quality,conversation_create,1885,Open quality conversation,
+10,original,30,right-yesterday-quality,artifact_get,2655,Retrieve comparison,
+10,original,31,right-yesterday-quality,artifact_get,8077,Reopen source,
+10,original,32,right-yesterday-quality,conversation_add_message,2763,Acknowledge both references,286434dfd62f93fd0fa4c62abf73764a
+10,original,33,right-yesterday-quality,conversation_get,2049,Read back acknowledgment,
+11,contrast,1,right-yesterday-buyer,conversation_create,1738,Open intake conversation,
+11,contrast,2,right-yesterday-buyer,artifact_put,3305,Save order documents,
+11,contrast,3,right-yesterday-buyer,artifact_get,6363,Read back saved source,
+11,contrast,4,right-yesterday-buyer,conversation_add_message,7472,Record source reference,
+11,contrast,5,right-yesterday-reviewer,conversation_create,1500,Open review conversation,
+11,contrast,6,right-yesterday-reviewer,artifact_get,2602,Retrieve order documents,
+11,contrast,7,right-yesterday-reviewer,conversation_add_message,3007,D2-PO01,bafa974eb2261856447f45e85ebfda77
+11,contrast,8,right-yesterday-reviewer,conversation_add_message,4393,D2-PO02,f202a1509603ce3f79cefd986c9a15df
+11,contrast,9,right-yesterday-reviewer,conversation_add_message,3559,D2-PO03,4c79bafe927b1a982a1470bbfdb91bdb
+11,contrast,10,right-yesterday-reviewer,conversation_add_message,6083,D2-PO04,77b9fc2d9c9858c5b1242782f37e943c
+11,contrast,11,right-yesterday-reviewer,conversation_add_message,1697,D2-PO05,519ebea4c59ca3c83b14e7857dcba313
+11,contrast,12,right-yesterday-reviewer,conversation_add_message,1403,D2-PO06,40979f4b9301fc36185ea24293af6ec6
+11,contrast,13,right-yesterday-reviewer,conversation_add_message,2111,D2-PO07,eb39b2dec65ecdcdd90165ed7e8fe001
+11,contrast,14,right-yesterday-reviewer,conversation_add_message,2912,D2-PO08,63278cb4326c0df0ef3b7ad0ab134010
+11,contrast,15,right-yesterday-reviewer,conversation_add_message,3334,D2-PO09,9c7b70827893a6d99ea7c5782aebc68d
+11,contrast,16,right-yesterday-reviewer,conversation_add_message,3505,D2-PO10,f7880b0cd207f089872ad294df567626
+11,contrast,17,right-yesterday-reviewer,conversation_add_message,2195,D2-PO11,ccbb98a7e73c105b01b7a1244b72b149
+11,contrast,18,right-yesterday-reviewer,conversation_add_message,1392,D2-PO12,81778f6e192c54722cb72e0179f08997
+11,contrast,19,right-yesterday-reviewer,conversation_add_message,2844,D2-PO13,e3649208621139cdddedf965a5f88a0d
+11,contrast,20,right-yesterday-reviewer,conversation_add_message,1987,D2-PO14,53973607d7dc911f0339c40918b020ed
+11,contrast,21,right-yesterday-reviewer,conversation_add_message,2817,D2-PO15,bfaaa687ca1d6545c641f5d5caabffc5
+11,contrast,22,right-yesterday-reviewer,conversation_add_message,3415,D2-PO16,0de9dc8dd08dac8328dff652924f8d3f
+11,contrast,23,right-yesterday-reviewer,conversation_add_message,3904,D2-PO17,041582bda154a770af4092376e7d5af7
+11,contrast,24,right-yesterday-reviewer,conversation_add_message,2566,D3-PO09,ef895f5a1e7d5dc932edc11b06ee3eda
+11,contrast,25,right-yesterday-reviewer,conversation_get,3152,Read all decision messages,
+11,contrast,26,right-yesterday-reviewer,artifact_put,2381,Save SQL comparison,
+11,contrast,27,right-yesterday-reviewer,artifact_get,33829,Read back comparison,
+11,contrast,28,right-yesterday-reviewer,conversation_add_message,6683,Record comparison reference,
+11,contrast,29,right-yesterday-quality,conversation_create,1415,Open quality conversation,
+11,contrast,30,right-yesterday-quality,artifact_get,4898,Retrieve comparison,
+11,contrast,31,right-yesterday-quality,artifact_get,5128,Reopen source,
+11,contrast,32,right-yesterday-quality,conversation_add_message,2930,Acknowledge both references,259bbbcf9ae9af15eb8db83784563e93
+11,contrast,33,right-yesterday-quality,conversation_get,1976,Read back acknowledgment,
+12,contrast,1,right-yesterday-buyer,conversation_create,3711,Open intake conversation,
+12,contrast,2,right-yesterday-buyer,artifact_put,2685,Save order documents,
+12,contrast,3,right-yesterday-buyer,artifact_get,1686,Read back saved source,
+12,contrast,4,right-yesterday-buyer,conversation_add_message,2189,Record source reference,
+12,contrast,5,right-yesterday-reviewer,conversation_create,2691,Open review conversation,
+12,contrast,6,right-yesterday-reviewer,artifact_get,6217,Retrieve order documents,
+12,contrast,7,right-yesterday-reviewer,conversation_add_message,2517,D2-PO01,7f573e90ca405ecac6dc48382082e992
+12,contrast,8,right-yesterday-reviewer,conversation_add_message,2216,D2-PO02,f3f91a58de863c12f5b818fba8cbb308
+12,contrast,9,right-yesterday-reviewer,conversation_add_message,1998,D2-PO03,fc5bfe03f6b431b26482c6c0a6c5a833
+12,contrast,10,right-yesterday-reviewer,conversation_add_message,2527,D2-PO04,0b1e72aa84f2d7143164a3c784230670
+12,contrast,11,right-yesterday-reviewer,conversation_add_message,3978,D2-PO05,f310aff1e38c3606ca1e4a669d3e981f
+12,contrast,12,right-yesterday-reviewer,conversation_add_message,2538,D2-PO06,1f9deeeee04aed15fd4091535b24edd1
+12,contrast,13,right-yesterday-reviewer,conversation_add_message,2550,D2-PO07,8af037780544b847d3d1d9570c79e866
+12,contrast,14,right-yesterday-reviewer,conversation_add_message,1759,D2-PO08,9ce5eaa334b661b134a2ed640c02f707
+12,contrast,15,right-yesterday-reviewer,conversation_add_message,2258,D2-PO09,ebc06ad6549e459dcd84cfd6fa9445bc
+12,contrast,16,right-yesterday-reviewer,conversation_add_message,2314,D2-PO10,d898336c9bbe45f6a7969101e0cdef98
+12,contrast,17,right-yesterday-reviewer,conversation_add_message,4256,D2-PO11,3b55c15eca74acf3ce7f24cbc398b3ff
+12,contrast,18,right-yesterday-reviewer,conversation_add_message,3048,D2-PO12,820b073b021d692fb8e0545ddf0584dc
+12,contrast,19,right-yesterday-reviewer,conversation_add_message,7947,D2-PO13,a6f5e8fab99a6f462b024429959b3206
+12,contrast,20,right-yesterday-reviewer,conversation_add_message,1665,D2-PO14,21f7fe20b92db8ea2014f3028506a9d4
+12,contrast,21,right-yesterday-reviewer,conversation_add_message,1415,D2-PO15,ae8a4708bf4b540e8f6ea26764b7d9a5
+12,contrast,22,right-yesterday-reviewer,conversation_add_message,3361,D2-PO16,cb540478e670616a145719bb985a189b
+12,contrast,23,right-yesterday-reviewer,conversation_add_message,1612,D2-PO17,74cb176ab0ce8024c4b70f8314db20a5
+12,contrast,24,right-yesterday-reviewer,conversation_add_message,5986,D3-PO09,7160fd4a50991a6abaad11d5e5c6f508
+12,contrast,25,right-yesterday-reviewer,conversation_get,8366,Read all decision messages,
+12,contrast,26,right-yesterday-reviewer,artifact_put,2160,Save SQL comparison,
+12,contrast,27,right-yesterday-reviewer,artifact_get,2341,Read back comparison,
+12,contrast,28,right-yesterday-reviewer,conversation_add_message,1842,Record comparison reference,
+12,contrast,29,right-yesterday-quality,conversation_create,8116,Open quality conversation,
+12,contrast,30,right-yesterday-quality,artifact_get,16319,Retrieve comparison,
+12,contrast,31,right-yesterday-quality,artifact_get,4388,Reopen source,
+12,contrast,32,right-yesterday-quality,conversation_add_message,2153,Acknowledge both references,57581a51612bedb4efe148f6d484760d
+12,contrast,33,right-yesterday-quality,conversation_get,2561,Read back acknowledgment,
+13,contrast,1,right-yesterday-buyer,conversation_create,11250,Open intake conversation,
+13,contrast,2,right-yesterday-buyer,artifact_put,11364,Save order documents,
+13,contrast,3,right-yesterday-buyer,artifact_get,1992,Read back saved source,
+13,contrast,4,right-yesterday-buyer,conversation_add_message,3231,Record source reference,
+13,contrast,5,right-yesterday-reviewer,conversation_create,1370,Open review conversation,
+13,contrast,6,right-yesterday-reviewer,artifact_get,1489,Retrieve order documents,
+13,contrast,7,right-yesterday-reviewer,conversation_add_message,8666,D2-PO01,fe6c14ab58ba27f5324a6ed90456c691
+13,contrast,8,right-yesterday-reviewer,conversation_add_message,4550,D2-PO02,a2ba15fab6fd0a88ec4ac670b2c782be
+13,contrast,9,right-yesterday-reviewer,conversation_add_message,11543,D2-PO03,0a2b5325f35153aa8c755ee54f2f35bb
+13,contrast,10,right-yesterday-reviewer,conversation_add_message,2201,D2-PO04,80846c22cf1776c6b9b0a31238d34c2b
+13,contrast,11,right-yesterday-reviewer,conversation_add_message,1575,D2-PO05,c1477c40623e6fd0bb8777967d456d23
+13,contrast,12,right-yesterday-reviewer,conversation_add_message,6539,D2-PO06,f6117fadee81f5d83250c3fd9a5fc02c
+13,contrast,13,right-yesterday-reviewer,conversation_add_message,5147,D2-PO07,9cbb3e54e96211bb9d32ddbc80bd7c02
+13,contrast,14,right-yesterday-reviewer,conversation_add_message,5847,D2-PO08,059ab66f978d40169850893f7b40b7a7
+13,contrast,15,right-yesterday-reviewer,conversation_add_message,1825,D2-PO09,2c57c5835cd2e64122f96ee8446a85a6
+13,contrast,16,right-yesterday-reviewer,conversation_add_message,2279,D2-PO10,22f4c040b2b2eccbe014998f5b265f5d
+13,contrast,17,right-yesterday-reviewer,conversation_add_message,2191,D2-PO11,27df04c390d4337a284aec16bff83956
+13,contrast,18,right-yesterday-reviewer,conversation_add_message,2850,D2-PO12,c3ef8c5d19138f8f025e018f7f28a3e6
+13,contrast,19,right-yesterday-reviewer,conversation_add_message,5513,D2-PO13,aff32d55cfef8ea65017152249260268
+13,contrast,20,right-yesterday-reviewer,conversation_add_message,2048,D2-PO14,5d69dafbb6f8f0c74229211ccbb2e72b
+13,contrast,21,right-yesterday-reviewer,conversation_add_message,5894,D2-PO15,29ced5e7f355aada3837d9afd70e1a8e
+13,contrast,22,right-yesterday-reviewer,conversation_add_message,3187,D2-PO16,4301039cbba0ee8d7ef544ef328a7c75
+13,contrast,23,right-yesterday-reviewer,conversation_add_message,2439,D2-PO17,795b2a2eed143f46d685aceff77e1d85
+13,contrast,24,right-yesterday-reviewer,conversation_add_message,2283,D3-PO09,c820bf03c83ff67a8d062a5673081cbf
+13,contrast,25,right-yesterday-reviewer,conversation_get,3258,Read all decision messages,
+13,contrast,26,right-yesterday-reviewer,artifact_put,2714,Save SQL comparison,
+13,contrast,27,right-yesterday-reviewer,artifact_get,3391,Read back comparison,
+13,contrast,28,right-yesterday-reviewer,conversation_add_message,2495,Record comparison reference,
+13,contrast,29,right-yesterday-quality,conversation_create,1660,Open quality conversation,
+13,contrast,30,right-yesterday-quality,artifact_get,3266,Retrieve comparison,
+13,contrast,31,right-yesterday-quality,artifact_get,2833,Reopen source,
+13,contrast,32,right-yesterday-quality,conversation_add_message,2299,Acknowledge both references,aba5f291cdbc9f5786b7d6c92aaa44c8
+13,contrast,33,right-yesterday-quality,conversation_get,2409,Read back acknowledgment,
+14,contrast,1,right-yesterday-buyer,conversation_create,1546,Open intake conversation,
+14,contrast,2,right-yesterday-buyer,artifact_put,6299,Save order documents,
+14,contrast,3,right-yesterday-buyer,artifact_get,1839,Read back saved source,
+14,contrast,4,right-yesterday-buyer,conversation_add_message,2002,Record source reference,
+14,contrast,5,right-yesterday-reviewer,conversation_create,2819,Open review conversation,
+14,contrast,6,right-yesterday-reviewer,artifact_get,5294,Retrieve order documents,
+14,contrast,7,right-yesterday-reviewer,conversation_add_message,3541,D2-PO01,94931ef9e2e4a3806685bedd39f82d2e
+14,contrast,8,right-yesterday-reviewer,conversation_add_message,2127,D2-PO02,0ffd7231a9f936ed623470dea96a1652
+14,contrast,9,right-yesterday-reviewer,conversation_add_message,2622,D2-PO03,0b8dcbe0ff09ffaea7ffe110682684e1
+14,contrast,10,right-yesterday-reviewer,conversation_add_message,1662,D2-PO04,55926323ce834bae5a7eb357713ac928
+14,contrast,11,right-yesterday-reviewer,conversation_add_message,8122,D2-PO05,ae410010a0f1789795988cf236b5b979
+14,contrast,12,right-yesterday-reviewer,conversation_add_message,3897,D2-PO06,db9f9d0ca5b2fc2ee20a666aa825e017
+14,contrast,13,right-yesterday-reviewer,conversation_add_message,4406,D2-PO07,0746510c99893211469e289a27dd681f
+14,contrast,14,right-yesterday-reviewer,conversation_add_message,2339,D2-PO08,785b9dc8bd81ed79a6ab75848a25db27
+14,contrast,15,right-yesterday-reviewer,conversation_add_message,7318,D2-PO09,c11b3c7bcd2538ac1ad5f2a392d17963
+14,contrast,16,right-yesterday-reviewer,conversation_add_message,3192,D2-PO10,3504e6b46e222936874ce21d6d23bf46
+14,contrast,17,right-yesterday-reviewer,conversation_add_message,2636,D2-PO11,95073d158b7617ee3759ecaaceb0fbe8
+14,contrast,18,right-yesterday-reviewer,conversation_add_message,1479,D2-PO12,ec53bbc79b06617edbdace792fc31d4c
+14,contrast,19,right-yesterday-reviewer,conversation_add_message,40058,D2-PO13,cf08e6de06eb1ce90c154bc24d8afb30
+14,contrast,20,right-yesterday-reviewer,conversation_add_message,5916,D2-PO14,b03ff70a284da3c5fdb561bab42b20cf
+14,contrast,21,right-yesterday-reviewer,conversation_add_message,3989,D2-PO15,8d995ae9f14d8fefb09a64083ac10d9b
+14,contrast,22,right-yesterday-reviewer,conversation_add_message,3597,D2-PO16,b7c7cf9f13f0be46b96449ebc76f8b50
+14,contrast,23,right-yesterday-reviewer,conversation_add_message,6472,D2-PO17,e6e7ae99b900371d4183215c1231d24e
+14,contrast,24,right-yesterday-reviewer,conversation_get,3851,Read all decision messages,
+14,contrast,25,right-yesterday-reviewer,artifact_put,2354,Save SQL comparison,
+14,contrast,26,right-yesterday-reviewer,artifact_get,3399,Read back comparison,
+14,contrast,27,right-yesterday-reviewer,conversation_add_message,2677,Record comparison reference,
+14,contrast,28,right-yesterday-quality,conversation_create,2535,Open quality conversation,
+14,contrast,29,right-yesterday-quality,artifact_get,3256,Retrieve comparison,
+14,contrast,30,right-yesterday-quality,artifact_get,3159,Reopen source,
+14,contrast,31,right-yesterday-quality,conversation_add_message,2204,Acknowledge both references,42b95effb9fbb139a579827dbb22b786
+14,contrast,32,right-yesterday-quality,conversation_get,1927,Read back acknowledgment,
+15,contrast,1,right-yesterday-buyer,conversation_create,1437,Open intake conversation,
+15,contrast,2,right-yesterday-buyer,artifact_put,1936,Save order documents,
+15,contrast,3,right-yesterday-buyer,artifact_get,2085,Read back saved source,
+15,contrast,4,right-yesterday-buyer,conversation_add_message,3071,Record source reference,
+15,contrast,5,right-yesterday-reviewer,conversation_create,1484,Open review conversation,
+15,contrast,6,right-yesterday-reviewer,artifact_get,2007,Retrieve order documents,
+15,contrast,7,right-yesterday-reviewer,conversation_add_message,2936,D2-PO01,246991bc7f74ee3350bad303b176c1c5
+15,contrast,8,right-yesterday-reviewer,conversation_add_message,3082,D2-PO02,c42ad75327b1b973fc1d663f413ecff7
+15,contrast,9,right-yesterday-reviewer,conversation_add_message,3989,D2-PO03,5d80f35a253ad08e18db11196f3b01a1
+15,contrast,10,right-yesterday-reviewer,conversation_add_message,5012,D2-PO04,dfa7de86f115333bb17fac792f5ce33c
+15,contrast,11,right-yesterday-reviewer,conversation_add_message,2426,D2-PO05,f9dfde7fd241df6f6a387ceda9257496
+15,contrast,12,right-yesterday-reviewer,conversation_add_message,3469,D2-PO06,da79e55cbd5881d872c14df9e8550513
+15,contrast,13,right-yesterday-reviewer,conversation_add_message,1530,D2-PO07,fb195610e5d92215b1304eef8677d4a8
+15,contrast,14,right-yesterday-reviewer,conversation_add_message,2689,D2-PO08,b3c69c40f0d536c9bc78eaaa5568916a
+15,contrast,15,right-yesterday-reviewer,conversation_add_message,4703,D2-PO09,292e64b1340cefa6e71833cc8b1b4858
+15,contrast,16,right-yesterday-reviewer,conversation_add_message,1544,D2-PO10,7ac3c6ce65b4d32f530662e253ff63ec
+15,contrast,17,right-yesterday-reviewer,conversation_add_message,1200,D2-PO11,2c6f07e0053b8e88565a295c3851426b
+15,contrast,18,right-yesterday-reviewer,conversation_add_message,5868,D2-PO12,70f9ca92d7b6729baba792a863aa1550
+15,contrast,19,right-yesterday-reviewer,conversation_add_message,2135,D2-PO13,6e0b5988321fa4109672e2e231293a51
+15,contrast,20,right-yesterday-reviewer,conversation_add_message,1736,D2-PO14,b7210d9753117d05047b707eb7b6f6c1
+15,contrast,21,right-yesterday-reviewer,conversation_add_message,2050,D2-PO15,c67dff668e11f6caa307e49318c267e6
+15,contrast,22,right-yesterday-reviewer,conversation_add_message,11017,D2-PO16,a6e82068093cf0ecaeb927453b020717
+15,contrast,23,right-yesterday-reviewer,conversation_add_message,2283,D2-PO17,5cc8f14ebd17777d3de45644d77fad70
+15,contrast,24,right-yesterday-reviewer,conversation_add_message,2444,D3-PO09,2efb279fffbd0b7f80914364e5e75cf2
+15,contrast,25,right-yesterday-reviewer,conversation_get,3287,Read all decision messages,
+15,contrast,26,right-yesterday-reviewer,artifact_put,9756,Save SQL comparison,
+15,contrast,27,right-yesterday-reviewer,artifact_get,8537,Read back comparison,
+15,contrast,28,right-yesterday-reviewer,conversation_add_message,3285,Record comparison reference,
+15,contrast,29,right-yesterday-quality,conversation_create,1592,Open quality conversation,
+15,contrast,30,right-yesterday-quality,artifact_get,2085,Retrieve comparison,
+15,contrast,31,right-yesterday-quality,artifact_get,3720,Reopen source,
+15,contrast,32,right-yesterday-quality,conversation_add_message,5555,Acknowledge both references,de4516f25069094001231edd7a9c04b2
+15,contrast,33,right-yesterday-quality,conversation_get,1508,Read back acknowledgment,
+16,contrast,1,right-yesterday-buyer,conversation_create,4052,Open intake conversation,
+16,contrast,2,right-yesterday-buyer,artifact_put,3409,Save order documents,
+16,contrast,3,right-yesterday-buyer,artifact_get,1752,Read back saved source,
+16,contrast,4,right-yesterday-buyer,conversation_add_message,2286,Record source reference,
+16,contrast,5,right-yesterday-reviewer,conversation_create,1406,Open review conversation,
+16,contrast,6,right-yesterday-reviewer,artifact_get,3895,Retrieve order documents,
+16,contrast,7,right-yesterday-reviewer,conversation_add_message,3955,D2-PO01,73b0711071301fe73cec00c76eaf3997
+16,contrast,8,right-yesterday-reviewer,conversation_add_message,3287,D2-PO02,b2f35ef8d4f220f01c5b14abfb690868
+16,contrast,9,right-yesterday-reviewer,conversation_add_message,1640,D2-PO03,ba7845a474e25e33d7f9908d3f12bc8f
+16,contrast,10,right-yesterday-reviewer,conversation_add_message,1507,D2-PO04,6c8dd0db8f50d0a8b96089a2f6b07920
+16,contrast,11,right-yesterday-reviewer,conversation_add_message,2404,D2-PO05,bbbb669b13eba6a75307066431406265
+16,contrast,12,right-yesterday-reviewer,conversation_add_message,2443,D2-PO06,250a9ca569fa54c94bfc1fa9e5294200
+16,contrast,13,right-yesterday-reviewer,conversation_add_message,2570,D2-PO07,ca32454a9916be005be2adb91a4d0e21
+16,contrast,14,right-yesterday-reviewer,conversation_add_message,5928,D2-PO08,e778f557824320545293a0c4b03d0ccd
+16,contrast,15,right-yesterday-reviewer,conversation_add_message,2828,D2-PO09,db9946f9df02044b801c21b7fd59058d
+16,contrast,16,right-yesterday-reviewer,conversation_add_message,1861,D2-PO10,62950d1c1bae9d483e1ce4bff00f0848
+16,contrast,17,right-yesterday-reviewer,conversation_add_message,2182,D2-PO11,13d811d5e008c6dff0dc5e4f4b2fdbc0
+16,contrast,18,right-yesterday-reviewer,conversation_add_message,1978,D2-PO12,cdfbf81ab49e44c7937f276a0931334e
+16,contrast,19,right-yesterday-reviewer,conversation_add_message,2507,D2-PO13,d3dd9bb61b450c8464b31ce7fb39a703
+16,contrast,20,right-yesterday-reviewer,conversation_add_message,2496,D2-PO14,9a3353602180c8c2aff33aad4f798150
+16,contrast,21,right-yesterday-reviewer,conversation_add_message,2321,D2-PO15,351acdfd914ef46a9b4af0907c28adfb
+16,contrast,22,right-yesterday-reviewer,conversation_add_message,3967,D2-PO16,daf11b92a2b359b6257aceb28325d233
+16,contrast,23,right-yesterday-reviewer,conversation_add_message,3680,D2-PO17,2c1400f1efacb6fa2f64f50c7af02beb
+16,contrast,24,right-yesterday-reviewer,conversation_add_message,1389,D3-PO09,949ce575f1e3ff0419729b1e53f47155
+16,contrast,25,right-yesterday-reviewer,conversation_get,2464,Read all decision messages,
+16,contrast,26,right-yesterday-reviewer,artifact_put,2447,Save SQL comparison,
+16,contrast,27,right-yesterday-reviewer,artifact_get,1978,Read back comparison,
+16,contrast,28,right-yesterday-reviewer,conversation_add_message,4902,Record comparison reference,
+16,contrast,29,right-yesterday-quality,conversation_create,3918,Open quality conversation,
+16,contrast,30,right-yesterday-quality,artifact_get,2718,Retrieve comparison,
+16,contrast,31,right-yesterday-quality,artifact_get,5777,Reopen source,
+16,contrast,32,right-yesterday-quality,conversation_add_message,2519,Acknowledge both references,898f2495c1da2757d188be3d54bd3838
+16,contrast,33,right-yesterday-quality,conversation_get,1699,Read back acknowledgment,
+17,contrast,1,right-yesterday-buyer,conversation_create,3496,Open intake conversation,
+17,contrast,2,right-yesterday-buyer,artifact_put,2191,Save order documents,
+17,contrast,3,right-yesterday-buyer,artifact_get,1629,Read back saved source,
+17,contrast,4,right-yesterday-buyer,conversation_add_message,2435,Record source reference,
+17,contrast,5,right-yesterday-reviewer,conversation_create,3737,Open review conversation,
+17,contrast,6,right-yesterday-reviewer,artifact_get,2074,Retrieve order documents,
+17,contrast,7,right-yesterday-reviewer,conversation_add_message,6161,D2-PO01,a97beec6e53704438029aa20ec6db984
+17,contrast,8,right-yesterday-reviewer,conversation_add_message,2154,D2-PO02,3b25de9ade0a75c601b979ae136b8642
+17,contrast,9,right-yesterday-reviewer,conversation_add_message,3047,D2-PO03,e6868ca455f6f743ea62b5672a9a0f0d
+17,contrast,10,right-yesterday-reviewer,conversation_add_message,10295,D2-PO04,552648d9891b3ac74ce39c374712e3be
+17,contrast,11,right-yesterday-reviewer,conversation_add_message,2051,D2-PO05,24b53696a97f10a69b1251f3bded0fc9
+17,contrast,12,right-yesterday-reviewer,conversation_add_message,27601,D2-PO06,4b4e147291bcdce63156c0e16e6852cf
+17,contrast,13,right-yesterday-reviewer,conversation_add_message,4658,D2-PO07,cd6080ddfc23b216a9d979f6ff86bb25
+17,contrast,14,right-yesterday-reviewer,conversation_add_message,7852,D2-PO08,7156c599f362445340f73b4de00ba606
+17,contrast,15,right-yesterday-reviewer,conversation_add_message,3997,D2-PO09,9bc4bd975c501d19c4f3dac3f625c0a2
+17,contrast,16,right-yesterday-reviewer,conversation_add_message,2380,D2-PO10,d3f8a6bba07593f4a5c1f5790f7a56b1
+17,contrast,17,right-yesterday-reviewer,conversation_add_message,4401,D2-PO11,404d8ed45cc2fa7930652fe64570fa9c
+17,contrast,18,right-yesterday-reviewer,conversation_add_message,2110,D2-PO12,d5bb5e66b0b78362ec39f045f0c91813
+17,contrast,19,right-yesterday-reviewer,conversation_add_message,1584,D2-PO13,7a646a259de77d3e5cc3648cdeead44d
+17,contrast,20,right-yesterday-reviewer,conversation_add_message,1907,D2-PO14,92bcaf7a41cdc3800b26b547ee54b2c8
+17,contrast,21,right-yesterday-reviewer,conversation_add_message,4931,D2-PO15,0f54d5af3e8fdbfbca61f4597dbd54a7
+17,contrast,22,right-yesterday-reviewer,conversation_add_message,5155,D2-PO16,18336c6834093757ebb86b18fe26dd4f
+17,contrast,23,right-yesterday-reviewer,conversation_add_message,1566,D2-PO17,1a7225304353a571eee54c5d6f2f40e1
+17,contrast,24,right-yesterday-reviewer,conversation_get,4126,Read all decision messages,
+17,contrast,25,right-yesterday-reviewer,artifact_put,5018,Save SQL comparison,
+17,contrast,26,right-yesterday-reviewer,artifact_get,4123,Read back comparison,
+17,contrast,27,right-yesterday-reviewer,conversation_add_message,3542,Record comparison reference,
+17,contrast,28,right-yesterday-quality,conversation_create,12668,Open quality conversation,
+17,contrast,29,right-yesterday-quality,artifact_get,2683,Retrieve comparison,
+17,contrast,30,right-yesterday-quality,artifact_get,2997,Reopen source,
+17,contrast,31,right-yesterday-quality,conversation_add_message,1960,Acknowledge both references,1e2b29e518a362aca223942fdaf45d0c
+17,contrast,32,right-yesterday-quality,conversation_get,6901,Read back acknowledgment,
+18,contrast,1,right-yesterday-buyer,conversation_create,9363,Open intake conversation,
+18,contrast,2,right-yesterday-buyer,artifact_put,27758,Save order documents,
+18,contrast,3,right-yesterday-buyer,artifact_get,2051,Read back saved source,
+18,contrast,4,right-yesterday-buyer,conversation_add_message,2653,Record source reference,
+18,contrast,5,right-yesterday-reviewer,conversation_create,9437,Open review conversation,
+18,contrast,6,right-yesterday-reviewer,artifact_get,1924,Retrieve order documents,
+18,contrast,7,right-yesterday-reviewer,conversation_add_message,2091,D2-PO01,c3c9a731699d2295e77aebb9bbaed85d
+18,contrast,8,right-yesterday-reviewer,conversation_add_message,7969,D2-PO02,6c3c936a1085ab8d404f28508d8adad0
+18,contrast,9,right-yesterday-reviewer,conversation_add_message,3642,D2-PO03,715c9f326a811192df080deb79ba08f8
+18,contrast,10,right-yesterday-reviewer,conversation_add_message,2604,D2-PO04,94827e6c0f0a7f8191d96656ed463f51
+18,contrast,11,right-yesterday-reviewer,conversation_add_message,6805,D2-PO05,51abefdfbe7094e48e9abcb71b3244ff
+18,contrast,12,right-yesterday-reviewer,conversation_add_message,5098,D2-PO06,0ca032a65a711b5d87e3dc2614086804
+18,contrast,13,right-yesterday-reviewer,conversation_add_message,2666,D2-PO07,e48dfd1f229496c6ea3c0f07deeb674d
+18,contrast,14,right-yesterday-reviewer,conversation_add_message,2293,D2-PO08,e11741f87c30178795d343fb81b442d9
+18,contrast,15,right-yesterday-reviewer,conversation_add_message,6224,D2-PO09,bd8e1e456e0d40b8d1ade92e0f8b162f
+18,contrast,16,right-yesterday-reviewer,conversation_add_message,1705,D2-PO10,cd750690e111e3f036b53dc7fe5d2ba5
+18,contrast,17,right-yesterday-reviewer,conversation_add_message,2884,D2-PO11,1079df28f60653aaf90df5bb1ef4cffa
+18,contrast,18,right-yesterday-reviewer,conversation_add_message,8938,D2-PO12,d2c359fe53607e6bf535d8861cdd0579
+18,contrast,19,right-yesterday-reviewer,conversation_add_message,2069,D2-PO13,f5eb4d9dab07b3938a2cfbbc0d3fc56d
+18,contrast,20,right-yesterday-reviewer,conversation_add_message,4895,D2-PO14,66a11cb492afcf69d698e06cece6446d
+18,contrast,21,right-yesterday-reviewer,conversation_add_message,5004,D2-PO15,00eac4b805d9c4c4bb1cc3408bfe722d
+18,contrast,22,right-yesterday-reviewer,conversation_add_message,1749,D2-PO16,db2c96d154914583e86da06eaf4e81ad
+18,contrast,23,right-yesterday-reviewer,conversation_add_message,9732,D2-PO17,552b54f74e4455fdec768706cfae8264
+18,contrast,24,right-yesterday-reviewer,conversation_add_message,6577,D3-PO09,174e27fd7d24620a1fb035fdeb1df533
+18,contrast,25,right-yesterday-reviewer,conversation_add_message,3579,D4-PO09,a9c721a27418479fd1087dc5219b097e
+18,contrast,26,right-yesterday-reviewer,conversation_get,2742,Read all decision messages,
+18,contrast,27,right-yesterday-reviewer,artifact_put,2787,Save SQL comparison,
+18,contrast,28,right-yesterday-reviewer,artifact_get,6856,Read back comparison,
+18,contrast,29,right-yesterday-reviewer,conversation_add_message,12630,Record comparison reference,
+18,contrast,30,right-yesterday-quality,conversation_create,18999,Open quality conversation,
+18,contrast,31,right-yesterday-quality,artifact_get,1817,Retrieve comparison,
+18,contrast,32,right-yesterday-quality,artifact_get,34945,Reopen source,
+18,contrast,33,right-yesterday-quality,conversation_add_message,2569,Acknowledge both references,8672d6264a1ec2fac8dd36cd52a22217
+18,contrast,34,right-yesterday-quality,conversation_get,14202,Read back acknowledgment,
+19,contrast,1,right-yesterday-buyer,conversation_create,17306,Open intake conversation,
+19,contrast,2,right-yesterday-buyer,artifact_put,16614,Save order documents,
+19,contrast,3,right-yesterday-buyer,artifact_get,1163,Read back saved source,
+19,contrast,4,right-yesterday-buyer,conversation_add_message,12184,Record source reference,
+19,contrast,5,right-yesterday-reviewer,conversation_create,18453,Open review conversation,
+19,contrast,6,right-yesterday-reviewer,artifact_get,6306,Retrieve order documents,
+19,contrast,7,right-yesterday-reviewer,conversation_add_message,10370,D2-PO01,5e3f4b185801a760fff65c12c87a9b85
+19,contrast,8,right-yesterday-reviewer,conversation_add_message,10835,D2-PO02,3fbeed65c9c964f6863e0802a69e9749
+19,contrast,9,right-yesterday-reviewer,conversation_add_message,9462,D2-PO03,7b4e4d09709cfef577c4ced19f4940de
+19,contrast,10,right-yesterday-reviewer,conversation_add_message,5263,D2-PO04,71dad3bf4e8091188b625f6884949530
+19,contrast,11,right-yesterday-reviewer,conversation_add_message,4681,D2-PO05,6c4a2ecccb4a96d8ba6ac4cc7d37d3ea
+19,contrast,12,right-yesterday-reviewer,conversation_add_message,8724,D2-PO06,8cd22c7320b60d4f8da270c8f7c49917
+19,contrast,13,right-yesterday-reviewer,conversation_add_message,3674,D2-PO07,44c6a8052585651f5481c5d903b96ad2
+19,contrast,14,right-yesterday-reviewer,conversation_add_message,1370,D2-PO08,3d809a699f22342b10cf6e51f5e6a0d3
+19,contrast,15,right-yesterday-reviewer,conversation_add_message,4540,D2-PO09,687a93bca8a98df0446bd8471316d536
+19,contrast,16,right-yesterday-reviewer,conversation_add_message,15301,D2-PO10,89e9a284d522d960c6edbb13c41c8275
+19,contrast,17,right-yesterday-reviewer,conversation_add_message,8813,D2-PO11,f57dc05540297a0a3bc4c1c201162ac1
+19,contrast,18,right-yesterday-reviewer,conversation_add_message,6989,D2-PO12,1063c3c51d76b3fb86768b87961c3272
+19,contrast,19,right-yesterday-reviewer,conversation_add_message,16475,D2-PO13,347088315c363659b7383a12d7db2357
+19,contrast,20,right-yesterday-reviewer,conversation_add_message,11404,D2-PO14,3a4588cd1ee6e762a578704095a1e5ad
+19,contrast,21,right-yesterday-reviewer,conversation_add_message,1858,D2-PO15,27f1465d8290fde262902822a8f867e3
+19,contrast,22,right-yesterday-reviewer,conversation_add_message,1420,D2-PO16,a30d6e201938b8b5c7c38269f1ccb235
+19,contrast,23,right-yesterday-reviewer,conversation_add_message,1250,D2-PO17,64d242e381b3c2b8f2d415c17297bc9c
+19,contrast,24,right-yesterday-reviewer,conversation_add_message,8278,D3-PO09,9e23162e50546d000ed7bb756d4d3ddd
+19,contrast,25,right-yesterday-reviewer,conversation_get,22716,Read all decision messages,
+19,contrast,26,right-yesterday-reviewer,artifact_put,9929,Save SQL comparison,
+19,contrast,27,right-yesterday-reviewer,artifact_get,2906,Read back comparison,
+19,contrast,28,right-yesterday-reviewer,conversation_add_message,3137,Record comparison reference,
+19,contrast,29,right-yesterday-quality,conversation_create,1658,Open quality conversation,
+19,contrast,30,right-yesterday-quality,artifact_get,3642,Retrieve comparison,
+19,contrast,31,right-yesterday-quality,artifact_get,2975,Reopen source,
+19,contrast,32,right-yesterday-quality,conversation_add_message,13086,Acknowledge both references,b42fcc3671d16cd67a58e2cc5de891d3
+19,contrast,33,right-yesterday-quality,conversation_get,1717,Read back acknowledgment,

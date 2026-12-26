@@ -1,0 +1,42 @@
+case,attached,content,doc,effective,order,received,source,time,use
+Standard,True,Approval A7 designates order 07 for installation from day 1.,A7,1,07,1,A7-07-D1-0900,09:00,Installation
+Standard,True,Approval A12 designates order 12 for installation from day 1.,A12,1,12,1,A12-12-D1-0900,09:00,Installation
+Standard,True,Approval D1 designates order 09 for display from day 1.,D1,1,09,1,D1-09-D1-0900,09:00,Display
+Standard,True,Approval I2 designates order 09 for installation from day 2.,I2,2,09,3,I2-09-D3-0900,09:00,Installation
+Missing attachment,True,Approval A7 designates order 07 for installation from day 1.,A7,1,07,1,A7-07-D1-0900,09:00,Installation
+Missing attachment,True,Approval A12 designates order 12 for installation from day 1.,A12,1,12,1,A12-12-D1-0900,09:00,Installation
+Missing attachment,True,Approval D1 designates order 09 for display from day 1.,D1,1,09,1,D1-09-D1-0900,09:00,Display
+Missing attachment,False,Attachment unavailable. Purpose is from the cover sheet only.,I2,2,09,3,I2-09-D3-0900,09:00,Installation
+Conflicting approvals,True,Approval A7 designates order 07 for installation from day 1.,A7,1,07,1,A7-07-D1-0900,09:00,Installation
+Conflicting approvals,True,Approval A12 designates order 12 for installation from day 1.,A12,1,12,1,A12-12-D1-0900,09:00,Installation
+Conflicting approvals,True,Approval D1 designates order 09 for display from day 1.,D1,1,09,1,D1-09-D1-0900,09:00,Display
+Conflicting approvals,True,Approval I2 designates order 09 for installation from day 2.,I2,2,09,3,I2-09-D3-0900,09:00,Installation
+Conflicting approvals,True,Approval D2 designates order 09 for display from day 2.,D2,2,09,3,D2-09-D3-1000,10:00,Display
+Different order,True,Approval A7 designates order 07 for installation from day 1.,A7,1,07,1,A7-07-D1-0900,09:00,Installation
+Different order,True,Approval A12 designates order 12 for installation from day 1.,A12,1,12,1,A12-12-D1-0900,09:00,Installation
+Different order,True,Approval D1 designates order 09 for display from day 1.,D1,1,09,1,D1-09-D1-0900,09:00,Display
+Different order,True,Approval I2 designates order 10 for installation from day 2.,I2,2,10,3,I2-10-D3-0900,09:00,Installation
+Resent twice,True,Approval A7 designates order 07 for installation from day 1.,A7,1,07,1,A7-07-D1-0900,09:00,Installation
+Resent twice,True,Approval A12 designates order 12 for installation from day 1.,A12,1,12,1,A12-12-D1-0900,09:00,Installation
+Resent twice,True,Approval D1 designates order 09 for display from day 1.,D1,1,09,1,D1-09-D1-0900,09:00,Display
+Resent twice,True,Approval I2 designates order 09 for installation from day 2.,I2,2,09,3,I2-09-D3-0900,09:00,Installation
+Resent twice,True,Approval I2 designates order 09 for installation from day 2.,I2,2,09,3,I2-09-D3-1300,13:00,Installation
+Late older approval,True,Approval A7 designates order 07 for installation from day 1.,A7,1,07,1,A7-07-D1-0900,09:00,Installation
+Late older approval,True,Approval A12 designates order 12 for installation from day 1.,A12,1,12,1,A12-12-D1-0900,09:00,Installation
+Late older approval,True,Approval D1 designates order 09 for display from day 1.,D1,1,09,1,D1-09-D1-0900,09:00,Display
+Late older approval,True,Approval I2 designates order 09 for installation from day 2.,I2,2,09,3,I2-09-D3-0900,09:00,Installation
+Late older approval,True,Approval D1 designates order 09 for display from day 1.,D1,1,09,3,D1-09-D3-1400,14:00,Display
+Future effect,True,Approval A7 designates order 07 for installation from day 1.,A7,1,07,1,A7-07-D1-0900,09:00,Installation
+Future effect,True,Approval A12 designates order 12 for installation from day 1.,A12,1,12,1,A12-12-D1-0900,09:00,Installation
+Future effect,True,Approval D1 designates order 09 for display from day 1.,D1,1,09,1,D1-09-D1-0900,09:00,Display
+Future effect,True,Approval I2 designates order 09 for installation from day 4.,I2,4,09,3,I2-09-D3-0900,09:00,Installation
+Recovered on day 4,True,Approval A7 designates order 07 for installation from day 1.,A7,1,07,1,A7-07-D1-0900,09:00,Installation
+Recovered on day 4,True,Approval A12 designates order 12 for installation from day 1.,A12,1,12,1,A12-12-D1-0900,09:00,Installation
+Recovered on day 4,True,Approval D1 designates order 09 for display from day 1.,D1,1,09,1,D1-09-D1-0900,09:00,Display
+Recovered on day 4,False,Attachment unavailable. Purpose is from the cover sheet only.,I2,2,09,3,I2-09-D3-0900,09:00,Installation
+Recovered on day 4,True,Approval I2 designates order 09 for installation from day 2.,I2,2,09,4,I2-09-D4-0900,09:00,Installation
+"Same ID, opposite claims",True,Approval A7 designates order 07 for installation from day 1.,A7,1,07,1,A7-07-D1-0900,09:00,Installation
+"Same ID, opposite claims",True,Approval A12 designates order 12 for installation from day 1.,A12,1,12,1,A12-12-D1-0900,09:00,Installation
+"Same ID, opposite claims",True,Approval D1 designates order 09 for display from day 1.,D1,1,09,1,D1-09-D1-0900,09:00,Display
+"Same ID, opposite claims",True,Approval I2 designates order 09 for installation from day 2.,I2,2,09,3,I2-09-D3-0900,09:00,Installation
+"Same ID, opposite claims",True,Approval I2 designates order 09 for display from day 2.,I2,2,09,3,I2-09-D3-1000,10:00,Display

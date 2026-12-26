@@ -1,0 +1,6 @@
+PASS postgres.ndjson SHA-256 f412ecb732914383f46a25894b3c8c55f59ce9390e5909d92a4222dc444d8608
+PASS A source line 10 5 approval records. 3 single-record omissions.
+PASS B source line 8 4 approval records. 2 single-record omissions.
+PASS C source line 9 5 approval records. 3 single-record omissions.
+PASS nine dated Meko messages and SQL links, including messages reused at later cutoffs. Three distinct checkpoint receipts.
+The two roles and the optional untimed replay are separate from human evaluation. No participant or live service.

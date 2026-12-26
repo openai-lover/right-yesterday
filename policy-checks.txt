@@ -1,0 +1,7 @@
+PASS 459 archived results verified directly from documents, message links, immutable case expectations and SQL rows.
+Original panel: {'Keep': 391, 'Hold': 61, 'Verify': 7} | 153 initial decisions + 8 revisions. 459 dated positions, one purchase list.
+Frozen day-2 baseline: 445 matches / 14 misses. All misses concern PO-09 in 7 of 9 synthetic histories.
+PASS 918 fresh checks, 459 per panel. Across both panels: 322 decision versions, 592 application MCP calls, 18 read-back receipts.
+PASS controlled change of finish only on 81 positions. 68 differences from the old code replayed on the SAME contrast inputs: {'07': 27, '12': 27, '09': 14}
+PASS altered copies rejected: 20 | all 918 grid rows reproduced. No human outcomes measured.
+PASS no new simulated notice, no dispatch. The earlier restart experiment remains separate.

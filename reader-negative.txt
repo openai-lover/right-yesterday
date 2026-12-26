@@ -1,0 +1,7 @@
+PASS 27 altered archive copies and 72 malformed practice inputs rejected. Duplicate JSON keys also rejected.
+PASS 14 cards, 264 document orders after omitting one record. Matched stored inputs on archive lines 2 and 3 only.
+PASS 161 distinct message IDs with 23 different value objects. The count includes repeated synthetic decisions.
+PASS 322 distinct message IDs with 28 different value objects. The count includes repeated synthetic decisions.
+PASS 918 full vs date-limited decisions. 20 of 54 date groups had later receipts. Four had a future effective date.
+PASS injecting one next-day approval left current decisions unchanged in 54/54 groups. After receipt the status changed in 26. Python-only probes include Day 5.
+This tests enforcement of cutoff logic over saved inputs. It cannot prove physical isolation of later documents or human comprehension.

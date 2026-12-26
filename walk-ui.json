@@ -1,0 +1,850 @@
+{
+  "id": "11",
+  "scope": "Scripted local browser. All steps, sources, previous, reset and applicable decision options. No human result.",
+  "checks": 120,
+  "errors": [],
+  "requests": [],
+  "flags": [],
+  "tests": [
+    {
+      "width": 1600,
+      "what": "base",
+      "index": 0,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 1600,
+      "what": "base",
+      "index": 1,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 1600,
+      "what": "base",
+      "index": 2,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 1600,
+      "what": "base",
+      "index": 3,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 1600,
+      "what": "base",
+      "index": 4,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 1600,
+      "what": "base",
+      "index": 5,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 1600,
+      "what": "base",
+      "index": 6,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 1600,
+      "what": "base",
+      "index": 7,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 1600,
+      "what": "base",
+      "index": 8,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 1600,
+      "what": "base",
+      "index": 9,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 1600,
+      "what": "base",
+      "index": 10,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 1600,
+      "what": "base",
+      "index": 11,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 1600,
+      "what": "base",
+      "index": 12,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 1600,
+      "what": "base",
+      "index": 13,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 1600,
+      "what": "base",
+      "index": 14,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 1600,
+      "what": "choice",
+      "index": 14,
+      "choice": "Keep",
+      "inspection": false
+    },
+    {
+      "width": 1600,
+      "what": "choice",
+      "index": 14,
+      "choice": "Verify",
+      "inspection": false
+    },
+    {
+      "width": 1600,
+      "what": "choice",
+      "index": 14,
+      "choice": "Hold",
+      "inspection": false
+    },
+    {
+      "width": 1600,
+      "what": "base",
+      "index": 15,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 1600,
+      "what": "base",
+      "index": 16,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 1600,
+      "what": "base",
+      "index": 17,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 1600,
+      "what": "base",
+      "index": 18,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 1600,
+      "what": "open signature",
+      "index": 18,
+      "choice": "",
+      "inspection": true
+    },
+    {
+      "width": 1600,
+      "what": "close signature",
+      "index": 18,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 390,
+      "what": "base",
+      "index": 0,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 390,
+      "what": "base",
+      "index": 1,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 390,
+      "what": "base",
+      "index": 2,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 390,
+      "what": "base",
+      "index": 3,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 390,
+      "what": "base",
+      "index": 4,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 390,
+      "what": "base",
+      "index": 5,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 390,
+      "what": "base",
+      "index": 6,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 390,
+      "what": "base",
+      "index": 7,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 390,
+      "what": "base",
+      "index": 8,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 390,
+      "what": "base",
+      "index": 9,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 390,
+      "what": "base",
+      "index": 10,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 390,
+      "what": "base",
+      "index": 11,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 390,
+      "what": "base",
+      "index": 12,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 390,
+      "what": "base",
+      "index": 13,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 390,
+      "what": "base",
+      "index": 14,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 390,
+      "what": "choice",
+      "index": 14,
+      "choice": "Keep",
+      "inspection": false
+    },
+    {
+      "width": 390,
+      "what": "choice",
+      "index": 14,
+      "choice": "Verify",
+      "inspection": false
+    },
+    {
+      "width": 390,
+      "what": "choice",
+      "index": 14,
+      "choice": "Hold",
+      "inspection": false
+    },
+    {
+      "width": 390,
+      "what": "base",
+      "index": 15,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 390,
+      "what": "base",
+      "index": 16,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 390,
+      "what": "base",
+      "index": 17,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 390,
+      "what": "base",
+      "index": 18,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 390,
+      "what": "open signature",
+      "index": 18,
+      "choice": "",
+      "inspection": true
+    },
+    {
+      "width": 390,
+      "what": "close signature",
+      "index": 18,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 320,
+      "what": "base",
+      "index": 0,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 320,
+      "what": "base",
+      "index": 1,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 320,
+      "what": "base",
+      "index": 2,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 320,
+      "what": "base",
+      "index": 3,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 320,
+      "what": "base",
+      "index": 4,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 320,
+      "what": "base",
+      "index": 5,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 320,
+      "what": "base",
+      "index": 6,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 320,
+      "what": "base",
+      "index": 7,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 320,
+      "what": "base",
+      "index": 8,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 320,
+      "what": "base",
+      "index": 9,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 320,
+      "what": "base",
+      "index": 10,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 320,
+      "what": "base",
+      "index": 11,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 320,
+      "what": "base",
+      "index": 12,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 320,
+      "what": "base",
+      "index": 13,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 320,
+      "what": "base",
+      "index": 14,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 320,
+      "what": "choice",
+      "index": 14,
+      "choice": "Keep",
+      "inspection": false
+    },
+    {
+      "width": 320,
+      "what": "choice",
+      "index": 14,
+      "choice": "Verify",
+      "inspection": false
+    },
+    {
+      "width": 320,
+      "what": "choice",
+      "index": 14,
+      "choice": "Hold",
+      "inspection": false
+    },
+    {
+      "width": 320,
+      "what": "base",
+      "index": 15,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 320,
+      "what": "base",
+      "index": 16,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 320,
+      "what": "base",
+      "index": 17,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 320,
+      "what": "base",
+      "index": 18,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 320,
+      "what": "open signature",
+      "index": 18,
+      "choice": "",
+      "inspection": true
+    },
+    {
+      "width": 320,
+      "what": "close signature",
+      "index": 18,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 768,
+      "what": "base",
+      "index": 0,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 768,
+      "what": "base",
+      "index": 1,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 768,
+      "what": "base",
+      "index": 2,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 768,
+      "what": "base",
+      "index": 3,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 768,
+      "what": "base",
+      "index": 4,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 768,
+      "what": "base",
+      "index": 5,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 768,
+      "what": "base",
+      "index": 6,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 768,
+      "what": "base",
+      "index": 7,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 768,
+      "what": "base",
+      "index": 8,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 768,
+      "what": "base",
+      "index": 9,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 768,
+      "what": "base",
+      "index": 10,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 768,
+      "what": "base",
+      "index": 11,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 768,
+      "what": "base",
+      "index": 12,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 768,
+      "what": "base",
+      "index": 13,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 768,
+      "what": "base",
+      "index": 14,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 768,
+      "what": "choice",
+      "index": 14,
+      "choice": "Keep",
+      "inspection": false
+    },
+    {
+      "width": 768,
+      "what": "choice",
+      "index": 14,
+      "choice": "Verify",
+      "inspection": false
+    },
+    {
+      "width": 768,
+      "what": "choice",
+      "index": 14,
+      "choice": "Hold",
+      "inspection": false
+    },
+    {
+      "width": 768,
+      "what": "base",
+      "index": 15,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 768,
+      "what": "base",
+      "index": 16,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 768,
+      "what": "base",
+      "index": 17,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 768,
+      "what": "base",
+      "index": 18,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 768,
+      "what": "open signature",
+      "index": 18,
+      "choice": "",
+      "inspection": true
+    },
+    {
+      "width": 768,
+      "what": "close signature",
+      "index": 18,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 1440,
+      "what": "base",
+      "index": 0,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 1440,
+      "what": "base",
+      "index": 1,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 1440,
+      "what": "base",
+      "index": 2,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 1440,
+      "what": "base",
+      "index": 3,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 1440,
+      "what": "base",
+      "index": 4,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 1440,
+      "what": "base",
+      "index": 5,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 1440,
+      "what": "base",
+      "index": 6,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 1440,
+      "what": "base",
+      "index": 7,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 1440,
+      "what": "base",
+      "index": 8,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 1440,
+      "what": "base",
+      "index": 9,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 1440,
+      "what": "base",
+      "index": 10,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 1440,
+      "what": "base",
+      "index": 11,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 1440,
+      "what": "base",
+      "index": 12,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 1440,
+      "what": "base",
+      "index": 13,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 1440,
+      "what": "base",
+      "index": 14,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 1440,
+      "what": "choice",
+      "index": 14,
+      "choice": "Keep",
+      "inspection": false
+    },
+    {
+      "width": 1440,
+      "what": "choice",
+      "index": 14,
+      "choice": "Verify",
+      "inspection": false
+    },
+    {
+      "width": 1440,
+      "what": "choice",
+      "index": 14,
+      "choice": "Hold",
+      "inspection": false
+    },
+    {
+      "width": 1440,
+      "what": "base",
+      "index": 15,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 1440,
+      "what": "base",
+      "index": 16,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 1440,
+      "what": "base",
+      "index": 17,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 1440,
+      "what": "base",
+      "index": 18,
+      "choice": "",
+      "inspection": false
+    },
+    {
+      "width": 1440,
+      "what": "open signature",
+      "index": 18,
+      "choice": "",
+      "inspection": true
+    },
+    {
+      "width": 1440,
+      "what": "close signature",
+      "index": 18,
+      "choice": "",
+      "inspection": false
+    }
+  ]
+}

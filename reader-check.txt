@@ -1,0 +1,2 @@
+PASS scripted controls for A, B and C using actual browser downloads. Synthetic cases cover correct, incorrect, omitted, insufficient evidence and expired results.
+PASS nine invalid group or report variants refused. Scripted tests only. No participant data or outcomes.

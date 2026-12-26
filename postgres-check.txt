@@ -1,0 +1,12 @@
+PASS Standard D2 → D3 → D4 Keep Hold Hold
+PASS Missing attachment D2 → D3 → D4 Keep Verify Verify
+PASS Conflicting approvals D2 → D3 → D4 Keep Verify Verify
+PASS Different order D2 → D3 → D4 Keep Keep Keep
+PASS Resent twice D2 → D3 → D4 Keep Hold Hold
+PASS Late older approval D2 → D3 → D4 Keep Hold Hold
+PASS Future effect D2 → D3 → D4 Keep Keep Keep
+PASS Recovered on day 4 D2 → D3 → D4 Keep Verify Hold
+PASS Same ID, opposite claims D2 → D3 → D4 Keep Verify Verify
+PASS 9 server restarts per service, 459 decisions at dated cutoffs, 161 decision versions, 128 unique simulated notices.
+PASS 9 disconnected transactions left 0 rows, 9 parallel second writers added 0, 27 invalid operations rejected, 8 altered copies refused.
+Boundary: Meko Local + companion PostgreSQL, Unix socket only. No hosted AMP. No external sends.

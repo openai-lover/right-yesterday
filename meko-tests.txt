@@ -1,0 +1,10 @@
+PASS Standard five process IDs, two forced exits, server restart, three dates, four artifact payloads verified, notices 14 replay +0
+PASS Missing attachment five process IDs, two forced exits, server restart, three dates, four artifact payloads verified, notices 14 replay +0
+PASS Conflicting approvals five process IDs, two forced exits, server restart, three dates, four artifact payloads verified, notices 14 replay +0
+PASS Different order five process IDs, two forced exits, server restart, three dates, four artifact payloads verified, notices 15 replay +0
+PASS Resent twice five process IDs, two forced exits, server restart, three dates, four artifact payloads verified, notices 14 replay +0
+PASS Late older approval five process IDs, two forced exits, server restart, three dates, four artifact payloads verified, notices 14 replay +0
+PASS Future effect five process IDs, two forced exits, server restart, three dates, four artifact payloads verified, notices 15 replay +0
+PASS Recovered on day 4 five process IDs, two forced exits, server restart, three dates, four artifact payloads verified, notices 14 replay +0
+PASS Same ID, opposite claims five process IDs, two forced exits, server restart, three dates, four artifact payloads verified, notices 14 replay +0
+PASS 9 isolated synthetic cases, 161 decision versions, 45 worker executions, 128 simulated actions, no dispatch

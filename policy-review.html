@@ -1,0 +1,2296 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Right Yesterday · The finish test</title>
+<style>
+:root{--night:#0d1e2e;--ink:#182831;--linen:#fcf6e9;--line:#395264;--muted:#b9cfde;--gold:#f4ce82}
+*{box-sizing:border-box}body{margin:0;background:var(--night);color:var(--linen);font:17px/1.54 system-ui,-apple-system,'Segoe UI',sans-serif}main{max-width:1216px;margin:auto;padding:24px clamp(16px,4vw,48px) 72px}h1,h2,h3,p{margin:0 0 14px}h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.07}h1{font-size:clamp(40px,5.4vw,77px);letter-spacing:-.04em}h2{font-size:clamp(31px,4vw,50px);letter-spacing:-.025em}h3{font-size:19px;line-height:1.32;margin-top:12px}a{color:var(--gold);text-underline-offset:4px}a:hover,summary:hover{color:white}a:focus-visible,summary:focus-visible{outline:3px solid #4aafff;outline-offset:4px}header,.step,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header,footer{font-size:14px;color:var(--muted);padding:8px 0 19px;border-bottom:1px solid var(--line)}header b,small,.label{font-size:13px;font-weight:750;letter-spacing:.09em}header b{color:var(--gold)}.hero{display:grid;grid-template-columns:1.65fr 1fr;gap:28px;align-items:center;margin:36px 0 26px}.lead{font-size:clamp(17px,1.55vw,21px);max-width:760px;color:var(--muted)}.item{background:#152b40;border:1px solid #40566b;padding:16px 22px;border-radius:10px}.item .label{color:var(--gold)}.item p{font-size:14px;color:#d1e1ed;margin:0}.handle{height:44px;position:relative;margin:18px auto;width:84%;filter:drop-shadow(3px 8px 5px #050c17)}.handle:before,.handle:after{content:"";width:9%;height:28px;background:linear-gradient(90deg,#895A31,#edc15f 35%,#fdefbb 50%,#905b29);position:absolute;top:15px;left:4%;border-radius:4px}.handle:after{left:auto;right:4%}.rail{position:absolute;width:100%;height:28px;background:linear-gradient(#87591d,#fff0b5 11%,#d19946 31%,#714116 50%,#a77133 66%,#ffd484 91%,#553316);border-radius:9px;z-index:1}.rule{border-left:3px solid var(--gold);padding-left:15px;max-width:930px;margin-bottom:22px}.cards,.explain{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}.cards section{background:var(--linen);border-radius:9px;color:var(--ink);padding:22px;min-width:0}.step{border-bottom:1px solid #d9cfb7;padding-bottom:12px}strong{display:inline-block;font-size:15px;line-height:1.45;padding:3px 10px;border-radius:4px}.Keep{color:#075544;background:#c7eddf}.Verify{color:#694300;background:#ffe4a2}.Hold{color:#862e22;background:#ffdbd4}.cards p{font-size:16px}.cards summary{color:#154c73;font-weight:700;padding:9px 0}.cards summary:hover{color:#0e618e}.cards details{border-top:1px solid #d9cfb7}.doc{background:#eee6d5;padding:12px;border-radius:4px}.cards .id{font:14px/1.5 Consolas,monospace;overflow-wrap:anywhere}.meta{color:var(--muted);font-size:15px;margin:16px 0 0}.block{border-top:1px solid var(--line);margin-top:32px;padding-top:32px}.explain{margin-top:24px}.explain section{background:#182e41;border-radius:9px;padding:20px}.explain p{margin:4px 0 0;font-size:16px}.explain b{color:var(--gold)}.grid{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:start;margin-top:24px}table{width:100%;border-collapse:collapse;font-size:15px}th,td{border-bottom:1px solid var(--line);padding:10px 5px;text-align:left}th{font-weight:550}td{text-align:center}thead th:not(:first-child){text-align:center}summary{color:var(--gold);cursor:pointer;padding:10px 0;font-size:16px}pre,.checksum{white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;color:#d2e4f0;font:14px/1.6 Consolas,monospace}pre{background:#071726;padding:14px;border-radius:6px}.file{padding:16px 0;border-bottom:1px solid var(--line)}.file:target{border-left:4px solid var(--gold);padding-left:12px}.file .label{letter-spacing:.03em;margin-bottom:6px;font-size:16px}footer{margin-top:20px;border:0}p,b,div,details{overflow-wrap:anywhere}
+@media(max-width:900px){.grid,.cards,.explain{grid-template-columns:1fr;gap:14px}.hero{grid-template-columns:1fr;gap:6px;margin-top:22px}.item{padding:14px}.handle{max-width:235px}.cards section{padding:18px}.explain section{padding:14px}th,td{padding:9px 2px}strong{font-size:14px;padding:2px 6px}}
+@media(max-width:470px){table{font-size:14px}th[scope=row]{width:38%}main{padding-top:12px}td strong{padding:3px 5px;font-size:13px}.lead{line-height:1.45}header{gap:4px}h3{font-size:18px}}
+@media print{*{color:black!important;background:white!important}.handle{display:none}.cards,.grid{display:block}.cards section{break-inside:avoid;border:1px solid #777;margin:8px 0}}
+</style></head>
+<body><main id="top"><header><b>RIGHT YESTERDAY / 02</b><span>Recorded Meko Local + PostgreSQL · Synthetic orders</span><a href="read.html">First reading</a></header>
+<div class="hero"><div><h1>The missing page<br>changed the order.</h1><p class="lead">The purchase date stays fixed. The evidence changes. Follow the same 28 handles as a missing page arrives.</p></div>
+<div class="item"><div class="label">PO 09 &nbsp; / &nbsp; GOLD &nbsp; / &nbsp; 28 UNITS</div><div aria-hidden="true" class="handle"><div class="rail"></div></div><p>B East · Purchased day 2 · Finish test</p></div></div>
+<p class="rule">R2 • From day 2, installed handles on B East must be bronze. Display samples are exempt.</p>
+<div class="cards"><section><div class="step"><small>DAY 2</small><strong class="Keep">Keep</strong></div><h3>D1 designates a display sample. The installation rule does not apply.</h3><p>Retain the original specification. Simulate a notice only.</p><details><summary>Why this decision?</summary><p class="doc"><b>D1-09-D1-0900 · copy present</b><br>Approval D1 designates order 09 for display from day 1.</p><p><b>Why the alternative failed</b><br>R2 covers installed handles only.</p><p class="id">Call 15 · conversation_add_message<br>6.224 ms measured at client<br>Message · bd8e1e456e0d40b8d1ade92e0f8b162f</p><p class="id">PostgreSQL · D2-PO09 / Keep</p></details></section><section><div class="step"><small>DAY 3</small><strong class="Verify">Verify</strong></div><h3>The latest applicable approval has no verified attachment.</h3><p>Block release and request signed evidence.</p><details><summary>Why this decision?</summary><p class="doc"><b>I2-09-D3-0900 · cover only</b><br>Attachment unavailable. Purpose is from the cover sheet only.</p><p><b>Why the alternative failed</b><br>An older approval cannot override the missing evidence.</p><p class="id">Call 24 · conversation_add_message<br>6.577 ms measured at client<br>Message · 174e27fd7d24620a1fb035fdeb1df533</p><p class="id">PostgreSQL · D3-PO09 / Verify</p></details></section><section><div class="step"><small>DAY 4</small><strong class="Hold">Hold</strong></div><h3>I2 requires installation. A gold handle conflicts with R2.</h3><p>Block release and request a bronze substitute.</p><details><summary>Why this decision?</summary><p class="doc"><b>I2-09-D3-0900 · cover only</b><br>Attachment unavailable. Purpose is from the cover sheet only.</p><p class="doc"><b>I2-09-D4-0900 · copy present</b><br>Approval I2 designates order 09 for installation from day 2.</p><p><b>Why the alternative failed</b><br>A display exception cannot cover installation.</p><p class="id">Call 25 · conversation_add_message<br>3.579 ms measured at client<br>Message · a9c721a27418479fd1087dc5219b097e</p><p class="id">PostgreSQL · D4-PO09 / Hold</p></details></section></div>
+<p class="meta">Open each decision to inspect its documents and message ID. A separate Meko client read back the saved result. <a href="#record-7">See the records</a>.</p>
+<section class="block"><h2>What the silver test missed</h2>
+<p class="lead">Our earlier rule checked silver alone. A black or gold handle could therefore pass, even when the drawing required bronze. We replayed the old code and ran the revised program on the same changed inputs.</p>
+<div class="explain"><section><b>07 · Black</b><h3>27 holds</h3><p>Installation was already documented. All 27 dated checks now block release and request bronze.</p></section>
+<section><b>09 · Gold</b><h3>14 blocks, 13 keeps</h3><p>Seven holds and seven requests for proof replace automatic clearance. Display samples with applicable approval still pass.</p></section>
+<section><b>12 · Missing finish</b><h3>27 checks required</h3><p>We request the specification before release. This precaution is a design choice. Drawing R2 leaves incomplete records unspecified.</p></section></div>
+<p class="meta">The controlled change affects only three finishes. Of 81 edited positions, 68 differ from the earlier code applied to these same inputs. Only order 12 changes status if we compare the two sets of inputs under the revised rule. <a href="policy-grid.csv">Inspect all rows</a>.</p></section>
+<section class="block"><h2>Could we just copy day 2?</h2><div class="grid"><div><table><thead><tr><th>Order 09</th><th>Day 2</th><th>Day 3</th><th>Day 4</th></tr></thead><tbody><tr><th scope="row"><a href="#record-0">Standard</a></th><td><strong class="Keep">Keep</strong></td><td><strong class="Hold">Hold</strong></td><td><strong class="Hold">Hold</strong></td></tr><tr><th scope="row"><a href="#record-1">Missing attachment</a></th><td><strong class="Keep">Keep</strong></td><td><strong class="Verify">Verify</strong></td><td><strong class="Verify">Verify</strong></td></tr><tr><th scope="row"><a href="#record-2">Conflicting approvals</a></th><td><strong class="Keep">Keep</strong></td><td><strong class="Verify">Verify</strong></td><td><strong class="Verify">Verify</strong></td></tr><tr><th scope="row"><a href="#record-3">Different order</a></th><td><strong class="Keep">Keep</strong></td><td><strong class="Keep">Keep</strong></td><td><strong class="Keep">Keep</strong></td></tr><tr><th scope="row"><a href="#record-4">Resent twice</a></th><td><strong class="Keep">Keep</strong></td><td><strong class="Hold">Hold</strong></td><td><strong class="Hold">Hold</strong></td></tr><tr><th scope="row"><a href="#record-5">Late older approval</a></th><td><strong class="Keep">Keep</strong></td><td><strong class="Hold">Hold</strong></td><td><strong class="Hold">Hold</strong></td></tr><tr><th scope="row"><a href="#record-6">Future effect</a></th><td><strong class="Keep">Keep</strong></td><td><strong class="Keep">Keep</strong></td><td><strong class="Keep">Keep</strong></td></tr><tr><th scope="row"><a href="#record-7">Recovered on day 4</a></th><td><strong class="Keep">Keep</strong></td><td><strong class="Verify">Verify</strong></td><td><strong class="Hold">Hold</strong></td></tr><tr><th scope="row"><a href="#record-8">Same ID, opposite claims</a></th><td><strong class="Keep">Keep</strong></td><td><strong class="Verify">Verify</strong></td><td><strong class="Verify">Verify</strong></td></tr></tbody></table><p class="meta">The silver and gold histories agree on order 09. Select a history to see both sets of records.</p></div>
+<div><h3>445 of 459 would still agree.</h3><p>Nine histories reuse a list of 17 orders on three dates. The first 153 decisions required only eight revisions. Copying day 2 would miss 14 later checks across seven histories. All concern order 09.</p>
+<p>By day 4 the original panel permits 128 simulated notices. Keeping day 2 fixed would permit 135. That difference covers seven alternative histories of one order.</p>
+<p class="meta">The earlier queue experiment recorded 128 simulated notices. This later comparison saved none. No real orders were released. We have no measurements of time saved or errors prevented in the field.</p></div></div></section>
+<section class="block"><h2>Follow the evidence</h2><p class="lead">A buyer saved each source through Meko. A reviewer retrieved it and wrote decisions to a conversation. PostgreSQL recomputed each result. A quality reviewer retrieved the stored comparison and source before acknowledging both.</p>
+<p>We checked 459 dated positions in each of two panels. The 918 matches cover 322 decision versions. The two implementations share the same authored policy and synthetic documents. The record below shows order 09 and its relevant approvals, including the wrong-order control.</p>
+<p class="meta">The client recorded the operation, role and elapsed microseconds for 592 application calls. We linked these to stages by their position in each run. Setup, SQL and network handshakes are excluded. No language model was called.</p>
+<p class="meta"><a href="policy-sequence.csv">Call sequence</a> · <a href="policy-runs.ndjson">Full captured runs</a> · <a href="policy-grid.csv">Comparison grid</a> · <a href="policy-checks.txt">Tests</a> · <a href="README.md">Reproduce</a></p>
+<section class="file" id="record-0"><div class="label">01 &nbsp; Standard</div><details><summary>Silver · raw line 2</summary><pre>{
+  &quot;purchase&quot;: {
+    &quot;block&quot;: &quot;B&quot;,
+    &quot;finish&quot;: &quot;Silver&quot;,
+    &quot;id&quot;: &quot;09&quot;,
+    &quot;item&quot;: &quot;Handle&quot;,
+    &quot;quantity&quot;: 28,
+    &quot;wing&quot;: &quot;East&quot;
+  },
+  &quot;approvals&quot;: [
+    {
+      &quot;attached&quot;: true,
+      &quot;content&quot;: &quot;Approval D1 designates order 09 for display from day 1.&quot;,
+      &quot;doc&quot;: &quot;D1&quot;,
+      &quot;effective&quot;: 1,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 1,
+      &quot;source&quot;: &quot;D1-09-D1-0900&quot;,
+      &quot;time&quot;: &quot;09:00&quot;,
+      &quot;use&quot;: &quot;Display&quot;
+    },
+    {
+      &quot;attached&quot;: true,
+      &quot;content&quot;: &quot;Approval I2 designates order 09 for installation from day 2.&quot;,
+      &quot;doc&quot;: &quot;I2&quot;,
+      &quot;effective&quot;: 2,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 3,
+      &quot;source&quot;: &quot;I2-09-D3-0900&quot;,
+      &quot;time&quot;: &quot;09:00&quot;,
+      &quot;use&quot;: &quot;Installation&quot;
+    }
+  ],
+  &quot;Meko&quot;: [
+    {
+      &quot;label&quot;: &quot;D2-PO09 under R2&quot;,
+      &quot;value&quot;: {
+        &quot;alternatives&quot;: [
+          &quot;Hold&quot;,
+          &quot;Verify&quot;
+        ],
+        &quot;evidence&quot;: [
+          &quot;PO-09&quot;,
+          &quot;R2&quot;,
+          &quot;D1-09-D1-0900&quot;
+        ],
+        &quot;id&quot;: &quot;D2-PO09&quot;,
+        &quot;known&quot;: 2,
+        &quot;next&quot;: &quot;Retain the original specification. Simulate a notice only.&quot;,
+        &quot;on&quot;: 2,
+        &quot;order&quot;: &quot;09&quot;,
+        &quot;prior&quot;: null,
+        &quot;reason&quot;: &quot;D1 designates a display sample. The installation rule does not apply.&quot;,
+        &quot;rejected&quot;: &quot;R2 covers installed handles only.&quot;,
+        &quot;responsible&quot;: &quot;Rules reviewer&quot;,
+        &quot;status&quot;: &quot;Keep&quot;
+      },
+      &quot;id&quot;: &quot;c86dc8a95cc426b983c739c83384cd46&quot;
+    },
+    {
+      &quot;label&quot;: &quot;D3-PO09 under R2&quot;,
+      &quot;value&quot;: {
+        &quot;alternatives&quot;: [
+          &quot;Keep&quot;,
+          &quot;Verify&quot;
+        ],
+        &quot;evidence&quot;: [
+          &quot;PO-09&quot;,
+          &quot;R2&quot;,
+          &quot;I2-09-D3-0900&quot;
+        ],
+        &quot;id&quot;: &quot;D3-PO09&quot;,
+        &quot;known&quot;: 3,
+        &quot;next&quot;: &quot;Block release and request a bronze substitute.&quot;,
+        &quot;on&quot;: 2,
+        &quot;order&quot;: &quot;09&quot;,
+        &quot;prior&quot;: &quot;D2-PO09&quot;,
+        &quot;reason&quot;: &quot;I2 requires installation. A silver handle conflicts with R2.&quot;,
+        &quot;rejected&quot;: &quot;A display exception cannot cover installation.&quot;,
+        &quot;responsible&quot;: &quot;Rules reviewer&quot;,
+        &quot;status&quot;: &quot;Hold&quot;
+      },
+      &quot;id&quot;: &quot;9a10678a1b68637c1bfce74f1f303aee&quot;
+    }
+  ],
+  &quot;PostgreSQL&quot;: [
+    {
+      &quot;cutoff&quot;: 2,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Keep&quot;,
+      &quot;recorded&quot;: &quot;Keep&quot;,
+      &quot;decision&quot;: &quot;D2-PO09&quot;,
+      &quot;message&quot;: &quot;c86dc8a95cc426b983c739c83384cd46&quot;,
+      &quot;matches&quot;: true
+    },
+    {
+      &quot;cutoff&quot;: 3,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Hold&quot;,
+      &quot;recorded&quot;: &quot;Hold&quot;,
+      &quot;decision&quot;: &quot;D3-PO09&quot;,
+      &quot;message&quot;: &quot;9a10678a1b68637c1bfce74f1f303aee&quot;,
+      &quot;matches&quot;: true
+    },
+    {
+      &quot;cutoff&quot;: 4,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Hold&quot;,
+      &quot;recorded&quot;: &quot;Hold&quot;,
+      &quot;decision&quot;: &quot;D3-PO09&quot;,
+      &quot;message&quot;: &quot;9a10678a1b68637c1bfce74f1f303aee&quot;,
+      &quot;matches&quot;: true
+    }
+  ],
+  &quot;quality&quot;: {
+    &quot;label&quot;: &quot;Acknowledge checked evidence&quot;,
+    &quot;value&quot;: {
+      &quot;report&quot;: &quot;8459d0926049d556ab2ec57a5b9af1f11d794eb421bbf5dad673de189cb1470b&quot;,
+      &quot;source&quot;: &quot;aa5e15d936dece5b57f2f71497dfb45fe1723c2aa9796e781cb485650c86fe9f&quot;
+    },
+    &quot;id&quot;: &quot;d3120409636469325b9ae28f6478cec2&quot;
+  }
+}</pre></details><details><summary>Gold · raw line 11</summary><pre>{
+  &quot;purchase&quot;: {
+    &quot;block&quot;: &quot;B&quot;,
+    &quot;finish&quot;: &quot;Gold&quot;,
+    &quot;id&quot;: &quot;09&quot;,
+    &quot;item&quot;: &quot;Handle&quot;,
+    &quot;quantity&quot;: 28,
+    &quot;wing&quot;: &quot;East&quot;
+  },
+  &quot;approvals&quot;: [
+    {
+      &quot;attached&quot;: true,
+      &quot;content&quot;: &quot;Approval D1 designates order 09 for display from day 1.&quot;,
+      &quot;doc&quot;: &quot;D1&quot;,
+      &quot;effective&quot;: 1,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 1,
+      &quot;source&quot;: &quot;D1-09-D1-0900&quot;,
+      &quot;time&quot;: &quot;09:00&quot;,
+      &quot;use&quot;: &quot;Display&quot;
+    },
+    {
+      &quot;attached&quot;: true,
+      &quot;content&quot;: &quot;Approval I2 designates order 09 for installation from day 2.&quot;,
+      &quot;doc&quot;: &quot;I2&quot;,
+      &quot;effective&quot;: 2,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 3,
+      &quot;source&quot;: &quot;I2-09-D3-0900&quot;,
+      &quot;time&quot;: &quot;09:00&quot;,
+      &quot;use&quot;: &quot;Installation&quot;
+    }
+  ],
+  &quot;Meko&quot;: [
+    {
+      &quot;label&quot;: &quot;D2-PO09 under R2&quot;,
+      &quot;value&quot;: {
+        &quot;alternatives&quot;: [
+          &quot;Hold&quot;,
+          &quot;Verify&quot;
+        ],
+        &quot;evidence&quot;: [
+          &quot;PO-09&quot;,
+          &quot;R2&quot;,
+          &quot;D1-09-D1-0900&quot;
+        ],
+        &quot;id&quot;: &quot;D2-PO09&quot;,
+        &quot;known&quot;: 2,
+        &quot;next&quot;: &quot;Retain the original specification. Simulate a notice only.&quot;,
+        &quot;on&quot;: 2,
+        &quot;order&quot;: &quot;09&quot;,
+        &quot;prior&quot;: null,
+        &quot;reason&quot;: &quot;D1 designates a display sample. The installation rule does not apply.&quot;,
+        &quot;rejected&quot;: &quot;R2 covers installed handles only.&quot;,
+        &quot;responsible&quot;: &quot;Rules reviewer&quot;,
+        &quot;status&quot;: &quot;Keep&quot;
+      },
+      &quot;id&quot;: &quot;9c7b70827893a6d99ea7c5782aebc68d&quot;
+    },
+    {
+      &quot;label&quot;: &quot;D3-PO09 under R2&quot;,
+      &quot;value&quot;: {
+        &quot;alternatives&quot;: [
+          &quot;Keep&quot;,
+          &quot;Verify&quot;
+        ],
+        &quot;evidence&quot;: [
+          &quot;PO-09&quot;,
+          &quot;R2&quot;,
+          &quot;I2-09-D3-0900&quot;
+        ],
+        &quot;id&quot;: &quot;D3-PO09&quot;,
+        &quot;known&quot;: 3,
+        &quot;next&quot;: &quot;Block release and request a bronze substitute.&quot;,
+        &quot;on&quot;: 2,
+        &quot;order&quot;: &quot;09&quot;,
+        &quot;prior&quot;: &quot;D2-PO09&quot;,
+        &quot;reason&quot;: &quot;I2 requires installation. A gold handle conflicts with R2.&quot;,
+        &quot;rejected&quot;: &quot;A display exception cannot cover installation.&quot;,
+        &quot;responsible&quot;: &quot;Rules reviewer&quot;,
+        &quot;status&quot;: &quot;Hold&quot;
+      },
+      &quot;id&quot;: &quot;ef895f5a1e7d5dc932edc11b06ee3eda&quot;
+    }
+  ],
+  &quot;PostgreSQL&quot;: [
+    {
+      &quot;cutoff&quot;: 2,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Keep&quot;,
+      &quot;recorded&quot;: &quot;Keep&quot;,
+      &quot;decision&quot;: &quot;D2-PO09&quot;,
+      &quot;message&quot;: &quot;9c7b70827893a6d99ea7c5782aebc68d&quot;,
+      &quot;matches&quot;: true
+    },
+    {
+      &quot;cutoff&quot;: 3,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Hold&quot;,
+      &quot;recorded&quot;: &quot;Hold&quot;,
+      &quot;decision&quot;: &quot;D3-PO09&quot;,
+      &quot;message&quot;: &quot;ef895f5a1e7d5dc932edc11b06ee3eda&quot;,
+      &quot;matches&quot;: true
+    },
+    {
+      &quot;cutoff&quot;: 4,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Hold&quot;,
+      &quot;recorded&quot;: &quot;Hold&quot;,
+      &quot;decision&quot;: &quot;D3-PO09&quot;,
+      &quot;message&quot;: &quot;ef895f5a1e7d5dc932edc11b06ee3eda&quot;,
+      &quot;matches&quot;: true
+    }
+  ],
+  &quot;quality&quot;: {
+    &quot;label&quot;: &quot;Acknowledge checked evidence&quot;,
+    &quot;value&quot;: {
+      &quot;report&quot;: &quot;3634a3275d255d0a137ac899c550901ae658e42fb673eafedcf5a0a173e31406&quot;,
+      &quot;source&quot;: &quot;d86df6c551a70c7868d3c07c30045666f6de36ccf164b0dd008fc72c9f6ba7e3&quot;
+    },
+    &quot;id&quot;: &quot;259bbbcf9ae9af15eb8db83784563e93&quot;
+  }
+}</pre></details></section><section class="file" id="record-1"><div class="label">02 &nbsp; Missing attachment</div><details><summary>Silver · raw line 3</summary><pre>{
+  &quot;purchase&quot;: {
+    &quot;block&quot;: &quot;B&quot;,
+    &quot;finish&quot;: &quot;Silver&quot;,
+    &quot;id&quot;: &quot;09&quot;,
+    &quot;item&quot;: &quot;Handle&quot;,
+    &quot;quantity&quot;: 28,
+    &quot;wing&quot;: &quot;East&quot;
+  },
+  &quot;approvals&quot;: [
+    {
+      &quot;attached&quot;: true,
+      &quot;content&quot;: &quot;Approval D1 designates order 09 for display from day 1.&quot;,
+      &quot;doc&quot;: &quot;D1&quot;,
+      &quot;effective&quot;: 1,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 1,
+      &quot;source&quot;: &quot;D1-09-D1-0900&quot;,
+      &quot;time&quot;: &quot;09:00&quot;,
+      &quot;use&quot;: &quot;Display&quot;
+    },
+    {
+      &quot;attached&quot;: false,
+      &quot;content&quot;: &quot;Attachment unavailable. Purpose is from the cover sheet only.&quot;,
+      &quot;doc&quot;: &quot;I2&quot;,
+      &quot;effective&quot;: 2,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 3,
+      &quot;source&quot;: &quot;I2-09-D3-0900&quot;,
+      &quot;time&quot;: &quot;09:00&quot;,
+      &quot;use&quot;: &quot;Installation&quot;
+    }
+  ],
+  &quot;Meko&quot;: [
+    {
+      &quot;label&quot;: &quot;D2-PO09 under R2&quot;,
+      &quot;value&quot;: {
+        &quot;alternatives&quot;: [
+          &quot;Hold&quot;,
+          &quot;Verify&quot;
+        ],
+        &quot;evidence&quot;: [
+          &quot;PO-09&quot;,
+          &quot;R2&quot;,
+          &quot;D1-09-D1-0900&quot;
+        ],
+        &quot;id&quot;: &quot;D2-PO09&quot;,
+        &quot;known&quot;: 2,
+        &quot;next&quot;: &quot;Retain the original specification. Simulate a notice only.&quot;,
+        &quot;on&quot;: 2,
+        &quot;order&quot;: &quot;09&quot;,
+        &quot;prior&quot;: null,
+        &quot;reason&quot;: &quot;D1 designates a display sample. The installation rule does not apply.&quot;,
+        &quot;rejected&quot;: &quot;R2 covers installed handles only.&quot;,
+        &quot;responsible&quot;: &quot;Rules reviewer&quot;,
+        &quot;status&quot;: &quot;Keep&quot;
+      },
+      &quot;id&quot;: &quot;63fc2204d7654444909133cd4c1193ec&quot;
+    },
+    {
+      &quot;label&quot;: &quot;D3-PO09 under R2&quot;,
+      &quot;value&quot;: {
+        &quot;alternatives&quot;: [
+          &quot;Keep&quot;,
+          &quot;Hold&quot;
+        ],
+        &quot;evidence&quot;: [
+          &quot;PO-09&quot;,
+          &quot;R2&quot;,
+          &quot;I2-09-D3-0900&quot;
+        ],
+        &quot;id&quot;: &quot;D3-PO09&quot;,
+        &quot;known&quot;: 3,
+        &quot;next&quot;: &quot;Block release and request signed evidence.&quot;,
+        &quot;on&quot;: 2,
+        &quot;order&quot;: &quot;09&quot;,
+        &quot;prior&quot;: &quot;D2-PO09&quot;,
+        &quot;reason&quot;: &quot;The latest applicable approval has no verified attachment.&quot;,
+        &quot;rejected&quot;: &quot;An older approval cannot override the missing evidence.&quot;,
+        &quot;responsible&quot;: &quot;Rules reviewer&quot;,
+        &quot;status&quot;: &quot;Verify&quot;
+      },
+      &quot;id&quot;: &quot;9110eac0a629d4aa317d35c26c734ff3&quot;
+    }
+  ],
+  &quot;PostgreSQL&quot;: [
+    {
+      &quot;cutoff&quot;: 2,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Keep&quot;,
+      &quot;recorded&quot;: &quot;Keep&quot;,
+      &quot;decision&quot;: &quot;D2-PO09&quot;,
+      &quot;message&quot;: &quot;63fc2204d7654444909133cd4c1193ec&quot;,
+      &quot;matches&quot;: true
+    },
+    {
+      &quot;cutoff&quot;: 3,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Verify&quot;,
+      &quot;recorded&quot;: &quot;Verify&quot;,
+      &quot;decision&quot;: &quot;D3-PO09&quot;,
+      &quot;message&quot;: &quot;9110eac0a629d4aa317d35c26c734ff3&quot;,
+      &quot;matches&quot;: true
+    },
+    {
+      &quot;cutoff&quot;: 4,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Verify&quot;,
+      &quot;recorded&quot;: &quot;Verify&quot;,
+      &quot;decision&quot;: &quot;D3-PO09&quot;,
+      &quot;message&quot;: &quot;9110eac0a629d4aa317d35c26c734ff3&quot;,
+      &quot;matches&quot;: true
+    }
+  ],
+  &quot;quality&quot;: {
+    &quot;label&quot;: &quot;Acknowledge checked evidence&quot;,
+    &quot;value&quot;: {
+      &quot;report&quot;: &quot;776830b4f93f204a93f1335d9c5117b6b2ff6dad5e60908658cdc9001f7b9b8c&quot;,
+      &quot;source&quot;: &quot;1bc3f2491412bd157cee9f46c3b198fe447c9dda10707b78caa656d11e00ae2d&quot;
+    },
+    &quot;id&quot;: &quot;af8a5faf3577641050c2f409f0fdc0b5&quot;
+  }
+}</pre></details><details><summary>Gold · raw line 12</summary><pre>{
+  &quot;purchase&quot;: {
+    &quot;block&quot;: &quot;B&quot;,
+    &quot;finish&quot;: &quot;Gold&quot;,
+    &quot;id&quot;: &quot;09&quot;,
+    &quot;item&quot;: &quot;Handle&quot;,
+    &quot;quantity&quot;: 28,
+    &quot;wing&quot;: &quot;East&quot;
+  },
+  &quot;approvals&quot;: [
+    {
+      &quot;attached&quot;: true,
+      &quot;content&quot;: &quot;Approval D1 designates order 09 for display from day 1.&quot;,
+      &quot;doc&quot;: &quot;D1&quot;,
+      &quot;effective&quot;: 1,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 1,
+      &quot;source&quot;: &quot;D1-09-D1-0900&quot;,
+      &quot;time&quot;: &quot;09:00&quot;,
+      &quot;use&quot;: &quot;Display&quot;
+    },
+    {
+      &quot;attached&quot;: false,
+      &quot;content&quot;: &quot;Attachment unavailable. Purpose is from the cover sheet only.&quot;,
+      &quot;doc&quot;: &quot;I2&quot;,
+      &quot;effective&quot;: 2,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 3,
+      &quot;source&quot;: &quot;I2-09-D3-0900&quot;,
+      &quot;time&quot;: &quot;09:00&quot;,
+      &quot;use&quot;: &quot;Installation&quot;
+    }
+  ],
+  &quot;Meko&quot;: [
+    {
+      &quot;label&quot;: &quot;D2-PO09 under R2&quot;,
+      &quot;value&quot;: {
+        &quot;alternatives&quot;: [
+          &quot;Hold&quot;,
+          &quot;Verify&quot;
+        ],
+        &quot;evidence&quot;: [
+          &quot;PO-09&quot;,
+          &quot;R2&quot;,
+          &quot;D1-09-D1-0900&quot;
+        ],
+        &quot;id&quot;: &quot;D2-PO09&quot;,
+        &quot;known&quot;: 2,
+        &quot;next&quot;: &quot;Retain the original specification. Simulate a notice only.&quot;,
+        &quot;on&quot;: 2,
+        &quot;order&quot;: &quot;09&quot;,
+        &quot;prior&quot;: null,
+        &quot;reason&quot;: &quot;D1 designates a display sample. The installation rule does not apply.&quot;,
+        &quot;rejected&quot;: &quot;R2 covers installed handles only.&quot;,
+        &quot;responsible&quot;: &quot;Rules reviewer&quot;,
+        &quot;status&quot;: &quot;Keep&quot;
+      },
+      &quot;id&quot;: &quot;ebc06ad6549e459dcd84cfd6fa9445bc&quot;
+    },
+    {
+      &quot;label&quot;: &quot;D3-PO09 under R2&quot;,
+      &quot;value&quot;: {
+        &quot;alternatives&quot;: [
+          &quot;Keep&quot;,
+          &quot;Hold&quot;
+        ],
+        &quot;evidence&quot;: [
+          &quot;PO-09&quot;,
+          &quot;R2&quot;,
+          &quot;I2-09-D3-0900&quot;
+        ],
+        &quot;id&quot;: &quot;D3-PO09&quot;,
+        &quot;known&quot;: 3,
+        &quot;next&quot;: &quot;Block release and request signed evidence.&quot;,
+        &quot;on&quot;: 2,
+        &quot;order&quot;: &quot;09&quot;,
+        &quot;prior&quot;: &quot;D2-PO09&quot;,
+        &quot;reason&quot;: &quot;The latest applicable approval has no verified attachment.&quot;,
+        &quot;rejected&quot;: &quot;An older approval cannot override the missing evidence.&quot;,
+        &quot;responsible&quot;: &quot;Rules reviewer&quot;,
+        &quot;status&quot;: &quot;Verify&quot;
+      },
+      &quot;id&quot;: &quot;7160fd4a50991a6abaad11d5e5c6f508&quot;
+    }
+  ],
+  &quot;PostgreSQL&quot;: [
+    {
+      &quot;cutoff&quot;: 2,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Keep&quot;,
+      &quot;recorded&quot;: &quot;Keep&quot;,
+      &quot;decision&quot;: &quot;D2-PO09&quot;,
+      &quot;message&quot;: &quot;ebc06ad6549e459dcd84cfd6fa9445bc&quot;,
+      &quot;matches&quot;: true
+    },
+    {
+      &quot;cutoff&quot;: 3,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Verify&quot;,
+      &quot;recorded&quot;: &quot;Verify&quot;,
+      &quot;decision&quot;: &quot;D3-PO09&quot;,
+      &quot;message&quot;: &quot;7160fd4a50991a6abaad11d5e5c6f508&quot;,
+      &quot;matches&quot;: true
+    },
+    {
+      &quot;cutoff&quot;: 4,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Verify&quot;,
+      &quot;recorded&quot;: &quot;Verify&quot;,
+      &quot;decision&quot;: &quot;D3-PO09&quot;,
+      &quot;message&quot;: &quot;7160fd4a50991a6abaad11d5e5c6f508&quot;,
+      &quot;matches&quot;: true
+    }
+  ],
+  &quot;quality&quot;: {
+    &quot;label&quot;: &quot;Acknowledge checked evidence&quot;,
+    &quot;value&quot;: {
+      &quot;report&quot;: &quot;d48295e0c091c0831f5f8b8d8cec27e6e3768d55d17b3ca7c757c8cec1656137&quot;,
+      &quot;source&quot;: &quot;66acc87698be157671376e4645196a6bd3cbf196bbdf9c566d201aa8fb01028c&quot;
+    },
+    &quot;id&quot;: &quot;57581a51612bedb4efe148f6d484760d&quot;
+  }
+}</pre></details></section><section class="file" id="record-2"><div class="label">03 &nbsp; Conflicting approvals</div><details><summary>Silver · raw line 4</summary><pre>{
+  &quot;purchase&quot;: {
+    &quot;block&quot;: &quot;B&quot;,
+    &quot;finish&quot;: &quot;Silver&quot;,
+    &quot;id&quot;: &quot;09&quot;,
+    &quot;item&quot;: &quot;Handle&quot;,
+    &quot;quantity&quot;: 28,
+    &quot;wing&quot;: &quot;East&quot;
+  },
+  &quot;approvals&quot;: [
+    {
+      &quot;attached&quot;: true,
+      &quot;content&quot;: &quot;Approval D1 designates order 09 for display from day 1.&quot;,
+      &quot;doc&quot;: &quot;D1&quot;,
+      &quot;effective&quot;: 1,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 1,
+      &quot;source&quot;: &quot;D1-09-D1-0900&quot;,
+      &quot;time&quot;: &quot;09:00&quot;,
+      &quot;use&quot;: &quot;Display&quot;
+    },
+    {
+      &quot;attached&quot;: true,
+      &quot;content&quot;: &quot;Approval I2 designates order 09 for installation from day 2.&quot;,
+      &quot;doc&quot;: &quot;I2&quot;,
+      &quot;effective&quot;: 2,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 3,
+      &quot;source&quot;: &quot;I2-09-D3-0900&quot;,
+      &quot;time&quot;: &quot;09:00&quot;,
+      &quot;use&quot;: &quot;Installation&quot;
+    },
+    {
+      &quot;attached&quot;: true,
+      &quot;content&quot;: &quot;Approval D2 designates order 09 for display from day 2.&quot;,
+      &quot;doc&quot;: &quot;D2&quot;,
+      &quot;effective&quot;: 2,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 3,
+      &quot;source&quot;: &quot;D2-09-D3-1000&quot;,
+      &quot;time&quot;: &quot;10:00&quot;,
+      &quot;use&quot;: &quot;Display&quot;
+    }
+  ],
+  &quot;Meko&quot;: [
+    {
+      &quot;label&quot;: &quot;D2-PO09 under R2&quot;,
+      &quot;value&quot;: {
+        &quot;alternatives&quot;: [
+          &quot;Hold&quot;,
+          &quot;Verify&quot;
+        ],
+        &quot;evidence&quot;: [
+          &quot;PO-09&quot;,
+          &quot;R2&quot;,
+          &quot;D1-09-D1-0900&quot;
+        ],
+        &quot;id&quot;: &quot;D2-PO09&quot;,
+        &quot;known&quot;: 2,
+        &quot;next&quot;: &quot;Retain the original specification. Simulate a notice only.&quot;,
+        &quot;on&quot;: 2,
+        &quot;order&quot;: &quot;09&quot;,
+        &quot;prior&quot;: null,
+        &quot;reason&quot;: &quot;D1 designates a display sample. The installation rule does not apply.&quot;,
+        &quot;rejected&quot;: &quot;R2 covers installed handles only.&quot;,
+        &quot;responsible&quot;: &quot;Rules reviewer&quot;,
+        &quot;status&quot;: &quot;Keep&quot;
+      },
+      &quot;id&quot;: &quot;a5057da83450d36529bc2f4b98d0f916&quot;
+    },
+    {
+      &quot;label&quot;: &quot;D3-PO09 under R2&quot;,
+      &quot;value&quot;: {
+        &quot;alternatives&quot;: [
+          &quot;Keep&quot;,
+          &quot;Hold&quot;
+        ],
+        &quot;evidence&quot;: [
+          &quot;PO-09&quot;,
+          &quot;R2&quot;,
+          &quot;D2-09-D3-1000&quot;,
+          &quot;I2-09-D3-0900&quot;
+        ],
+        &quot;id&quot;: &quot;D3-PO09&quot;,
+        &quot;known&quot;: 3,
+        &quot;next&quot;: &quot;Block release and request signed evidence.&quot;,
+        &quot;on&quot;: 2,
+        &quot;order&quot;: &quot;09&quot;,
+        &quot;prior&quot;: &quot;D2-PO09&quot;,
+        &quot;reason&quot;: &quot;The latest effective approvals disagree about the purpose.&quot;,
+        &quot;rejected&quot;: &quot;Neither receipt order nor a matching ID can resolve contradictory instructions.&quot;,
+        &quot;responsible&quot;: &quot;Rules reviewer&quot;,
+        &quot;status&quot;: &quot;Verify&quot;
+      },
+      &quot;id&quot;: &quot;39ceb35cf1ef1382c8da808d1760e583&quot;
+    }
+  ],
+  &quot;PostgreSQL&quot;: [
+    {
+      &quot;cutoff&quot;: 2,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Keep&quot;,
+      &quot;recorded&quot;: &quot;Keep&quot;,
+      &quot;decision&quot;: &quot;D2-PO09&quot;,
+      &quot;message&quot;: &quot;a5057da83450d36529bc2f4b98d0f916&quot;,
+      &quot;matches&quot;: true
+    },
+    {
+      &quot;cutoff&quot;: 3,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Verify&quot;,
+      &quot;recorded&quot;: &quot;Verify&quot;,
+      &quot;decision&quot;: &quot;D3-PO09&quot;,
+      &quot;message&quot;: &quot;39ceb35cf1ef1382c8da808d1760e583&quot;,
+      &quot;matches&quot;: true
+    },
+    {
+      &quot;cutoff&quot;: 4,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Verify&quot;,
+      &quot;recorded&quot;: &quot;Verify&quot;,
+      &quot;decision&quot;: &quot;D3-PO09&quot;,
+      &quot;message&quot;: &quot;39ceb35cf1ef1382c8da808d1760e583&quot;,
+      &quot;matches&quot;: true
+    }
+  ],
+  &quot;quality&quot;: {
+    &quot;label&quot;: &quot;Acknowledge checked evidence&quot;,
+    &quot;value&quot;: {
+      &quot;report&quot;: &quot;dae04cfbd279f6958311130e0760408cddb08916f17143cfd7edf3ebb1395bbe&quot;,
+      &quot;source&quot;: &quot;584dadf9c55de55ee7b0a2d76233831e8e3303f225d71d7b500af36d856c9ffd&quot;
+    },
+    &quot;id&quot;: &quot;0463acb5092fa963c5526f421f367ef4&quot;
+  }
+}</pre></details><details><summary>Gold · raw line 13</summary><pre>{
+  &quot;purchase&quot;: {
+    &quot;block&quot;: &quot;B&quot;,
+    &quot;finish&quot;: &quot;Gold&quot;,
+    &quot;id&quot;: &quot;09&quot;,
+    &quot;item&quot;: &quot;Handle&quot;,
+    &quot;quantity&quot;: 28,
+    &quot;wing&quot;: &quot;East&quot;
+  },
+  &quot;approvals&quot;: [
+    {
+      &quot;attached&quot;: true,
+      &quot;content&quot;: &quot;Approval D1 designates order 09 for display from day 1.&quot;,
+      &quot;doc&quot;: &quot;D1&quot;,
+      &quot;effective&quot;: 1,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 1,
+      &quot;source&quot;: &quot;D1-09-D1-0900&quot;,
+      &quot;time&quot;: &quot;09:00&quot;,
+      &quot;use&quot;: &quot;Display&quot;
+    },
+    {
+      &quot;attached&quot;: true,
+      &quot;content&quot;: &quot;Approval I2 designates order 09 for installation from day 2.&quot;,
+      &quot;doc&quot;: &quot;I2&quot;,
+      &quot;effective&quot;: 2,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 3,
+      &quot;source&quot;: &quot;I2-09-D3-0900&quot;,
+      &quot;time&quot;: &quot;09:00&quot;,
+      &quot;use&quot;: &quot;Installation&quot;
+    },
+    {
+      &quot;attached&quot;: true,
+      &quot;content&quot;: &quot;Approval D2 designates order 09 for display from day 2.&quot;,
+      &quot;doc&quot;: &quot;D2&quot;,
+      &quot;effective&quot;: 2,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 3,
+      &quot;source&quot;: &quot;D2-09-D3-1000&quot;,
+      &quot;time&quot;: &quot;10:00&quot;,
+      &quot;use&quot;: &quot;Display&quot;
+    }
+  ],
+  &quot;Meko&quot;: [
+    {
+      &quot;label&quot;: &quot;D2-PO09 under R2&quot;,
+      &quot;value&quot;: {
+        &quot;alternatives&quot;: [
+          &quot;Hold&quot;,
+          &quot;Verify&quot;
+        ],
+        &quot;evidence&quot;: [
+          &quot;PO-09&quot;,
+          &quot;R2&quot;,
+          &quot;D1-09-D1-0900&quot;
+        ],
+        &quot;id&quot;: &quot;D2-PO09&quot;,
+        &quot;known&quot;: 2,
+        &quot;next&quot;: &quot;Retain the original specification. Simulate a notice only.&quot;,
+        &quot;on&quot;: 2,
+        &quot;order&quot;: &quot;09&quot;,
+        &quot;prior&quot;: null,
+        &quot;reason&quot;: &quot;D1 designates a display sample. The installation rule does not apply.&quot;,
+        &quot;rejected&quot;: &quot;R2 covers installed handles only.&quot;,
+        &quot;responsible&quot;: &quot;Rules reviewer&quot;,
+        &quot;status&quot;: &quot;Keep&quot;
+      },
+      &quot;id&quot;: &quot;2c57c5835cd2e64122f96ee8446a85a6&quot;
+    },
+    {
+      &quot;label&quot;: &quot;D3-PO09 under R2&quot;,
+      &quot;value&quot;: {
+        &quot;alternatives&quot;: [
+          &quot;Keep&quot;,
+          &quot;Hold&quot;
+        ],
+        &quot;evidence&quot;: [
+          &quot;PO-09&quot;,
+          &quot;R2&quot;,
+          &quot;D2-09-D3-1000&quot;,
+          &quot;I2-09-D3-0900&quot;
+        ],
+        &quot;id&quot;: &quot;D3-PO09&quot;,
+        &quot;known&quot;: 3,
+        &quot;next&quot;: &quot;Block release and request signed evidence.&quot;,
+        &quot;on&quot;: 2,
+        &quot;order&quot;: &quot;09&quot;,
+        &quot;prior&quot;: &quot;D2-PO09&quot;,
+        &quot;reason&quot;: &quot;The latest effective approvals disagree about the purpose.&quot;,
+        &quot;rejected&quot;: &quot;Neither receipt order nor a matching ID can resolve contradictory instructions.&quot;,
+        &quot;responsible&quot;: &quot;Rules reviewer&quot;,
+        &quot;status&quot;: &quot;Verify&quot;
+      },
+      &quot;id&quot;: &quot;c820bf03c83ff67a8d062a5673081cbf&quot;
+    }
+  ],
+  &quot;PostgreSQL&quot;: [
+    {
+      &quot;cutoff&quot;: 2,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Keep&quot;,
+      &quot;recorded&quot;: &quot;Keep&quot;,
+      &quot;decision&quot;: &quot;D2-PO09&quot;,
+      &quot;message&quot;: &quot;2c57c5835cd2e64122f96ee8446a85a6&quot;,
+      &quot;matches&quot;: true
+    },
+    {
+      &quot;cutoff&quot;: 3,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Verify&quot;,
+      &quot;recorded&quot;: &quot;Verify&quot;,
+      &quot;decision&quot;: &quot;D3-PO09&quot;,
+      &quot;message&quot;: &quot;c820bf03c83ff67a8d062a5673081cbf&quot;,
+      &quot;matches&quot;: true
+    },
+    {
+      &quot;cutoff&quot;: 4,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Verify&quot;,
+      &quot;recorded&quot;: &quot;Verify&quot;,
+      &quot;decision&quot;: &quot;D3-PO09&quot;,
+      &quot;message&quot;: &quot;c820bf03c83ff67a8d062a5673081cbf&quot;,
+      &quot;matches&quot;: true
+    }
+  ],
+  &quot;quality&quot;: {
+    &quot;label&quot;: &quot;Acknowledge checked evidence&quot;,
+    &quot;value&quot;: {
+      &quot;report&quot;: &quot;51b50a61083b697d5e115a1c344a7822dc6e3c3e1526150c2210b2f20e9fb61a&quot;,
+      &quot;source&quot;: &quot;6971662ed66e028b177510f33703cb9124a622fbc549ec4e7e1505e40c42e6c1&quot;
+    },
+    &quot;id&quot;: &quot;aba5f291cdbc9f5786b7d6c92aaa44c8&quot;
+  }
+}</pre></details></section><section class="file" id="record-3"><div class="label">04 &nbsp; Different order</div><details><summary>Silver · raw line 5</summary><pre>{
+  &quot;purchase&quot;: {
+    &quot;block&quot;: &quot;B&quot;,
+    &quot;finish&quot;: &quot;Silver&quot;,
+    &quot;id&quot;: &quot;09&quot;,
+    &quot;item&quot;: &quot;Handle&quot;,
+    &quot;quantity&quot;: 28,
+    &quot;wing&quot;: &quot;East&quot;
+  },
+  &quot;approvals&quot;: [
+    {
+      &quot;attached&quot;: true,
+      &quot;content&quot;: &quot;Approval D1 designates order 09 for display from day 1.&quot;,
+      &quot;doc&quot;: &quot;D1&quot;,
+      &quot;effective&quot;: 1,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 1,
+      &quot;source&quot;: &quot;D1-09-D1-0900&quot;,
+      &quot;time&quot;: &quot;09:00&quot;,
+      &quot;use&quot;: &quot;Display&quot;
+    },
+    {
+      &quot;attached&quot;: true,
+      &quot;content&quot;: &quot;Approval I2 designates order 10 for installation from day 2.&quot;,
+      &quot;doc&quot;: &quot;I2&quot;,
+      &quot;effective&quot;: 2,
+      &quot;order&quot;: &quot;10&quot;,
+      &quot;received&quot;: 3,
+      &quot;source&quot;: &quot;I2-10-D3-0900&quot;,
+      &quot;time&quot;: &quot;09:00&quot;,
+      &quot;use&quot;: &quot;Installation&quot;
+    }
+  ],
+  &quot;Meko&quot;: [
+    {
+      &quot;label&quot;: &quot;D2-PO09 under R2&quot;,
+      &quot;value&quot;: {
+        &quot;alternatives&quot;: [
+          &quot;Hold&quot;,
+          &quot;Verify&quot;
+        ],
+        &quot;evidence&quot;: [
+          &quot;PO-09&quot;,
+          &quot;R2&quot;,
+          &quot;D1-09-D1-0900&quot;
+        ],
+        &quot;id&quot;: &quot;D2-PO09&quot;,
+        &quot;known&quot;: 2,
+        &quot;next&quot;: &quot;Retain the original specification. Simulate a notice only.&quot;,
+        &quot;on&quot;: 2,
+        &quot;order&quot;: &quot;09&quot;,
+        &quot;prior&quot;: null,
+        &quot;reason&quot;: &quot;D1 designates a display sample. The installation rule does not apply.&quot;,
+        &quot;rejected&quot;: &quot;R2 covers installed handles only.&quot;,
+        &quot;responsible&quot;: &quot;Rules reviewer&quot;,
+        &quot;status&quot;: &quot;Keep&quot;
+      },
+      &quot;id&quot;: &quot;7f4058b030a05db4345672f80647fbe4&quot;
+    }
+  ],
+  &quot;PostgreSQL&quot;: [
+    {
+      &quot;cutoff&quot;: 2,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Keep&quot;,
+      &quot;recorded&quot;: &quot;Keep&quot;,
+      &quot;decision&quot;: &quot;D2-PO09&quot;,
+      &quot;message&quot;: &quot;7f4058b030a05db4345672f80647fbe4&quot;,
+      &quot;matches&quot;: true
+    },
+    {
+      &quot;cutoff&quot;: 3,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Keep&quot;,
+      &quot;recorded&quot;: &quot;Keep&quot;,
+      &quot;decision&quot;: &quot;D2-PO09&quot;,
+      &quot;message&quot;: &quot;7f4058b030a05db4345672f80647fbe4&quot;,
+      &quot;matches&quot;: true
+    },
+    {
+      &quot;cutoff&quot;: 4,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Keep&quot;,
+      &quot;recorded&quot;: &quot;Keep&quot;,
+      &quot;decision&quot;: &quot;D2-PO09&quot;,
+      &quot;message&quot;: &quot;7f4058b030a05db4345672f80647fbe4&quot;,
+      &quot;matches&quot;: true
+    }
+  ],
+  &quot;quality&quot;: {
+    &quot;label&quot;: &quot;Acknowledge checked evidence&quot;,
+    &quot;value&quot;: {
+      &quot;report&quot;: &quot;ec15ca2dca5b1a0d32f0d99c1224f891817b4cbc462e0d6b725f4a0e5dbc4fab&quot;,
+      &quot;source&quot;: &quot;2969cd8d2b95c4b3fddd0fbaa2d7e656b4b34c668879be5a5115e935ba8af786&quot;
+    },
+    &quot;id&quot;: &quot;9ead1c4c1927b03ecbb29bb14822b233&quot;
+  }
+}</pre></details><details><summary>Gold · raw line 14</summary><pre>{
+  &quot;purchase&quot;: {
+    &quot;block&quot;: &quot;B&quot;,
+    &quot;finish&quot;: &quot;Gold&quot;,
+    &quot;id&quot;: &quot;09&quot;,
+    &quot;item&quot;: &quot;Handle&quot;,
+    &quot;quantity&quot;: 28,
+    &quot;wing&quot;: &quot;East&quot;
+  },
+  &quot;approvals&quot;: [
+    {
+      &quot;attached&quot;: true,
+      &quot;content&quot;: &quot;Approval D1 designates order 09 for display from day 1.&quot;,
+      &quot;doc&quot;: &quot;D1&quot;,
+      &quot;effective&quot;: 1,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 1,
+      &quot;source&quot;: &quot;D1-09-D1-0900&quot;,
+      &quot;time&quot;: &quot;09:00&quot;,
+      &quot;use&quot;: &quot;Display&quot;
+    },
+    {
+      &quot;attached&quot;: true,
+      &quot;content&quot;: &quot;Approval I2 designates order 10 for installation from day 2.&quot;,
+      &quot;doc&quot;: &quot;I2&quot;,
+      &quot;effective&quot;: 2,
+      &quot;order&quot;: &quot;10&quot;,
+      &quot;received&quot;: 3,
+      &quot;source&quot;: &quot;I2-10-D3-0900&quot;,
+      &quot;time&quot;: &quot;09:00&quot;,
+      &quot;use&quot;: &quot;Installation&quot;
+    }
+  ],
+  &quot;Meko&quot;: [
+    {
+      &quot;label&quot;: &quot;D2-PO09 under R2&quot;,
+      &quot;value&quot;: {
+        &quot;alternatives&quot;: [
+          &quot;Hold&quot;,
+          &quot;Verify&quot;
+        ],
+        &quot;evidence&quot;: [
+          &quot;PO-09&quot;,
+          &quot;R2&quot;,
+          &quot;D1-09-D1-0900&quot;
+        ],
+        &quot;id&quot;: &quot;D2-PO09&quot;,
+        &quot;known&quot;: 2,
+        &quot;next&quot;: &quot;Retain the original specification. Simulate a notice only.&quot;,
+        &quot;on&quot;: 2,
+        &quot;order&quot;: &quot;09&quot;,
+        &quot;prior&quot;: null,
+        &quot;reason&quot;: &quot;D1 designates a display sample. The installation rule does not apply.&quot;,
+        &quot;rejected&quot;: &quot;R2 covers installed handles only.&quot;,
+        &quot;responsible&quot;: &quot;Rules reviewer&quot;,
+        &quot;status&quot;: &quot;Keep&quot;
+      },
+      &quot;id&quot;: &quot;c11b3c7bcd2538ac1ad5f2a392d17963&quot;
+    }
+  ],
+  &quot;PostgreSQL&quot;: [
+    {
+      &quot;cutoff&quot;: 2,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Keep&quot;,
+      &quot;recorded&quot;: &quot;Keep&quot;,
+      &quot;decision&quot;: &quot;D2-PO09&quot;,
+      &quot;message&quot;: &quot;c11b3c7bcd2538ac1ad5f2a392d17963&quot;,
+      &quot;matches&quot;: true
+    },
+    {
+      &quot;cutoff&quot;: 3,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Keep&quot;,
+      &quot;recorded&quot;: &quot;Keep&quot;,
+      &quot;decision&quot;: &quot;D2-PO09&quot;,
+      &quot;message&quot;: &quot;c11b3c7bcd2538ac1ad5f2a392d17963&quot;,
+      &quot;matches&quot;: true
+    },
+    {
+      &quot;cutoff&quot;: 4,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Keep&quot;,
+      &quot;recorded&quot;: &quot;Keep&quot;,
+      &quot;decision&quot;: &quot;D2-PO09&quot;,
+      &quot;message&quot;: &quot;c11b3c7bcd2538ac1ad5f2a392d17963&quot;,
+      &quot;matches&quot;: true
+    }
+  ],
+  &quot;quality&quot;: {
+    &quot;label&quot;: &quot;Acknowledge checked evidence&quot;,
+    &quot;value&quot;: {
+      &quot;report&quot;: &quot;0bb4b385613363dbf8514750759bd6c2f08e4612fced86f1050f293931081fc7&quot;,
+      &quot;source&quot;: &quot;b6b14b9dc02b87b0c79648c05e2a8be6a22a504dca88fb98afec43236e501742&quot;
+    },
+    &quot;id&quot;: &quot;42b95effb9fbb139a579827dbb22b786&quot;
+  }
+}</pre></details></section><section class="file" id="record-4"><div class="label">05 &nbsp; Resent twice</div><details><summary>Silver · raw line 6</summary><pre>{
+  &quot;purchase&quot;: {
+    &quot;block&quot;: &quot;B&quot;,
+    &quot;finish&quot;: &quot;Silver&quot;,
+    &quot;id&quot;: &quot;09&quot;,
+    &quot;item&quot;: &quot;Handle&quot;,
+    &quot;quantity&quot;: 28,
+    &quot;wing&quot;: &quot;East&quot;
+  },
+  &quot;approvals&quot;: [
+    {
+      &quot;attached&quot;: true,
+      &quot;content&quot;: &quot;Approval D1 designates order 09 for display from day 1.&quot;,
+      &quot;doc&quot;: &quot;D1&quot;,
+      &quot;effective&quot;: 1,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 1,
+      &quot;source&quot;: &quot;D1-09-D1-0900&quot;,
+      &quot;time&quot;: &quot;09:00&quot;,
+      &quot;use&quot;: &quot;Display&quot;
+    },
+    {
+      &quot;attached&quot;: true,
+      &quot;content&quot;: &quot;Approval I2 designates order 09 for installation from day 2.&quot;,
+      &quot;doc&quot;: &quot;I2&quot;,
+      &quot;effective&quot;: 2,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 3,
+      &quot;source&quot;: &quot;I2-09-D3-0900&quot;,
+      &quot;time&quot;: &quot;09:00&quot;,
+      &quot;use&quot;: &quot;Installation&quot;
+    },
+    {
+      &quot;attached&quot;: true,
+      &quot;content&quot;: &quot;Approval I2 designates order 09 for installation from day 2.&quot;,
+      &quot;doc&quot;: &quot;I2&quot;,
+      &quot;effective&quot;: 2,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 3,
+      &quot;source&quot;: &quot;I2-09-D3-1300&quot;,
+      &quot;time&quot;: &quot;13:00&quot;,
+      &quot;use&quot;: &quot;Installation&quot;
+    }
+  ],
+  &quot;Meko&quot;: [
+    {
+      &quot;label&quot;: &quot;D2-PO09 under R2&quot;,
+      &quot;value&quot;: {
+        &quot;alternatives&quot;: [
+          &quot;Hold&quot;,
+          &quot;Verify&quot;
+        ],
+        &quot;evidence&quot;: [
+          &quot;PO-09&quot;,
+          &quot;R2&quot;,
+          &quot;D1-09-D1-0900&quot;
+        ],
+        &quot;id&quot;: &quot;D2-PO09&quot;,
+        &quot;known&quot;: 2,
+        &quot;next&quot;: &quot;Retain the original specification. Simulate a notice only.&quot;,
+        &quot;on&quot;: 2,
+        &quot;order&quot;: &quot;09&quot;,
+        &quot;prior&quot;: null,
+        &quot;reason&quot;: &quot;D1 designates a display sample. The installation rule does not apply.&quot;,
+        &quot;rejected&quot;: &quot;R2 covers installed handles only.&quot;,
+        &quot;responsible&quot;: &quot;Rules reviewer&quot;,
+        &quot;status&quot;: &quot;Keep&quot;
+      },
+      &quot;id&quot;: &quot;49f7120d3d7e8b4498bb7e02e6e8e1f7&quot;
+    },
+    {
+      &quot;label&quot;: &quot;D3-PO09 under R2&quot;,
+      &quot;value&quot;: {
+        &quot;alternatives&quot;: [
+          &quot;Keep&quot;,
+          &quot;Verify&quot;
+        ],
+        &quot;evidence&quot;: [
+          &quot;PO-09&quot;,
+          &quot;R2&quot;,
+          &quot;I2-09-D3-0900&quot;,
+          &quot;I2-09-D3-1300&quot;
+        ],
+        &quot;id&quot;: &quot;D3-PO09&quot;,
+        &quot;known&quot;: 3,
+        &quot;next&quot;: &quot;Block release and request a bronze substitute.&quot;,
+        &quot;on&quot;: 2,
+        &quot;order&quot;: &quot;09&quot;,
+        &quot;prior&quot;: &quot;D2-PO09&quot;,
+        &quot;reason&quot;: &quot;I2 requires installation. A silver handle conflicts with R2.&quot;,
+        &quot;rejected&quot;: &quot;A display exception cannot cover installation.&quot;,
+        &quot;responsible&quot;: &quot;Rules reviewer&quot;,
+        &quot;status&quot;: &quot;Hold&quot;
+      },
+      &quot;id&quot;: &quot;475e41f76ae9716bd0ead9fff320615a&quot;
+    }
+  ],
+  &quot;PostgreSQL&quot;: [
+    {
+      &quot;cutoff&quot;: 2,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Keep&quot;,
+      &quot;recorded&quot;: &quot;Keep&quot;,
+      &quot;decision&quot;: &quot;D2-PO09&quot;,
+      &quot;message&quot;: &quot;49f7120d3d7e8b4498bb7e02e6e8e1f7&quot;,
+      &quot;matches&quot;: true
+    },
+    {
+      &quot;cutoff&quot;: 3,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Hold&quot;,
+      &quot;recorded&quot;: &quot;Hold&quot;,
+      &quot;decision&quot;: &quot;D3-PO09&quot;,
+      &quot;message&quot;: &quot;475e41f76ae9716bd0ead9fff320615a&quot;,
+      &quot;matches&quot;: true
+    },
+    {
+      &quot;cutoff&quot;: 4,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Hold&quot;,
+      &quot;recorded&quot;: &quot;Hold&quot;,
+      &quot;decision&quot;: &quot;D3-PO09&quot;,
+      &quot;message&quot;: &quot;475e41f76ae9716bd0ead9fff320615a&quot;,
+      &quot;matches&quot;: true
+    }
+  ],
+  &quot;quality&quot;: {
+    &quot;label&quot;: &quot;Acknowledge checked evidence&quot;,
+    &quot;value&quot;: {
+      &quot;report&quot;: &quot;dcaa80899cb48e89db6512921672b2a68b319d2563474b0e857f31844b694440&quot;,
+      &quot;source&quot;: &quot;d92c79049465f6139af4e13dc2732d66dd8ffd7e47b5ebc44c067180b805c088&quot;
+    },
+    &quot;id&quot;: &quot;80f2248f10e450b5334c8522f5b206a8&quot;
+  }
+}</pre></details><details><summary>Gold · raw line 15</summary><pre>{
+  &quot;purchase&quot;: {
+    &quot;block&quot;: &quot;B&quot;,
+    &quot;finish&quot;: &quot;Gold&quot;,
+    &quot;id&quot;: &quot;09&quot;,
+    &quot;item&quot;: &quot;Handle&quot;,
+    &quot;quantity&quot;: 28,
+    &quot;wing&quot;: &quot;East&quot;
+  },
+  &quot;approvals&quot;: [
+    {
+      &quot;attached&quot;: true,
+      &quot;content&quot;: &quot;Approval D1 designates order 09 for display from day 1.&quot;,
+      &quot;doc&quot;: &quot;D1&quot;,
+      &quot;effective&quot;: 1,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 1,
+      &quot;source&quot;: &quot;D1-09-D1-0900&quot;,
+      &quot;time&quot;: &quot;09:00&quot;,
+      &quot;use&quot;: &quot;Display&quot;
+    },
+    {
+      &quot;attached&quot;: true,
+      &quot;content&quot;: &quot;Approval I2 designates order 09 for installation from day 2.&quot;,
+      &quot;doc&quot;: &quot;I2&quot;,
+      &quot;effective&quot;: 2,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 3,
+      &quot;source&quot;: &quot;I2-09-D3-0900&quot;,
+      &quot;time&quot;: &quot;09:00&quot;,
+      &quot;use&quot;: &quot;Installation&quot;
+    },
+    {
+      &quot;attached&quot;: true,
+      &quot;content&quot;: &quot;Approval I2 designates order 09 for installation from day 2.&quot;,
+      &quot;doc&quot;: &quot;I2&quot;,
+      &quot;effective&quot;: 2,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 3,
+      &quot;source&quot;: &quot;I2-09-D3-1300&quot;,
+      &quot;time&quot;: &quot;13:00&quot;,
+      &quot;use&quot;: &quot;Installation&quot;
+    }
+  ],
+  &quot;Meko&quot;: [
+    {
+      &quot;label&quot;: &quot;D2-PO09 under R2&quot;,
+      &quot;value&quot;: {
+        &quot;alternatives&quot;: [
+          &quot;Hold&quot;,
+          &quot;Verify&quot;
+        ],
+        &quot;evidence&quot;: [
+          &quot;PO-09&quot;,
+          &quot;R2&quot;,
+          &quot;D1-09-D1-0900&quot;
+        ],
+        &quot;id&quot;: &quot;D2-PO09&quot;,
+        &quot;known&quot;: 2,
+        &quot;next&quot;: &quot;Retain the original specification. Simulate a notice only.&quot;,
+        &quot;on&quot;: 2,
+        &quot;order&quot;: &quot;09&quot;,
+        &quot;prior&quot;: null,
+        &quot;reason&quot;: &quot;D1 designates a display sample. The installation rule does not apply.&quot;,
+        &quot;rejected&quot;: &quot;R2 covers installed handles only.&quot;,
+        &quot;responsible&quot;: &quot;Rules reviewer&quot;,
+        &quot;status&quot;: &quot;Keep&quot;
+      },
+      &quot;id&quot;: &quot;292e64b1340cefa6e71833cc8b1b4858&quot;
+    },
+    {
+      &quot;label&quot;: &quot;D3-PO09 under R2&quot;,
+      &quot;value&quot;: {
+        &quot;alternatives&quot;: [
+          &quot;Keep&quot;,
+          &quot;Verify&quot;
+        ],
+        &quot;evidence&quot;: [
+          &quot;PO-09&quot;,
+          &quot;R2&quot;,
+          &quot;I2-09-D3-0900&quot;,
+          &quot;I2-09-D3-1300&quot;
+        ],
+        &quot;id&quot;: &quot;D3-PO09&quot;,
+        &quot;known&quot;: 3,
+        &quot;next&quot;: &quot;Block release and request a bronze substitute.&quot;,
+        &quot;on&quot;: 2,
+        &quot;order&quot;: &quot;09&quot;,
+        &quot;prior&quot;: &quot;D2-PO09&quot;,
+        &quot;reason&quot;: &quot;I2 requires installation. A gold handle conflicts with R2.&quot;,
+        &quot;rejected&quot;: &quot;A display exception cannot cover installation.&quot;,
+        &quot;responsible&quot;: &quot;Rules reviewer&quot;,
+        &quot;status&quot;: &quot;Hold&quot;
+      },
+      &quot;id&quot;: &quot;2efb279fffbd0b7f80914364e5e75cf2&quot;
+    }
+  ],
+  &quot;PostgreSQL&quot;: [
+    {
+      &quot;cutoff&quot;: 2,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Keep&quot;,
+      &quot;recorded&quot;: &quot;Keep&quot;,
+      &quot;decision&quot;: &quot;D2-PO09&quot;,
+      &quot;message&quot;: &quot;292e64b1340cefa6e71833cc8b1b4858&quot;,
+      &quot;matches&quot;: true
+    },
+    {
+      &quot;cutoff&quot;: 3,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Hold&quot;,
+      &quot;recorded&quot;: &quot;Hold&quot;,
+      &quot;decision&quot;: &quot;D3-PO09&quot;,
+      &quot;message&quot;: &quot;2efb279fffbd0b7f80914364e5e75cf2&quot;,
+      &quot;matches&quot;: true
+    },
+    {
+      &quot;cutoff&quot;: 4,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Hold&quot;,
+      &quot;recorded&quot;: &quot;Hold&quot;,
+      &quot;decision&quot;: &quot;D3-PO09&quot;,
+      &quot;message&quot;: &quot;2efb279fffbd0b7f80914364e5e75cf2&quot;,
+      &quot;matches&quot;: true
+    }
+  ],
+  &quot;quality&quot;: {
+    &quot;label&quot;: &quot;Acknowledge checked evidence&quot;,
+    &quot;value&quot;: {
+      &quot;report&quot;: &quot;792ea8f7694723b25e86f0fa3e535b62c860231a5a455b96eb140cdf5c28e599&quot;,
+      &quot;source&quot;: &quot;bd1703ff7ac6240462a02ad500e6d7626e5f490e8b736c4e736370628c05393e&quot;
+    },
+    &quot;id&quot;: &quot;de4516f25069094001231edd7a9c04b2&quot;
+  }
+}</pre></details></section><section class="file" id="record-5"><div class="label">06 &nbsp; Late older approval</div><details><summary>Silver · raw line 7</summary><pre>{
+  &quot;purchase&quot;: {
+    &quot;block&quot;: &quot;B&quot;,
+    &quot;finish&quot;: &quot;Silver&quot;,
+    &quot;id&quot;: &quot;09&quot;,
+    &quot;item&quot;: &quot;Handle&quot;,
+    &quot;quantity&quot;: 28,
+    &quot;wing&quot;: &quot;East&quot;
+  },
+  &quot;approvals&quot;: [
+    {
+      &quot;attached&quot;: true,
+      &quot;content&quot;: &quot;Approval D1 designates order 09 for display from day 1.&quot;,
+      &quot;doc&quot;: &quot;D1&quot;,
+      &quot;effective&quot;: 1,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 1,
+      &quot;source&quot;: &quot;D1-09-D1-0900&quot;,
+      &quot;time&quot;: &quot;09:00&quot;,
+      &quot;use&quot;: &quot;Display&quot;
+    },
+    {
+      &quot;attached&quot;: true,
+      &quot;content&quot;: &quot;Approval I2 designates order 09 for installation from day 2.&quot;,
+      &quot;doc&quot;: &quot;I2&quot;,
+      &quot;effective&quot;: 2,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 3,
+      &quot;source&quot;: &quot;I2-09-D3-0900&quot;,
+      &quot;time&quot;: &quot;09:00&quot;,
+      &quot;use&quot;: &quot;Installation&quot;
+    },
+    {
+      &quot;attached&quot;: true,
+      &quot;content&quot;: &quot;Approval D1 designates order 09 for display from day 1.&quot;,
+      &quot;doc&quot;: &quot;D1&quot;,
+      &quot;effective&quot;: 1,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 3,
+      &quot;source&quot;: &quot;D1-09-D3-1400&quot;,
+      &quot;time&quot;: &quot;14:00&quot;,
+      &quot;use&quot;: &quot;Display&quot;
+    }
+  ],
+  &quot;Meko&quot;: [
+    {
+      &quot;label&quot;: &quot;D2-PO09 under R2&quot;,
+      &quot;value&quot;: {
+        &quot;alternatives&quot;: [
+          &quot;Hold&quot;,
+          &quot;Verify&quot;
+        ],
+        &quot;evidence&quot;: [
+          &quot;PO-09&quot;,
+          &quot;R2&quot;,
+          &quot;D1-09-D1-0900&quot;
+        ],
+        &quot;id&quot;: &quot;D2-PO09&quot;,
+        &quot;known&quot;: 2,
+        &quot;next&quot;: &quot;Retain the original specification. Simulate a notice only.&quot;,
+        &quot;on&quot;: 2,
+        &quot;order&quot;: &quot;09&quot;,
+        &quot;prior&quot;: null,
+        &quot;reason&quot;: &quot;D1 designates a display sample. The installation rule does not apply.&quot;,
+        &quot;rejected&quot;: &quot;R2 covers installed handles only.&quot;,
+        &quot;responsible&quot;: &quot;Rules reviewer&quot;,
+        &quot;status&quot;: &quot;Keep&quot;
+      },
+      &quot;id&quot;: &quot;a7ec4b6f8af07fd3840895d14363aa27&quot;
+    },
+    {
+      &quot;label&quot;: &quot;D3-PO09 under R2&quot;,
+      &quot;value&quot;: {
+        &quot;alternatives&quot;: [
+          &quot;Keep&quot;,
+          &quot;Verify&quot;
+        ],
+        &quot;evidence&quot;: [
+          &quot;PO-09&quot;,
+          &quot;R2&quot;,
+          &quot;I2-09-D3-0900&quot;
+        ],
+        &quot;id&quot;: &quot;D3-PO09&quot;,
+        &quot;known&quot;: 3,
+        &quot;next&quot;: &quot;Block release and request a bronze substitute.&quot;,
+        &quot;on&quot;: 2,
+        &quot;order&quot;: &quot;09&quot;,
+        &quot;prior&quot;: &quot;D2-PO09&quot;,
+        &quot;reason&quot;: &quot;I2 requires installation. A silver handle conflicts with R2.&quot;,
+        &quot;rejected&quot;: &quot;A display exception cannot cover installation.&quot;,
+        &quot;responsible&quot;: &quot;Rules reviewer&quot;,
+        &quot;status&quot;: &quot;Hold&quot;
+      },
+      &quot;id&quot;: &quot;305511396959b3558b83f96751e7746f&quot;
+    }
+  ],
+  &quot;PostgreSQL&quot;: [
+    {
+      &quot;cutoff&quot;: 2,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Keep&quot;,
+      &quot;recorded&quot;: &quot;Keep&quot;,
+      &quot;decision&quot;: &quot;D2-PO09&quot;,
+      &quot;message&quot;: &quot;a7ec4b6f8af07fd3840895d14363aa27&quot;,
+      &quot;matches&quot;: true
+    },
+    {
+      &quot;cutoff&quot;: 3,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Hold&quot;,
+      &quot;recorded&quot;: &quot;Hold&quot;,
+      &quot;decision&quot;: &quot;D3-PO09&quot;,
+      &quot;message&quot;: &quot;305511396959b3558b83f96751e7746f&quot;,
+      &quot;matches&quot;: true
+    },
+    {
+      &quot;cutoff&quot;: 4,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Hold&quot;,
+      &quot;recorded&quot;: &quot;Hold&quot;,
+      &quot;decision&quot;: &quot;D3-PO09&quot;,
+      &quot;message&quot;: &quot;305511396959b3558b83f96751e7746f&quot;,
+      &quot;matches&quot;: true
+    }
+  ],
+  &quot;quality&quot;: {
+    &quot;label&quot;: &quot;Acknowledge checked evidence&quot;,
+    &quot;value&quot;: {
+      &quot;report&quot;: &quot;62210c792ba02b71cf938542efc5b28434d88e00117378d2205daf3adb31edaa&quot;,
+      &quot;source&quot;: &quot;9cc06f14565d1359177c74fa0ebdb21381f45648d4eded30a6ff7b4e4a5dd471&quot;
+    },
+    &quot;id&quot;: &quot;dccd1e9aa90950b026f665085a81a7a7&quot;
+  }
+}</pre></details><details><summary>Gold · raw line 16</summary><pre>{
+  &quot;purchase&quot;: {
+    &quot;block&quot;: &quot;B&quot;,
+    &quot;finish&quot;: &quot;Gold&quot;,
+    &quot;id&quot;: &quot;09&quot;,
+    &quot;item&quot;: &quot;Handle&quot;,
+    &quot;quantity&quot;: 28,
+    &quot;wing&quot;: &quot;East&quot;
+  },
+  &quot;approvals&quot;: [
+    {
+      &quot;attached&quot;: true,
+      &quot;content&quot;: &quot;Approval D1 designates order 09 for display from day 1.&quot;,
+      &quot;doc&quot;: &quot;D1&quot;,
+      &quot;effective&quot;: 1,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 1,
+      &quot;source&quot;: &quot;D1-09-D1-0900&quot;,
+      &quot;time&quot;: &quot;09:00&quot;,
+      &quot;use&quot;: &quot;Display&quot;
+    },
+    {
+      &quot;attached&quot;: true,
+      &quot;content&quot;: &quot;Approval I2 designates order 09 for installation from day 2.&quot;,
+      &quot;doc&quot;: &quot;I2&quot;,
+      &quot;effective&quot;: 2,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 3,
+      &quot;source&quot;: &quot;I2-09-D3-0900&quot;,
+      &quot;time&quot;: &quot;09:00&quot;,
+      &quot;use&quot;: &quot;Installation&quot;
+    },
+    {
+      &quot;attached&quot;: true,
+      &quot;content&quot;: &quot;Approval D1 designates order 09 for display from day 1.&quot;,
+      &quot;doc&quot;: &quot;D1&quot;,
+      &quot;effective&quot;: 1,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 3,
+      &quot;source&quot;: &quot;D1-09-D3-1400&quot;,
+      &quot;time&quot;: &quot;14:00&quot;,
+      &quot;use&quot;: &quot;Display&quot;
+    }
+  ],
+  &quot;Meko&quot;: [
+    {
+      &quot;label&quot;: &quot;D2-PO09 under R2&quot;,
+      &quot;value&quot;: {
+        &quot;alternatives&quot;: [
+          &quot;Hold&quot;,
+          &quot;Verify&quot;
+        ],
+        &quot;evidence&quot;: [
+          &quot;PO-09&quot;,
+          &quot;R2&quot;,
+          &quot;D1-09-D1-0900&quot;
+        ],
+        &quot;id&quot;: &quot;D2-PO09&quot;,
+        &quot;known&quot;: 2,
+        &quot;next&quot;: &quot;Retain the original specification. Simulate a notice only.&quot;,
+        &quot;on&quot;: 2,
+        &quot;order&quot;: &quot;09&quot;,
+        &quot;prior&quot;: null,
+        &quot;reason&quot;: &quot;D1 designates a display sample. The installation rule does not apply.&quot;,
+        &quot;rejected&quot;: &quot;R2 covers installed handles only.&quot;,
+        &quot;responsible&quot;: &quot;Rules reviewer&quot;,
+        &quot;status&quot;: &quot;Keep&quot;
+      },
+      &quot;id&quot;: &quot;db9946f9df02044b801c21b7fd59058d&quot;
+    },
+    {
+      &quot;label&quot;: &quot;D3-PO09 under R2&quot;,
+      &quot;value&quot;: {
+        &quot;alternatives&quot;: [
+          &quot;Keep&quot;,
+          &quot;Verify&quot;
+        ],
+        &quot;evidence&quot;: [
+          &quot;PO-09&quot;,
+          &quot;R2&quot;,
+          &quot;I2-09-D3-0900&quot;
+        ],
+        &quot;id&quot;: &quot;D3-PO09&quot;,
+        &quot;known&quot;: 3,
+        &quot;next&quot;: &quot;Block release and request a bronze substitute.&quot;,
+        &quot;on&quot;: 2,
+        &quot;order&quot;: &quot;09&quot;,
+        &quot;prior&quot;: &quot;D2-PO09&quot;,
+        &quot;reason&quot;: &quot;I2 requires installation. A gold handle conflicts with R2.&quot;,
+        &quot;rejected&quot;: &quot;A display exception cannot cover installation.&quot;,
+        &quot;responsible&quot;: &quot;Rules reviewer&quot;,
+        &quot;status&quot;: &quot;Hold&quot;
+      },
+      &quot;id&quot;: &quot;949ce575f1e3ff0419729b1e53f47155&quot;
+    }
+  ],
+  &quot;PostgreSQL&quot;: [
+    {
+      &quot;cutoff&quot;: 2,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Keep&quot;,
+      &quot;recorded&quot;: &quot;Keep&quot;,
+      &quot;decision&quot;: &quot;D2-PO09&quot;,
+      &quot;message&quot;: &quot;db9946f9df02044b801c21b7fd59058d&quot;,
+      &quot;matches&quot;: true
+    },
+    {
+      &quot;cutoff&quot;: 3,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Hold&quot;,
+      &quot;recorded&quot;: &quot;Hold&quot;,
+      &quot;decision&quot;: &quot;D3-PO09&quot;,
+      &quot;message&quot;: &quot;949ce575f1e3ff0419729b1e53f47155&quot;,
+      &quot;matches&quot;: true
+    },
+    {
+      &quot;cutoff&quot;: 4,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Hold&quot;,
+      &quot;recorded&quot;: &quot;Hold&quot;,
+      &quot;decision&quot;: &quot;D3-PO09&quot;,
+      &quot;message&quot;: &quot;949ce575f1e3ff0419729b1e53f47155&quot;,
+      &quot;matches&quot;: true
+    }
+  ],
+  &quot;quality&quot;: {
+    &quot;label&quot;: &quot;Acknowledge checked evidence&quot;,
+    &quot;value&quot;: {
+      &quot;report&quot;: &quot;209fa91830c33f14b663ae79e688d1030a24e5f5cdf73deeade9abc56aa106a3&quot;,
+      &quot;source&quot;: &quot;87c751dfa7364f25ed9dcec64aa53cd064b2077ae346ec4b40c6710ad5a9149f&quot;
+    },
+    &quot;id&quot;: &quot;898f2495c1da2757d188be3d54bd3838&quot;
+  }
+}</pre></details></section><section class="file" id="record-6"><div class="label">07 &nbsp; Future effect</div><details><summary>Silver · raw line 8</summary><pre>{
+  &quot;purchase&quot;: {
+    &quot;block&quot;: &quot;B&quot;,
+    &quot;finish&quot;: &quot;Silver&quot;,
+    &quot;id&quot;: &quot;09&quot;,
+    &quot;item&quot;: &quot;Handle&quot;,
+    &quot;quantity&quot;: 28,
+    &quot;wing&quot;: &quot;East&quot;
+  },
+  &quot;approvals&quot;: [
+    {
+      &quot;attached&quot;: true,
+      &quot;content&quot;: &quot;Approval D1 designates order 09 for display from day 1.&quot;,
+      &quot;doc&quot;: &quot;D1&quot;,
+      &quot;effective&quot;: 1,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 1,
+      &quot;source&quot;: &quot;D1-09-D1-0900&quot;,
+      &quot;time&quot;: &quot;09:00&quot;,
+      &quot;use&quot;: &quot;Display&quot;
+    },
+    {
+      &quot;attached&quot;: true,
+      &quot;content&quot;: &quot;Approval I2 designates order 09 for installation from day 4.&quot;,
+      &quot;doc&quot;: &quot;I2&quot;,
+      &quot;effective&quot;: 4,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 3,
+      &quot;source&quot;: &quot;I2-09-D3-0900&quot;,
+      &quot;time&quot;: &quot;09:00&quot;,
+      &quot;use&quot;: &quot;Installation&quot;
+    }
+  ],
+  &quot;Meko&quot;: [
+    {
+      &quot;label&quot;: &quot;D2-PO09 under R2&quot;,
+      &quot;value&quot;: {
+        &quot;alternatives&quot;: [
+          &quot;Hold&quot;,
+          &quot;Verify&quot;
+        ],
+        &quot;evidence&quot;: [
+          &quot;PO-09&quot;,
+          &quot;R2&quot;,
+          &quot;D1-09-D1-0900&quot;
+        ],
+        &quot;id&quot;: &quot;D2-PO09&quot;,
+        &quot;known&quot;: 2,
+        &quot;next&quot;: &quot;Retain the original specification. Simulate a notice only.&quot;,
+        &quot;on&quot;: 2,
+        &quot;order&quot;: &quot;09&quot;,
+        &quot;prior&quot;: null,
+        &quot;reason&quot;: &quot;D1 designates a display sample. The installation rule does not apply.&quot;,
+        &quot;rejected&quot;: &quot;R2 covers installed handles only.&quot;,
+        &quot;responsible&quot;: &quot;Rules reviewer&quot;,
+        &quot;status&quot;: &quot;Keep&quot;
+      },
+      &quot;id&quot;: &quot;a224dae3c44cf4094e43cddb1fd8ec1b&quot;
+    }
+  ],
+  &quot;PostgreSQL&quot;: [
+    {
+      &quot;cutoff&quot;: 2,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Keep&quot;,
+      &quot;recorded&quot;: &quot;Keep&quot;,
+      &quot;decision&quot;: &quot;D2-PO09&quot;,
+      &quot;message&quot;: &quot;a224dae3c44cf4094e43cddb1fd8ec1b&quot;,
+      &quot;matches&quot;: true
+    },
+    {
+      &quot;cutoff&quot;: 3,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Keep&quot;,
+      &quot;recorded&quot;: &quot;Keep&quot;,
+      &quot;decision&quot;: &quot;D2-PO09&quot;,
+      &quot;message&quot;: &quot;a224dae3c44cf4094e43cddb1fd8ec1b&quot;,
+      &quot;matches&quot;: true
+    },
+    {
+      &quot;cutoff&quot;: 4,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Keep&quot;,
+      &quot;recorded&quot;: &quot;Keep&quot;,
+      &quot;decision&quot;: &quot;D2-PO09&quot;,
+      &quot;message&quot;: &quot;a224dae3c44cf4094e43cddb1fd8ec1b&quot;,
+      &quot;matches&quot;: true
+    }
+  ],
+  &quot;quality&quot;: {
+    &quot;label&quot;: &quot;Acknowledge checked evidence&quot;,
+    &quot;value&quot;: {
+      &quot;report&quot;: &quot;68ac930500a744be050fe73388b19c2b2af5d968f1f6c96a66f77ca7b72f8783&quot;,
+      &quot;source&quot;: &quot;d2f0f07d5394333651c7c96c302ce70fbc9565a95bdf84487b7866726b0af38e&quot;
+    },
+    &quot;id&quot;: &quot;ae095c0a2835bb749a2a70df2d8f5110&quot;
+  }
+}</pre></details><details><summary>Gold · raw line 17</summary><pre>{
+  &quot;purchase&quot;: {
+    &quot;block&quot;: &quot;B&quot;,
+    &quot;finish&quot;: &quot;Gold&quot;,
+    &quot;id&quot;: &quot;09&quot;,
+    &quot;item&quot;: &quot;Handle&quot;,
+    &quot;quantity&quot;: 28,
+    &quot;wing&quot;: &quot;East&quot;
+  },
+  &quot;approvals&quot;: [
+    {
+      &quot;attached&quot;: true,
+      &quot;content&quot;: &quot;Approval D1 designates order 09 for display from day 1.&quot;,
+      &quot;doc&quot;: &quot;D1&quot;,
+      &quot;effective&quot;: 1,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 1,
+      &quot;source&quot;: &quot;D1-09-D1-0900&quot;,
+      &quot;time&quot;: &quot;09:00&quot;,
+      &quot;use&quot;: &quot;Display&quot;
+    },
+    {
+      &quot;attached&quot;: true,
+      &quot;content&quot;: &quot;Approval I2 designates order 09 for installation from day 4.&quot;,
+      &quot;doc&quot;: &quot;I2&quot;,
+      &quot;effective&quot;: 4,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 3,
+      &quot;source&quot;: &quot;I2-09-D3-0900&quot;,
+      &quot;time&quot;: &quot;09:00&quot;,
+      &quot;use&quot;: &quot;Installation&quot;
+    }
+  ],
+  &quot;Meko&quot;: [
+    {
+      &quot;label&quot;: &quot;D2-PO09 under R2&quot;,
+      &quot;value&quot;: {
+        &quot;alternatives&quot;: [
+          &quot;Hold&quot;,
+          &quot;Verify&quot;
+        ],
+        &quot;evidence&quot;: [
+          &quot;PO-09&quot;,
+          &quot;R2&quot;,
+          &quot;D1-09-D1-0900&quot;
+        ],
+        &quot;id&quot;: &quot;D2-PO09&quot;,
+        &quot;known&quot;: 2,
+        &quot;next&quot;: &quot;Retain the original specification. Simulate a notice only.&quot;,
+        &quot;on&quot;: 2,
+        &quot;order&quot;: &quot;09&quot;,
+        &quot;prior&quot;: null,
+        &quot;reason&quot;: &quot;D1 designates a display sample. The installation rule does not apply.&quot;,
+        &quot;rejected&quot;: &quot;R2 covers installed handles only.&quot;,
+        &quot;responsible&quot;: &quot;Rules reviewer&quot;,
+        &quot;status&quot;: &quot;Keep&quot;
+      },
+      &quot;id&quot;: &quot;9bc4bd975c501d19c4f3dac3f625c0a2&quot;
+    }
+  ],
+  &quot;PostgreSQL&quot;: [
+    {
+      &quot;cutoff&quot;: 2,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Keep&quot;,
+      &quot;recorded&quot;: &quot;Keep&quot;,
+      &quot;decision&quot;: &quot;D2-PO09&quot;,
+      &quot;message&quot;: &quot;9bc4bd975c501d19c4f3dac3f625c0a2&quot;,
+      &quot;matches&quot;: true
+    },
+    {
+      &quot;cutoff&quot;: 3,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Keep&quot;,
+      &quot;recorded&quot;: &quot;Keep&quot;,
+      &quot;decision&quot;: &quot;D2-PO09&quot;,
+      &quot;message&quot;: &quot;9bc4bd975c501d19c4f3dac3f625c0a2&quot;,
+      &quot;matches&quot;: true
+    },
+    {
+      &quot;cutoff&quot;: 4,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Keep&quot;,
+      &quot;recorded&quot;: &quot;Keep&quot;,
+      &quot;decision&quot;: &quot;D2-PO09&quot;,
+      &quot;message&quot;: &quot;9bc4bd975c501d19c4f3dac3f625c0a2&quot;,
+      &quot;matches&quot;: true
+    }
+  ],
+  &quot;quality&quot;: {
+    &quot;label&quot;: &quot;Acknowledge checked evidence&quot;,
+    &quot;value&quot;: {
+      &quot;report&quot;: &quot;62bec09e09f3c39d9cd1cd3564291b25379fb0c8439a78253d94a976563d248c&quot;,
+      &quot;source&quot;: &quot;b27a63d87ce772c04cd7378a43ae9e1ddcddb8f4158db10305ff3f32e6d93b42&quot;
+    },
+    &quot;id&quot;: &quot;1e2b29e518a362aca223942fdaf45d0c&quot;
+  }
+}</pre></details></section><section class="file" id="record-7"><div class="label">08 &nbsp; Recovered on day 4</div><details><summary>Silver · raw line 9</summary><pre>{
+  &quot;purchase&quot;: {
+    &quot;block&quot;: &quot;B&quot;,
+    &quot;finish&quot;: &quot;Silver&quot;,
+    &quot;id&quot;: &quot;09&quot;,
+    &quot;item&quot;: &quot;Handle&quot;,
+    &quot;quantity&quot;: 28,
+    &quot;wing&quot;: &quot;East&quot;
+  },
+  &quot;approvals&quot;: [
+    {
+      &quot;attached&quot;: true,
+      &quot;content&quot;: &quot;Approval D1 designates order 09 for display from day 1.&quot;,
+      &quot;doc&quot;: &quot;D1&quot;,
+      &quot;effective&quot;: 1,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 1,
+      &quot;source&quot;: &quot;D1-09-D1-0900&quot;,
+      &quot;time&quot;: &quot;09:00&quot;,
+      &quot;use&quot;: &quot;Display&quot;
+    },
+    {
+      &quot;attached&quot;: false,
+      &quot;content&quot;: &quot;Attachment unavailable. Purpose is from the cover sheet only.&quot;,
+      &quot;doc&quot;: &quot;I2&quot;,
+      &quot;effective&quot;: 2,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 3,
+      &quot;source&quot;: &quot;I2-09-D3-0900&quot;,
+      &quot;time&quot;: &quot;09:00&quot;,
+      &quot;use&quot;: &quot;Installation&quot;
+    },
+    {
+      &quot;attached&quot;: true,
+      &quot;content&quot;: &quot;Approval I2 designates order 09 for installation from day 2.&quot;,
+      &quot;doc&quot;: &quot;I2&quot;,
+      &quot;effective&quot;: 2,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 4,
+      &quot;source&quot;: &quot;I2-09-D4-0900&quot;,
+      &quot;time&quot;: &quot;09:00&quot;,
+      &quot;use&quot;: &quot;Installation&quot;
+    }
+  ],
+  &quot;Meko&quot;: [
+    {
+      &quot;label&quot;: &quot;D2-PO09 under R2&quot;,
+      &quot;value&quot;: {
+        &quot;alternatives&quot;: [
+          &quot;Hold&quot;,
+          &quot;Verify&quot;
+        ],
+        &quot;evidence&quot;: [
+          &quot;PO-09&quot;,
+          &quot;R2&quot;,
+          &quot;D1-09-D1-0900&quot;
+        ],
+        &quot;id&quot;: &quot;D2-PO09&quot;,
+        &quot;known&quot;: 2,
+        &quot;next&quot;: &quot;Retain the original specification. Simulate a notice only.&quot;,
+        &quot;on&quot;: 2,
+        &quot;order&quot;: &quot;09&quot;,
+        &quot;prior&quot;: null,
+        &quot;reason&quot;: &quot;D1 designates a display sample. The installation rule does not apply.&quot;,
+        &quot;rejected&quot;: &quot;R2 covers installed handles only.&quot;,
+        &quot;responsible&quot;: &quot;Rules reviewer&quot;,
+        &quot;status&quot;: &quot;Keep&quot;
+      },
+      &quot;id&quot;: &quot;bf365f2e22dedbc01e2c8edb258fbe59&quot;
+    },
+    {
+      &quot;label&quot;: &quot;D3-PO09 under R2&quot;,
+      &quot;value&quot;: {
+        &quot;alternatives&quot;: [
+          &quot;Keep&quot;,
+          &quot;Hold&quot;
+        ],
+        &quot;evidence&quot;: [
+          &quot;PO-09&quot;,
+          &quot;R2&quot;,
+          &quot;I2-09-D3-0900&quot;
+        ],
+        &quot;id&quot;: &quot;D3-PO09&quot;,
+        &quot;known&quot;: 3,
+        &quot;next&quot;: &quot;Block release and request signed evidence.&quot;,
+        &quot;on&quot;: 2,
+        &quot;order&quot;: &quot;09&quot;,
+        &quot;prior&quot;: &quot;D2-PO09&quot;,
+        &quot;reason&quot;: &quot;The latest applicable approval has no verified attachment.&quot;,
+        &quot;rejected&quot;: &quot;An older approval cannot override the missing evidence.&quot;,
+        &quot;responsible&quot;: &quot;Rules reviewer&quot;,
+        &quot;status&quot;: &quot;Verify&quot;
+      },
+      &quot;id&quot;: &quot;af419a8f1410e50fd413b554c15e673b&quot;
+    },
+    {
+      &quot;label&quot;: &quot;D4-PO09 under R2&quot;,
+      &quot;value&quot;: {
+        &quot;alternatives&quot;: [
+          &quot;Keep&quot;,
+          &quot;Verify&quot;
+        ],
+        &quot;evidence&quot;: [
+          &quot;PO-09&quot;,
+          &quot;R2&quot;,
+          &quot;I2-09-D3-0900&quot;,
+          &quot;I2-09-D4-0900&quot;
+        ],
+        &quot;id&quot;: &quot;D4-PO09&quot;,
+        &quot;known&quot;: 4,
+        &quot;next&quot;: &quot;Block release and request a bronze substitute.&quot;,
+        &quot;on&quot;: 2,
+        &quot;order&quot;: &quot;09&quot;,
+        &quot;prior&quot;: &quot;D3-PO09&quot;,
+        &quot;reason&quot;: &quot;I2 requires installation. A silver handle conflicts with R2.&quot;,
+        &quot;rejected&quot;: &quot;A display exception cannot cover installation.&quot;,
+        &quot;responsible&quot;: &quot;Rules reviewer&quot;,
+        &quot;status&quot;: &quot;Hold&quot;
+      },
+      &quot;id&quot;: &quot;c8d86b4de01453676a3bb242fe2e65df&quot;
+    }
+  ],
+  &quot;PostgreSQL&quot;: [
+    {
+      &quot;cutoff&quot;: 2,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Keep&quot;,
+      &quot;recorded&quot;: &quot;Keep&quot;,
+      &quot;decision&quot;: &quot;D2-PO09&quot;,
+      &quot;message&quot;: &quot;bf365f2e22dedbc01e2c8edb258fbe59&quot;,
+      &quot;matches&quot;: true
+    },
+    {
+      &quot;cutoff&quot;: 3,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Verify&quot;,
+      &quot;recorded&quot;: &quot;Verify&quot;,
+      &quot;decision&quot;: &quot;D3-PO09&quot;,
+      &quot;message&quot;: &quot;af419a8f1410e50fd413b554c15e673b&quot;,
+      &quot;matches&quot;: true
+    },
+    {
+      &quot;cutoff&quot;: 4,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Hold&quot;,
+      &quot;recorded&quot;: &quot;Hold&quot;,
+      &quot;decision&quot;: &quot;D4-PO09&quot;,
+      &quot;message&quot;: &quot;c8d86b4de01453676a3bb242fe2e65df&quot;,
+      &quot;matches&quot;: true
+    }
+  ],
+  &quot;quality&quot;: {
+    &quot;label&quot;: &quot;Acknowledge checked evidence&quot;,
+    &quot;value&quot;: {
+      &quot;report&quot;: &quot;761cfa5404b49c76f3b60b699c67203c00f8a64b7fc23f20453f042fa780a616&quot;,
+      &quot;source&quot;: &quot;8207b85c64a0be6c0511859efe7fda0d26c718e4547b36338220d24e8a2d6f24&quot;
+    },
+    &quot;id&quot;: &quot;3201d19cbc66f5a21fc3893f1860e7c5&quot;
+  }
+}</pre></details><details><summary>Gold · raw line 18</summary><pre>{
+  &quot;purchase&quot;: {
+    &quot;block&quot;: &quot;B&quot;,
+    &quot;finish&quot;: &quot;Gold&quot;,
+    &quot;id&quot;: &quot;09&quot;,
+    &quot;item&quot;: &quot;Handle&quot;,
+    &quot;quantity&quot;: 28,
+    &quot;wing&quot;: &quot;East&quot;
+  },
+  &quot;approvals&quot;: [
+    {
+      &quot;attached&quot;: true,
+      &quot;content&quot;: &quot;Approval D1 designates order 09 for display from day 1.&quot;,
+      &quot;doc&quot;: &quot;D1&quot;,
+      &quot;effective&quot;: 1,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 1,
+      &quot;source&quot;: &quot;D1-09-D1-0900&quot;,
+      &quot;time&quot;: &quot;09:00&quot;,
+      &quot;use&quot;: &quot;Display&quot;
+    },
+    {
+      &quot;attached&quot;: false,
+      &quot;content&quot;: &quot;Attachment unavailable. Purpose is from the cover sheet only.&quot;,
+      &quot;doc&quot;: &quot;I2&quot;,
+      &quot;effective&quot;: 2,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 3,
+      &quot;source&quot;: &quot;I2-09-D3-0900&quot;,
+      &quot;time&quot;: &quot;09:00&quot;,
+      &quot;use&quot;: &quot;Installation&quot;
+    },
+    {
+      &quot;attached&quot;: true,
+      &quot;content&quot;: &quot;Approval I2 designates order 09 for installation from day 2.&quot;,
+      &quot;doc&quot;: &quot;I2&quot;,
+      &quot;effective&quot;: 2,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 4,
+      &quot;source&quot;: &quot;I2-09-D4-0900&quot;,
+      &quot;time&quot;: &quot;09:00&quot;,
+      &quot;use&quot;: &quot;Installation&quot;
+    }
+  ],
+  &quot;Meko&quot;: [
+    {
+      &quot;label&quot;: &quot;D2-PO09 under R2&quot;,
+      &quot;value&quot;: {
+        &quot;alternatives&quot;: [
+          &quot;Hold&quot;,
+          &quot;Verify&quot;
+        ],
+        &quot;evidence&quot;: [
+          &quot;PO-09&quot;,
+          &quot;R2&quot;,
+          &quot;D1-09-D1-0900&quot;
+        ],
+        &quot;id&quot;: &quot;D2-PO09&quot;,
+        &quot;known&quot;: 2,
+        &quot;next&quot;: &quot;Retain the original specification. Simulate a notice only.&quot;,
+        &quot;on&quot;: 2,
+        &quot;order&quot;: &quot;09&quot;,
+        &quot;prior&quot;: null,
+        &quot;reason&quot;: &quot;D1 designates a display sample. The installation rule does not apply.&quot;,
+        &quot;rejected&quot;: &quot;R2 covers installed handles only.&quot;,
+        &quot;responsible&quot;: &quot;Rules reviewer&quot;,
+        &quot;status&quot;: &quot;Keep&quot;
+      },
+      &quot;id&quot;: &quot;bd8e1e456e0d40b8d1ade92e0f8b162f&quot;
+    },
+    {
+      &quot;label&quot;: &quot;D3-PO09 under R2&quot;,
+      &quot;value&quot;: {
+        &quot;alternatives&quot;: [
+          &quot;Keep&quot;,
+          &quot;Hold&quot;
+        ],
+        &quot;evidence&quot;: [
+          &quot;PO-09&quot;,
+          &quot;R2&quot;,
+          &quot;I2-09-D3-0900&quot;
+        ],
+        &quot;id&quot;: &quot;D3-PO09&quot;,
+        &quot;known&quot;: 3,
+        &quot;next&quot;: &quot;Block release and request signed evidence.&quot;,
+        &quot;on&quot;: 2,
+        &quot;order&quot;: &quot;09&quot;,
+        &quot;prior&quot;: &quot;D2-PO09&quot;,
+        &quot;reason&quot;: &quot;The latest applicable approval has no verified attachment.&quot;,
+        &quot;rejected&quot;: &quot;An older approval cannot override the missing evidence.&quot;,
+        &quot;responsible&quot;: &quot;Rules reviewer&quot;,
+        &quot;status&quot;: &quot;Verify&quot;
+      },
+      &quot;id&quot;: &quot;174e27fd7d24620a1fb035fdeb1df533&quot;
+    },
+    {
+      &quot;label&quot;: &quot;D4-PO09 under R2&quot;,
+      &quot;value&quot;: {
+        &quot;alternatives&quot;: [
+          &quot;Keep&quot;,
+          &quot;Verify&quot;
+        ],
+        &quot;evidence&quot;: [
+          &quot;PO-09&quot;,
+          &quot;R2&quot;,
+          &quot;I2-09-D3-0900&quot;,
+          &quot;I2-09-D4-0900&quot;
+        ],
+        &quot;id&quot;: &quot;D4-PO09&quot;,
+        &quot;known&quot;: 4,
+        &quot;next&quot;: &quot;Block release and request a bronze substitute.&quot;,
+        &quot;on&quot;: 2,
+        &quot;order&quot;: &quot;09&quot;,
+        &quot;prior&quot;: &quot;D3-PO09&quot;,
+        &quot;reason&quot;: &quot;I2 requires installation. A gold handle conflicts with R2.&quot;,
+        &quot;rejected&quot;: &quot;A display exception cannot cover installation.&quot;,
+        &quot;responsible&quot;: &quot;Rules reviewer&quot;,
+        &quot;status&quot;: &quot;Hold&quot;
+      },
+      &quot;id&quot;: &quot;a9c721a27418479fd1087dc5219b097e&quot;
+    }
+  ],
+  &quot;PostgreSQL&quot;: [
+    {
+      &quot;cutoff&quot;: 2,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Keep&quot;,
+      &quot;recorded&quot;: &quot;Keep&quot;,
+      &quot;decision&quot;: &quot;D2-PO09&quot;,
+      &quot;message&quot;: &quot;bd8e1e456e0d40b8d1ade92e0f8b162f&quot;,
+      &quot;matches&quot;: true
+    },
+    {
+      &quot;cutoff&quot;: 3,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Verify&quot;,
+      &quot;recorded&quot;: &quot;Verify&quot;,
+      &quot;decision&quot;: &quot;D3-PO09&quot;,
+      &quot;message&quot;: &quot;174e27fd7d24620a1fb035fdeb1df533&quot;,
+      &quot;matches&quot;: true
+    },
+    {
+      &quot;cutoff&quot;: 4,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Hold&quot;,
+      &quot;recorded&quot;: &quot;Hold&quot;,
+      &quot;decision&quot;: &quot;D4-PO09&quot;,
+      &quot;message&quot;: &quot;a9c721a27418479fd1087dc5219b097e&quot;,
+      &quot;matches&quot;: true
+    }
+  ],
+  &quot;quality&quot;: {
+    &quot;label&quot;: &quot;Acknowledge checked evidence&quot;,
+    &quot;value&quot;: {
+      &quot;report&quot;: &quot;44e1c252d76784297c5ab54d47702d11089d05faa0eae1dbb25a22890d11d800&quot;,
+      &quot;source&quot;: &quot;4cb9307a47af8eb10756080f74dba356a0582c992518bafeca8ca40f76e6caa1&quot;
+    },
+    &quot;id&quot;: &quot;8672d6264a1ec2fac8dd36cd52a22217&quot;
+  }
+}</pre></details></section><section class="file" id="record-8"><div class="label">09 &nbsp; Same ID, opposite claims</div><details><summary>Silver · raw line 10</summary><pre>{
+  &quot;purchase&quot;: {
+    &quot;block&quot;: &quot;B&quot;,
+    &quot;finish&quot;: &quot;Silver&quot;,
+    &quot;id&quot;: &quot;09&quot;,
+    &quot;item&quot;: &quot;Handle&quot;,
+    &quot;quantity&quot;: 28,
+    &quot;wing&quot;: &quot;East&quot;
+  },
+  &quot;approvals&quot;: [
+    {
+      &quot;attached&quot;: true,
+      &quot;content&quot;: &quot;Approval D1 designates order 09 for display from day 1.&quot;,
+      &quot;doc&quot;: &quot;D1&quot;,
+      &quot;effective&quot;: 1,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 1,
+      &quot;source&quot;: &quot;D1-09-D1-0900&quot;,
+      &quot;time&quot;: &quot;09:00&quot;,
+      &quot;use&quot;: &quot;Display&quot;
+    },
+    {
+      &quot;attached&quot;: true,
+      &quot;content&quot;: &quot;Approval I2 designates order 09 for installation from day 2.&quot;,
+      &quot;doc&quot;: &quot;I2&quot;,
+      &quot;effective&quot;: 2,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 3,
+      &quot;source&quot;: &quot;I2-09-D3-0900&quot;,
+      &quot;time&quot;: &quot;09:00&quot;,
+      &quot;use&quot;: &quot;Installation&quot;
+    },
+    {
+      &quot;attached&quot;: true,
+      &quot;content&quot;: &quot;Approval I2 designates order 09 for display from day 2.&quot;,
+      &quot;doc&quot;: &quot;I2&quot;,
+      &quot;effective&quot;: 2,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 3,
+      &quot;source&quot;: &quot;I2-09-D3-1000&quot;,
+      &quot;time&quot;: &quot;10:00&quot;,
+      &quot;use&quot;: &quot;Display&quot;
+    }
+  ],
+  &quot;Meko&quot;: [
+    {
+      &quot;label&quot;: &quot;D2-PO09 under R2&quot;,
+      &quot;value&quot;: {
+        &quot;alternatives&quot;: [
+          &quot;Hold&quot;,
+          &quot;Verify&quot;
+        ],
+        &quot;evidence&quot;: [
+          &quot;PO-09&quot;,
+          &quot;R2&quot;,
+          &quot;D1-09-D1-0900&quot;
+        ],
+        &quot;id&quot;: &quot;D2-PO09&quot;,
+        &quot;known&quot;: 2,
+        &quot;next&quot;: &quot;Retain the original specification. Simulate a notice only.&quot;,
+        &quot;on&quot;: 2,
+        &quot;order&quot;: &quot;09&quot;,
+        &quot;prior&quot;: null,
+        &quot;reason&quot;: &quot;D1 designates a display sample. The installation rule does not apply.&quot;,
+        &quot;rejected&quot;: &quot;R2 covers installed handles only.&quot;,
+        &quot;responsible&quot;: &quot;Rules reviewer&quot;,
+        &quot;status&quot;: &quot;Keep&quot;
+      },
+      &quot;id&quot;: &quot;e755672b7d27726f3523776629319d44&quot;
+    },
+    {
+      &quot;label&quot;: &quot;D3-PO09 under R2&quot;,
+      &quot;value&quot;: {
+        &quot;alternatives&quot;: [
+          &quot;Keep&quot;,
+          &quot;Hold&quot;
+        ],
+        &quot;evidence&quot;: [
+          &quot;PO-09&quot;,
+          &quot;R2&quot;,
+          &quot;I2-09-D3-0900&quot;,
+          &quot;I2-09-D3-1000&quot;
+        ],
+        &quot;id&quot;: &quot;D3-PO09&quot;,
+        &quot;known&quot;: 3,
+        &quot;next&quot;: &quot;Block release and request signed evidence.&quot;,
+        &quot;on&quot;: 2,
+        &quot;order&quot;: &quot;09&quot;,
+        &quot;prior&quot;: &quot;D2-PO09&quot;,
+        &quot;reason&quot;: &quot;The latest effective approvals disagree about the purpose.&quot;,
+        &quot;rejected&quot;: &quot;Neither receipt order nor a matching ID can resolve contradictory instructions.&quot;,
+        &quot;responsible&quot;: &quot;Rules reviewer&quot;,
+        &quot;status&quot;: &quot;Verify&quot;
+      },
+      &quot;id&quot;: &quot;b974a60a38f9fa4237043f821cfcdb75&quot;
+    }
+  ],
+  &quot;PostgreSQL&quot;: [
+    {
+      &quot;cutoff&quot;: 2,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Keep&quot;,
+      &quot;recorded&quot;: &quot;Keep&quot;,
+      &quot;decision&quot;: &quot;D2-PO09&quot;,
+      &quot;message&quot;: &quot;e755672b7d27726f3523776629319d44&quot;,
+      &quot;matches&quot;: true
+    },
+    {
+      &quot;cutoff&quot;: 3,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Verify&quot;,
+      &quot;recorded&quot;: &quot;Verify&quot;,
+      &quot;decision&quot;: &quot;D3-PO09&quot;,
+      &quot;message&quot;: &quot;b974a60a38f9fa4237043f821cfcdb75&quot;,
+      &quot;matches&quot;: true
+    },
+    {
+      &quot;cutoff&quot;: 4,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Verify&quot;,
+      &quot;recorded&quot;: &quot;Verify&quot;,
+      &quot;decision&quot;: &quot;D3-PO09&quot;,
+      &quot;message&quot;: &quot;b974a60a38f9fa4237043f821cfcdb75&quot;,
+      &quot;matches&quot;: true
+    }
+  ],
+  &quot;quality&quot;: {
+    &quot;label&quot;: &quot;Acknowledge checked evidence&quot;,
+    &quot;value&quot;: {
+      &quot;report&quot;: &quot;13e581c920a8934c76ba58203f697c77aac6f89872506f607fcff0fb41f57212&quot;,
+      &quot;source&quot;: &quot;55c2f70f198bad3d4c8fd4534c738bd8af4ba9ebb6f292da2de8205603a36031&quot;
+    },
+    &quot;id&quot;: &quot;286434dfd62f93fd0fa4c62abf73764a&quot;
+  }
+}</pre></details><details><summary>Gold · raw line 19</summary><pre>{
+  &quot;purchase&quot;: {
+    &quot;block&quot;: &quot;B&quot;,
+    &quot;finish&quot;: &quot;Gold&quot;,
+    &quot;id&quot;: &quot;09&quot;,
+    &quot;item&quot;: &quot;Handle&quot;,
+    &quot;quantity&quot;: 28,
+    &quot;wing&quot;: &quot;East&quot;
+  },
+  &quot;approvals&quot;: [
+    {
+      &quot;attached&quot;: true,
+      &quot;content&quot;: &quot;Approval D1 designates order 09 for display from day 1.&quot;,
+      &quot;doc&quot;: &quot;D1&quot;,
+      &quot;effective&quot;: 1,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 1,
+      &quot;source&quot;: &quot;D1-09-D1-0900&quot;,
+      &quot;time&quot;: &quot;09:00&quot;,
+      &quot;use&quot;: &quot;Display&quot;
+    },
+    {
+      &quot;attached&quot;: true,
+      &quot;content&quot;: &quot;Approval I2 designates order 09 for installation from day 2.&quot;,
+      &quot;doc&quot;: &quot;I2&quot;,
+      &quot;effective&quot;: 2,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 3,
+      &quot;source&quot;: &quot;I2-09-D3-0900&quot;,
+      &quot;time&quot;: &quot;09:00&quot;,
+      &quot;use&quot;: &quot;Installation&quot;
+    },
+    {
+      &quot;attached&quot;: true,
+      &quot;content&quot;: &quot;Approval I2 designates order 09 for display from day 2.&quot;,
+      &quot;doc&quot;: &quot;I2&quot;,
+      &quot;effective&quot;: 2,
+      &quot;order&quot;: &quot;09&quot;,
+      &quot;received&quot;: 3,
+      &quot;source&quot;: &quot;I2-09-D3-1000&quot;,
+      &quot;time&quot;: &quot;10:00&quot;,
+      &quot;use&quot;: &quot;Display&quot;
+    }
+  ],
+  &quot;Meko&quot;: [
+    {
+      &quot;label&quot;: &quot;D2-PO09 under R2&quot;,
+      &quot;value&quot;: {
+        &quot;alternatives&quot;: [
+          &quot;Hold&quot;,
+          &quot;Verify&quot;
+        ],
+        &quot;evidence&quot;: [
+          &quot;PO-09&quot;,
+          &quot;R2&quot;,
+          &quot;D1-09-D1-0900&quot;
+        ],
+        &quot;id&quot;: &quot;D2-PO09&quot;,
+        &quot;known&quot;: 2,
+        &quot;next&quot;: &quot;Retain the original specification. Simulate a notice only.&quot;,
+        &quot;on&quot;: 2,
+        &quot;order&quot;: &quot;09&quot;,
+        &quot;prior&quot;: null,
+        &quot;reason&quot;: &quot;D1 designates a display sample. The installation rule does not apply.&quot;,
+        &quot;rejected&quot;: &quot;R2 covers installed handles only.&quot;,
+        &quot;responsible&quot;: &quot;Rules reviewer&quot;,
+        &quot;status&quot;: &quot;Keep&quot;
+      },
+      &quot;id&quot;: &quot;687a93bca8a98df0446bd8471316d536&quot;
+    },
+    {
+      &quot;label&quot;: &quot;D3-PO09 under R2&quot;,
+      &quot;value&quot;: {
+        &quot;alternatives&quot;: [
+          &quot;Keep&quot;,
+          &quot;Hold&quot;
+        ],
+        &quot;evidence&quot;: [
+          &quot;PO-09&quot;,
+          &quot;R2&quot;,
+          &quot;I2-09-D3-0900&quot;,
+          &quot;I2-09-D3-1000&quot;
+        ],
+        &quot;id&quot;: &quot;D3-PO09&quot;,
+        &quot;known&quot;: 3,
+        &quot;next&quot;: &quot;Block release and request signed evidence.&quot;,
+        &quot;on&quot;: 2,
+        &quot;order&quot;: &quot;09&quot;,
+        &quot;prior&quot;: &quot;D2-PO09&quot;,
+        &quot;reason&quot;: &quot;The latest effective approvals disagree about the purpose.&quot;,
+        &quot;rejected&quot;: &quot;Neither receipt order nor a matching ID can resolve contradictory instructions.&quot;,
+        &quot;responsible&quot;: &quot;Rules reviewer&quot;,
+        &quot;status&quot;: &quot;Verify&quot;
+      },
+      &quot;id&quot;: &quot;9e23162e50546d000ed7bb756d4d3ddd&quot;
+    }
+  ],
+  &quot;PostgreSQL&quot;: [
+    {
+      &quot;cutoff&quot;: 2,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Keep&quot;,
+      &quot;recorded&quot;: &quot;Keep&quot;,
+      &quot;decision&quot;: &quot;D2-PO09&quot;,
+      &quot;message&quot;: &quot;687a93bca8a98df0446bd8471316d536&quot;,
+      &quot;matches&quot;: true
+    },
+    {
+      &quot;cutoff&quot;: 3,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Verify&quot;,
+      &quot;recorded&quot;: &quot;Verify&quot;,
+      &quot;decision&quot;: &quot;D3-PO09&quot;,
+      &quot;message&quot;: &quot;9e23162e50546d000ed7bb756d4d3ddd&quot;,
+      &quot;matches&quot;: true
+    },
+    {
+      &quot;cutoff&quot;: 4,
+      &quot;po&quot;: &quot;09&quot;,
+      &quot;computed&quot;: &quot;Verify&quot;,
+      &quot;recorded&quot;: &quot;Verify&quot;,
+      &quot;decision&quot;: &quot;D3-PO09&quot;,
+      &quot;message&quot;: &quot;9e23162e50546d000ed7bb756d4d3ddd&quot;,
+      &quot;matches&quot;: true
+    }
+  ],
+  &quot;quality&quot;: {
+    &quot;label&quot;: &quot;Acknowledge checked evidence&quot;,
+    &quot;value&quot;: {
+      &quot;report&quot;: &quot;ea65ab3a3208dae11cde7e263256935c3d9224ac73bc50f0b957248cb47ea6ef&quot;,
+      &quot;source&quot;: &quot;98b4e9070d974b6905fd0c515ffda7155f0c24edabb4c3cf806ec540948b04f9&quot;
+    },
+    &quot;id&quot;: &quot;b42fcc3671d16cd67a58e2cc5de891d3&quot;
+  }
+}</pre></details></section></section><footer><a href="#top">Back to the order ↑</a><span>Local replay · No live service</span><a href="walk.html">Original silver walkthrough</a></footer></main></body></html>

@@ -1,0 +1,353 @@
+[
+  {
+    "case": 0,
+    "known": 2,
+    "expected": "Keep",
+    "actual": "Keep",
+    "counts": [
+      15,
+      2,
+      0
+    ],
+    "permutations": 10,
+    "passed": true
+  },
+  {
+    "case": 0,
+    "known": 3,
+    "expected": "Hold",
+    "actual": "Hold",
+    "counts": [
+      14,
+      3,
+      0
+    ],
+    "permutations": 10,
+    "passed": true
+  },
+  {
+    "case": 0,
+    "known": 4,
+    "expected": "Hold",
+    "actual": "Hold",
+    "counts": [
+      14,
+      3,
+      0
+    ],
+    "permutations": 10,
+    "passed": true
+  },
+  {
+    "case": 1,
+    "known": 2,
+    "expected": "Keep",
+    "actual": "Keep",
+    "counts": [
+      15,
+      2,
+      0
+    ],
+    "permutations": 10,
+    "passed": true
+  },
+  {
+    "case": 1,
+    "known": 3,
+    "expected": "Verify",
+    "actual": "Verify",
+    "counts": [
+      14,
+      2,
+      1
+    ],
+    "permutations": 10,
+    "passed": true
+  },
+  {
+    "case": 1,
+    "known": 4,
+    "expected": "Verify",
+    "actual": "Verify",
+    "counts": [
+      14,
+      2,
+      1
+    ],
+    "permutations": 10,
+    "passed": true
+  },
+  {
+    "case": 2,
+    "known": 2,
+    "expected": "Keep",
+    "actual": "Keep",
+    "counts": [
+      15,
+      2,
+      0
+    ],
+    "permutations": 10,
+    "passed": true
+  },
+  {
+    "case": 2,
+    "known": 3,
+    "expected": "Verify",
+    "actual": "Verify",
+    "counts": [
+      14,
+      2,
+      1
+    ],
+    "permutations": 10,
+    "passed": true
+  },
+  {
+    "case": 2,
+    "known": 4,
+    "expected": "Verify",
+    "actual": "Verify",
+    "counts": [
+      14,
+      2,
+      1
+    ],
+    "permutations": 10,
+    "passed": true
+  },
+  {
+    "case": 3,
+    "known": 2,
+    "expected": "Keep",
+    "actual": "Keep",
+    "counts": [
+      15,
+      2,
+      0
+    ],
+    "permutations": 10,
+    "passed": true
+  },
+  {
+    "case": 3,
+    "known": 3,
+    "expected": "Keep",
+    "actual": "Keep",
+    "counts": [
+      15,
+      2,
+      0
+    ],
+    "permutations": 10,
+    "passed": true
+  },
+  {
+    "case": 3,
+    "known": 4,
+    "expected": "Keep",
+    "actual": "Keep",
+    "counts": [
+      15,
+      2,
+      0
+    ],
+    "permutations": 10,
+    "passed": true
+  },
+  {
+    "case": 4,
+    "known": 2,
+    "expected": "Keep",
+    "actual": "Keep",
+    "counts": [
+      15,
+      2,
+      0
+    ],
+    "permutations": 10,
+    "passed": true
+  },
+  {
+    "case": 4,
+    "known": 3,
+    "expected": "Hold",
+    "actual": "Hold",
+    "counts": [
+      14,
+      3,
+      0
+    ],
+    "permutations": 10,
+    "passed": true
+  },
+  {
+    "case": 4,
+    "known": 4,
+    "expected": "Hold",
+    "actual": "Hold",
+    "counts": [
+      14,
+      3,
+      0
+    ],
+    "permutations": 10,
+    "passed": true
+  },
+  {
+    "case": 5,
+    "known": 2,
+    "expected": "Keep",
+    "actual": "Keep",
+    "counts": [
+      15,
+      2,
+      0
+    ],
+    "permutations": 10,
+    "passed": true
+  },
+  {
+    "case": 5,
+    "known": 3,
+    "expected": "Hold",
+    "actual": "Hold",
+    "counts": [
+      14,
+      3,
+      0
+    ],
+    "permutations": 10,
+    "passed": true
+  },
+  {
+    "case": 5,
+    "known": 4,
+    "expected": "Hold",
+    "actual": "Hold",
+    "counts": [
+      14,
+      3,
+      0
+    ],
+    "permutations": 10,
+    "passed": true
+  },
+  {
+    "case": 6,
+    "known": 2,
+    "expected": "Keep",
+    "actual": "Keep",
+    "counts": [
+      15,
+      2,
+      0
+    ],
+    "permutations": 10,
+    "passed": true
+  },
+  {
+    "case": 6,
+    "known": 3,
+    "expected": "Keep",
+    "actual": "Keep",
+    "counts": [
+      15,
+      2,
+      0
+    ],
+    "permutations": 10,
+    "passed": true
+  },
+  {
+    "case": 6,
+    "known": 4,
+    "expected": "Keep",
+    "actual": "Keep",
+    "counts": [
+      15,
+      2,
+      0
+    ],
+    "permutations": 10,
+    "passed": true
+  },
+  {
+    "case": 7,
+    "known": 2,
+    "expected": "Keep",
+    "actual": "Keep",
+    "counts": [
+      15,
+      2,
+      0
+    ],
+    "permutations": 10,
+    "passed": true
+  },
+  {
+    "case": 7,
+    "known": 3,
+    "expected": "Verify",
+    "actual": "Verify",
+    "counts": [
+      14,
+      2,
+      1
+    ],
+    "permutations": 10,
+    "passed": true
+  },
+  {
+    "case": 7,
+    "known": 4,
+    "expected": "Hold",
+    "actual": "Hold",
+    "counts": [
+      14,
+      3,
+      0
+    ],
+    "permutations": 10,
+    "passed": true
+  },
+  {
+    "case": 8,
+    "known": 2,
+    "expected": "Keep",
+    "actual": "Keep",
+    "counts": [
+      15,
+      2,
+      0
+    ],
+    "permutations": 10,
+    "passed": true
+  },
+  {
+    "case": 8,
+    "known": 3,
+    "expected": "Verify",
+    "actual": "Verify",
+    "counts": [
+      14,
+      2,
+      1
+    ],
+    "permutations": 10,
+    "passed": true
+  },
+  {
+    "case": 8,
+    "known": 4,
+    "expected": "Verify",
+    "actual": "Verify",
+    "counts": [
+      14,
+      2,
+      1
+    ],
+    "permutations": 10,
+    "passed": true
+  }
+]

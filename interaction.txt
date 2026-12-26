@@ -1,0 +1,11 @@
+PASS controlled English Chrome lookup, three rotating view orders. Four fixed references in each view per repetition. One click after selecting a view. No human participants or search-time estimates.
+PASS compare 12/12 direct references opened. Median scripted click + ID read 51 ms. Farthest reference 0 inner scroll windows after the first.
+PASS history 12/12 direct references opened. Median scripted click + ID read 44.5 ms. Farthest reference 2 inner scroll windows after the first.
+PASS chat 12/12 direct references opened. Median scripted click + ID read 48 ms. Farthest reference 5 inner scroll windows after the first.
+PASS all 27 Meko case cutoffs agree with the active decision and count. 0 real dispatches.
+PASS 45/45 recorded stage digests verified from payload bytes. A changed mock ledger failed verification.
+PASS five recorded handoff stages and six scripted answers.
+Mobile width 390 px on 390 px viewport
+PASS loopback allowlist rejects source fetch and sessionless POST
+PASS four new counterfactuals from Python workers. The Meko viewer stays disabled for simulated data.
+PASS no JavaScript exceptions

@@ -1,0 +1,10 @@
+{
+  "scope": "One synthetic approval history with a missing attachment is the backbone of the story. The signed-on-receipt comparison and separate queue experiment use the standard case. The viewer interacts with stored inputs. Meko and PostgreSQL were measured earlier, and the buyer exercise makes no tool calls.",
+  "sha256": {
+    "tool-record.json": "40159cf6f32cf65126540f34986015c4dfee6609447ef981903dd0afa49a0d53",
+    "postgres.ndjson": "f412ecb732914383f46a25894b3c8c55f59ce9390e5909d92a4222dc444d8608",
+    "trace-audit.md": "37ed68ae1610a00c5dabd97af4c297ea273cf6c9bdfda7e9a004ad18b2a3e2f5",
+    "postgres-check.txt": "33319108b0fd606bd2e82c8f04fe02609d2199607c3d68be0592d562a56679b8",
+    "walk-source.js": "f10c4168d9d6613ef34b1da019689daadef9cf8af15dc25b45177f88e2e4d6be"
+  }
+}

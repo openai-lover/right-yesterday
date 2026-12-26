@@ -1,0 +1,5 @@
+PASS 1440 px. Files A/B/C. Separate role keys, review loaded after lock only, escaped note, all eight untimed outcomes, two matching archive records, retry and no changes to original answers.
+PASS 768 px. Files A/B/C. Separate role keys, review loaded after lock only, escaped note, all eight untimed outcomes, two matching archive records, retry and no changes to original answers.
+PASS 390 px. Files A/B/C. Separate role keys, review loaded after lock only, escaped note, all eight untimed outcomes, two matching archive records, retry and no changes to original answers.
+PASS 320 px. Files A/B/C. Separate role keys, review loaded after lock only, escaped note, all eight untimed outcomes, two matching archive records, retry and no changes to original answers.
+PASS forced timeout at 121 s, displayed cap 120.000 s, locked text, reload marked as practice. One temporary Chrome tab, no external page requests or page errors. Automated practice only. No reports downloaded.

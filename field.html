@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel=icon href="data:,"><link rel=stylesheet href="field.css"><title>Right Yesterday</title></head>
+<body class="blue"><main>
+<header><div class=identity><svg viewBox="0 0 34 34" aria-hidden=true><rect width="34" height="34" rx="8" fill="var(--base)"/><path d="M7 9h9l10 16M7 17h9l10-8M7 25h9l10-8" fill="none" stroke="var(--glow)" stroke-width="2.2"/></svg><b>Right Yesterday</b><small>Meko Local + PostgreSQL 16</small></div>
+<nav><a href=index.html>Decision history</a><a href=recall.html>Shared knowledge</a><a href=trail.html>Correct a memory</a><a href=judge.html>Two-minute review</a><a href=README.md>Reproduce</a></nav></header>
+
+<div class="spread heading"><div><h1>What changed after the order?</h1><p>The purchase stays on day 2. Move only the date through which evidence was known.</p></div><label>Scenario <select id=sample></select></label></div>
+<div class=tools><div class=seg><button id=day2>Day 2</button><button id=day3>Day 3</button><button id=day4>Day 4</button></div><div class=seg><button id=standard>Standard</button><button id=miss>Missing attachment</button><button id=recover>Recover signed copy</button></div><div class=seg><button id=desk>Decision</button><button id=restart>Restart test</button></div></div>
+<div id=view>
+<section class=big><div class=spread><div><small id=line></small><h2 id=title></h2></div><div id=counts class=rail></div></div>
+<div id=path class=three></div><div id=orders></div><p id=narration></p></section>
+<section class=two><div id=source class=pane></div><div class=pane id=trace></div></section>
+</div>
+<footer><span>459 dated checks · 9 scenarios · 0 external notices · Companion database, no hosted AMP</span><nav><a href=trace-audit.md>Audit report</a><a href=proof.html>Two readers</a><a href=postgres-check.txt>Checks</a><a href=postgres.ndjson>Raw evidence</a></nav></footer>
+</main><script src=postgres-data.js></script><script src=evidence.js></script><script src=field.js></script></body></html>

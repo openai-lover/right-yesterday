@@ -1,0 +1,115 @@
+{
+  "mode": "offline fixture \u2022 no Meko instance",
+  "sessions": {
+    "synthetic-right-yesterday-intake": "conversation-1",
+    "synthetic-right-yesterday-assess": "conversation-2",
+    "synthetic-right-yesterday-review": "conversation-3"
+  },
+  "lost_acknowledgments": 1,
+  "repeated_turns": 6,
+  "unique_turns": 20,
+  "decisions": 18,
+  "mock_actions": 14,
+  "turns": [
+    {
+      "role": "right-yesterday-intake",
+      "label": "Save synthetic intake",
+      "conversation": "conversation-1"
+    },
+    {
+      "role": "right-yesterday-assess",
+      "label": "D2-PO01 using aa5e15d936dece5b57f2f71497dfb45fe1723c2aa9796e781cb485650c86fe9f",
+      "conversation": "conversation-2"
+    },
+    {
+      "role": "right-yesterday-assess",
+      "label": "D2-PO02 using aa5e15d936dece5b57f2f71497dfb45fe1723c2aa9796e781cb485650c86fe9f",
+      "conversation": "conversation-2"
+    },
+    {
+      "role": "right-yesterday-assess",
+      "label": "D2-PO03 using aa5e15d936dece5b57f2f71497dfb45fe1723c2aa9796e781cb485650c86fe9f",
+      "conversation": "conversation-2"
+    },
+    {
+      "role": "right-yesterday-assess",
+      "label": "D2-PO04 using aa5e15d936dece5b57f2f71497dfb45fe1723c2aa9796e781cb485650c86fe9f",
+      "conversation": "conversation-2"
+    },
+    {
+      "role": "right-yesterday-assess",
+      "label": "D2-PO05 using aa5e15d936dece5b57f2f71497dfb45fe1723c2aa9796e781cb485650c86fe9f",
+      "conversation": "conversation-2"
+    },
+    {
+      "role": "right-yesterday-assess",
+      "label": "D2-PO06 using aa5e15d936dece5b57f2f71497dfb45fe1723c2aa9796e781cb485650c86fe9f",
+      "conversation": "conversation-2"
+    },
+    {
+      "role": "right-yesterday-assess",
+      "label": "D2-PO07 using aa5e15d936dece5b57f2f71497dfb45fe1723c2aa9796e781cb485650c86fe9f",
+      "conversation": "conversation-2"
+    },
+    {
+      "role": "right-yesterday-assess",
+      "label": "D2-PO08 using aa5e15d936dece5b57f2f71497dfb45fe1723c2aa9796e781cb485650c86fe9f",
+      "conversation": "conversation-2"
+    },
+    {
+      "role": "right-yesterday-assess",
+      "label": "D2-PO09 using aa5e15d936dece5b57f2f71497dfb45fe1723c2aa9796e781cb485650c86fe9f",
+      "conversation": "conversation-2"
+    },
+    {
+      "role": "right-yesterday-assess",
+      "label": "D2-PO10 using aa5e15d936dece5b57f2f71497dfb45fe1723c2aa9796e781cb485650c86fe9f",
+      "conversation": "conversation-2"
+    },
+    {
+      "role": "right-yesterday-assess",
+      "label": "D2-PO11 using aa5e15d936dece5b57f2f71497dfb45fe1723c2aa9796e781cb485650c86fe9f",
+      "conversation": "conversation-2"
+    },
+    {
+      "role": "right-yesterday-assess",
+      "label": "D2-PO12 using aa5e15d936dece5b57f2f71497dfb45fe1723c2aa9796e781cb485650c86fe9f",
+      "conversation": "conversation-2"
+    },
+    {
+      "role": "right-yesterday-assess",
+      "label": "D2-PO13 using aa5e15d936dece5b57f2f71497dfb45fe1723c2aa9796e781cb485650c86fe9f",
+      "conversation": "conversation-2"
+    },
+    {
+      "role": "right-yesterday-assess",
+      "label": "D2-PO14 using aa5e15d936dece5b57f2f71497dfb45fe1723c2aa9796e781cb485650c86fe9f",
+      "conversation": "conversation-2"
+    },
+    {
+      "role": "right-yesterday-assess",
+      "label": "D2-PO15 using aa5e15d936dece5b57f2f71497dfb45fe1723c2aa9796e781cb485650c86fe9f",
+      "conversation": "conversation-2"
+    },
+    {
+      "role": "right-yesterday-assess",
+      "label": "D2-PO16 using aa5e15d936dece5b57f2f71497dfb45fe1723c2aa9796e781cb485650c86fe9f",
+      "conversation": "conversation-2"
+    },
+    {
+      "role": "right-yesterday-assess",
+      "label": "D2-PO17 using aa5e15d936dece5b57f2f71497dfb45fe1723c2aa9796e781cb485650c86fe9f",
+      "conversation": "conversation-2"
+    },
+    {
+      "role": "right-yesterday-assess",
+      "label": "D3-PO09 using aa5e15d936dece5b57f2f71497dfb45fe1723c2aa9796e781cb485650c86fe9f",
+      "conversation": "conversation-2"
+    },
+    {
+      "role": "right-yesterday-review",
+      "label": "Review 8328a79003d7d8ff26a4716d110361c8a3eb97af0f5fe3acedff348a51fb8715",
+      "conversation": "conversation-3"
+    }
+  ]
+}

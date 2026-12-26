@@ -1,0 +1,7 @@
+PASS Meko memory, original artifact, dated SQL comparisons, recorded handoff and separate queue.
+PASS 19 steps, 3192 frames and 120 browser states.
+PASS 19 consecutive cue intervals. FFmpeg decoded one sample at 72% of each interval for visual inspection.
+Frames from zero: 86, 240, 408, 576, 727, 888, 1056, 1207, 1368, 1536, 1722, 1879, 2040, 2191, 2370, 2544, 2712, 2898, 3124
+SHA-256 d98ab98350a0b58aa24c762988f0f09c35d237007b780b9142bdf8d49a64cc46
+The recorded walkthrough still uses the silver order and the pre-correction session. The separate finish panel is in policy-review.html only. Order 09 decisions, source retrieval, the queue baseline and artifact acknowledgment match the original records. No human outcome is implied.
+One sample per cue was visually reviewed. Screen samples are separate from the full source and checksum checks. Frame checks cannot establish service provenance.

@@ -1,0 +1,520 @@
+{
+  "decisions": [
+    {
+      "alternatives": [
+        "Hold",
+        "Verify"
+      ],
+      "evidence": [
+        "PO-01",
+        "R2"
+      ],
+      "id": "D2-PO01",
+      "known": 2,
+      "next": "Retain the original specification. Simulate a notice only.",
+      "on": 2,
+      "order": "01",
+      "prior": null,
+      "reason": "The building is A. R2 targets B.",
+      "rejected": "A hold would extend R2 beyond its scope.",
+      "responsible": "Rules reviewer",
+      "status": "Keep"
+    },
+    {
+      "alternatives": [
+        "Hold",
+        "Verify"
+      ],
+      "evidence": [
+        "PO-02",
+        "R2"
+      ],
+      "id": "D2-PO02",
+      "known": 2,
+      "next": "Retain the original specification. Simulate a notice only.",
+      "on": 2,
+      "order": "02",
+      "prior": null,
+      "reason": "The wing is North. R2 targets East.",
+      "rejected": "A hold would extend R2 beyond its scope.",
+      "responsible": "Rules reviewer",
+      "status": "Keep"
+    },
+    {
+      "alternatives": [
+        "Hold",
+        "Verify"
+      ],
+      "evidence": [
+        "PO-03",
+        "R2"
+      ],
+      "id": "D2-PO03",
+      "known": 2,
+      "next": "Retain the original specification. Simulate a notice only.",
+      "on": 2,
+      "order": "03",
+      "prior": null,
+      "reason": "The finish is Bronze. R2 targets Silver.",
+      "rejected": "A hold would extend R2 beyond its scope.",
+      "responsible": "Rules reviewer",
+      "status": "Keep"
+    },
+    {
+      "alternatives": [
+        "Hold",
+        "Verify"
+      ],
+      "evidence": [
+        "PO-04",
+        "R2"
+      ],
+      "id": "D2-PO04",
+      "known": 2,
+      "next": "Retain the original specification. Simulate a notice only.",
+      "on": 2,
+      "order": "04",
+      "prior": null,
+      "reason": "The building is C. R2 targets B.",
+      "rejected": "A hold would extend R2 beyond its scope.",
+      "responsible": "Rules reviewer",
+      "status": "Keep"
+    },
+    {
+      "alternatives": [
+        "Hold",
+        "Verify"
+      ],
+      "evidence": [
+        "PO-05",
+        "R2"
+      ],
+      "id": "D2-PO05",
+      "known": 2,
+      "next": "Retain the original specification. Simulate a notice only.",
+      "on": 2,
+      "order": "05",
+      "prior": null,
+      "reason": "The component is Plate. R2 targets Handle.",
+      "rejected": "A hold would extend R2 beyond its scope.",
+      "responsible": "Rules reviewer",
+      "status": "Keep"
+    },
+    {
+      "alternatives": [
+        "Hold",
+        "Verify"
+      ],
+      "evidence": [
+        "PO-06",
+        "R2"
+      ],
+      "id": "D2-PO06",
+      "known": 2,
+      "next": "Retain the original specification. Simulate a notice only.",
+      "on": 2,
+      "order": "06",
+      "prior": null,
+      "reason": "The building is A. R2 targets B.",
+      "rejected": "A hold would extend R2 beyond its scope.",
+      "responsible": "Rules reviewer",
+      "status": "Keep"
+    },
+    {
+      "alternatives": [
+        "Keep",
+        "Verify"
+      ],
+      "evidence": [
+        "PO-07",
+        "R2",
+        "A7-07-D1-0900"
+      ],
+      "id": "D2-PO07",
+      "known": 2,
+      "next": "Block release and request a bronze substitute.",
+      "on": 2,
+      "order": "07",
+      "prior": null,
+      "reason": "A7 requires installation. A silver handle conflicts with R2.",
+      "rejected": "A display exception cannot cover installation.",
+      "responsible": "Rules reviewer",
+      "status": "Hold"
+    },
+    {
+      "alternatives": [
+        "Hold",
+        "Verify"
+      ],
+      "evidence": [
+        "PO-08",
+        "R2"
+      ],
+      "id": "D2-PO08",
+      "known": 2,
+      "next": "Retain the original specification. Simulate a notice only.",
+      "on": 2,
+      "order": "08",
+      "prior": null,
+      "reason": "The component is Lock. R2 targets Handle.",
+      "rejected": "A hold would extend R2 beyond its scope.",
+      "responsible": "Rules reviewer",
+      "status": "Keep"
+    },
+    {
+      "alternatives": [
+        "Hold",
+        "Verify"
+      ],
+      "evidence": [
+        "PO-09",
+        "R2",
+        "D1-09-D1-0900"
+      ],
+      "id": "D2-PO09",
+      "known": 2,
+      "next": "Retain the original specification. Simulate a notice only.",
+      "on": 2,
+      "order": "09",
+      "prior": null,
+      "reason": "D1 designates a display sample. The installation rule does not apply.",
+      "rejected": "R2 covers installed handles only.",
+      "responsible": "Rules reviewer",
+      "status": "Keep"
+    },
+    {
+      "alternatives": [
+        "Hold",
+        "Verify"
+      ],
+      "evidence": [
+        "PO-10",
+        "R2"
+      ],
+      "id": "D2-PO10",
+      "known": 2,
+      "next": "Retain the original specification. Simulate a notice only.",
+      "on": 2,
+      "order": "10",
+      "prior": null,
+      "reason": "The wing is West. R2 targets East.",
+      "rejected": "A hold would extend R2 beyond its scope.",
+      "responsible": "Rules reviewer",
+      "status": "Keep"
+    },
+    {
+      "alternatives": [
+        "Hold",
+        "Verify"
+      ],
+      "evidence": [
+        "PO-11",
+        "R2"
+      ],
+      "id": "D2-PO11",
+      "known": 2,
+      "next": "Retain the original specification. Simulate a notice only.",
+      "on": 2,
+      "order": "11",
+      "prior": null,
+      "reason": "The building is A. R2 targets B.",
+      "rejected": "A hold would extend R2 beyond its scope.",
+      "responsible": "Rules reviewer",
+      "status": "Keep"
+    },
+    {
+      "alternatives": [
+        "Keep",
+        "Verify"
+      ],
+      "evidence": [
+        "PO-12",
+        "R2",
+        "A12-12-D1-0900"
+      ],
+      "id": "D2-PO12",
+      "known": 2,
+      "next": "Block release and request a bronze substitute.",
+      "on": 2,
+      "order": "12",
+      "prior": null,
+      "reason": "A12 requires installation. A silver handle conflicts with R2.",
+      "rejected": "A display exception cannot cover installation.",
+      "responsible": "Rules reviewer",
+      "status": "Hold"
+    },
+    {
+      "alternatives": [
+        "Hold",
+        "Verify"
+      ],
+      "evidence": [
+        "PO-13",
+        "R2"
+      ],
+      "id": "D2-PO13",
+      "known": 2,
+      "next": "Retain the original specification. Simulate a notice only.",
+      "on": 2,
+      "order": "13",
+      "prior": null,
+      "reason": "The finish is Bronze. R2 targets Silver.",
+      "rejected": "A hold would extend R2 beyond its scope.",
+      "responsible": "Rules reviewer",
+      "status": "Keep"
+    },
+    {
+      "alternatives": [
+        "Hold",
+        "Verify"
+      ],
+      "evidence": [
+        "PO-14",
+        "R2"
+      ],
+      "id": "D2-PO14",
+      "known": 2,
+      "next": "Retain the original specification. Simulate a notice only.",
+      "on": 2,
+      "order": "14",
+      "prior": null,
+      "reason": "The building is A. R2 targets B.",
+      "rejected": "A hold would extend R2 beyond its scope.",
+      "responsible": "Rules reviewer",
+      "status": "Keep"
+    },
+    {
+      "alternatives": [
+        "Hold",
+        "Verify"
+      ],
+      "evidence": [
+        "PO-15",
+        "R2"
+      ],
+      "id": "D2-PO15",
+      "known": 2,
+      "next": "Retain the original specification. Simulate a notice only.",
+      "on": 2,
+      "order": "15",
+      "prior": null,
+      "reason": "The building is C. R2 targets B.",
+      "rejected": "A hold would extend R2 beyond its scope.",
+      "responsible": "Rules reviewer",
+      "status": "Keep"
+    },
+    {
+      "alternatives": [
+        "Hold",
+        "Verify"
+      ],
+      "evidence": [
+        "PO-16",
+        "R2"
+      ],
+      "id": "D2-PO16",
+      "known": 2,
+      "next": "Retain the original specification. Simulate a notice only.",
+      "on": 2,
+      "order": "16",
+      "prior": null,
+      "reason": "The building is C. R2 targets B.",
+      "rejected": "A hold would extend R2 beyond its scope.",
+      "responsible": "Rules reviewer",
+      "status": "Keep"
+    },
+    {
+      "alternatives": [
+        "Hold",
+        "Verify"
+      ],
+      "evidence": [
+        "PO-17",
+        "R2"
+      ],
+      "id": "D2-PO17",
+      "known": 2,
+      "next": "Retain the original specification. Simulate a notice only.",
+      "on": 2,
+      "order": "17",
+      "prior": null,
+      "reason": "The wing is South. R2 targets East.",
+      "rejected": "A hold would extend R2 beyond its scope.",
+      "responsible": "Rules reviewer",
+      "status": "Keep"
+    },
+    {
+      "alternatives": [
+        "Keep",
+        "Verify"
+      ],
+      "evidence": [
+        "PO-09",
+        "R2",
+        "I2-09-D3-0900"
+      ],
+      "id": "D3-PO09",
+      "known": 3,
+      "next": "Block release and request a bronze substitute.",
+      "on": 2,
+      "order": "09",
+      "prior": "D2-PO09",
+      "reason": "I2 requires installation. A silver handle conflicts with R2.",
+      "rejected": "A display exception cannot cover installation.",
+      "responsible": "Rules reviewer",
+      "status": "Hold"
+    }
+  ],
+  "notices": [
+    {
+      "action": "simulated only",
+      "id": "D2-PO01"
+    },
+    {
+      "action": "simulated only",
+      "id": "D2-PO02"
+    },
+    {
+      "action": "simulated only",
+      "id": "D2-PO03"
+    },
+    {
+      "action": "simulated only",
+      "id": "D2-PO04"
+    },
+    {
+      "action": "simulated only",
+      "id": "D2-PO05"
+    },
+    {
+      "action": "simulated only",
+      "id": "D2-PO06"
+    },
+    {
+      "action": "simulated only",
+      "id": "D2-PO08"
+    },
+    {
+      "action": "simulated only",
+      "id": "D2-PO10"
+    },
+    {
+      "action": "simulated only",
+      "id": "D2-PO11"
+    },
+    {
+      "action": "simulated only",
+      "id": "D2-PO13"
+    },
+    {
+      "action": "simulated only",
+      "id": "D2-PO14"
+    },
+    {
+      "action": "simulated only",
+      "id": "D2-PO15"
+    },
+    {
+      "action": "simulated only",
+      "id": "D2-PO16"
+    },
+    {
+      "action": "simulated only",
+      "id": "D2-PO17"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "D2-PO01",
+      "outcome": "mock logged"
+    },
+    {
+      "id": "D2-PO02",
+      "outcome": "mock logged"
+    },
+    {
+      "id": "D2-PO03",
+      "outcome": "mock logged"
+    },
+    {
+      "id": "D2-PO04",
+      "outcome": "mock logged"
+    },
+    {
+      "id": "D2-PO05",
+      "outcome": "mock logged"
+    },
+    {
+      "id": "D2-PO06",
+      "outcome": "mock logged"
+    },
+    {
+      "id": "D2-PO07",
+      "outcome": "blocked"
+    },
+    {
+      "id": "D2-PO08",
+      "outcome": "mock logged"
+    },
+    {
+      "id": "D2-PO09",
+      "outcome": "superseded"
+    },
+    {
+      "id": "D2-PO10",
+      "outcome": "mock logged"
+    },
+    {
+      "id": "D2-PO11",
+      "outcome": "mock logged"
+    },
+    {
+      "id": "D2-PO12",
+      "outcome": "blocked"
+    },
+    {
+      "id": "D2-PO13",
+      "outcome": "mock logged"
+    },
+    {
+      "id": "D2-PO14",
+      "outcome": "mock logged"
+    },
+    {
+      "id": "D2-PO15",
+      "outcome": "mock logged"
+    },
+    {
+      "id": "D2-PO16",
+      "outcome": "mock logged"
+    },
+    {
+      "id": "D2-PO17",
+      "outcome": "mock logged"
+    },
+    {
+      "id": "D3-PO09",
+      "outcome": "blocked"
+    }
+  ],
+  "operations": [
+    [
+      1,
+      "intake",
+      "read-back complete",
+      63.0
+    ],
+    [
+      2,
+      "review",
+      "read-back complete",
+      843.0
+    ],
+    [
+      3,
+      "review",
+      "read-back complete",
+      15.0
+    ]
+  ]
+}

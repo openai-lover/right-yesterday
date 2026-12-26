@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel=icon href="data:,"><link rel=stylesheet href="field.css"><title>Right Yesterday</title><link rel="stylesheet" href="judge.css"></head>
+<body class="blue"><main>
+<header><div class=identity><svg viewBox="0 0 34 34" aria-hidden=true><rect width="34" height="34" rx="8" fill="var(--base)"/><path d="M7 9h9l10 16M7 17h9l10-8M7 25h9l10-8" fill="none" stroke="var(--glow)" stroke-width="2.2"/></svg><b>Right Yesterday</b><small>Local reading trial</small></div>
+<nav><a href="field.html">Back to review</a></nav></header>
+
+<div id=begin>
+<section class=big><small>Three short rounds · No sign-in</small>
+<h1>Can you explain the buyer’s decision?</h1><p>Read the linked sources. Answer six questions in two minutes. Each round uses the same kind of order with a new project code and dates. You will try a timeline, a transcript and a decision trace in a different order.</p></section>
+<section class=two><div class=pane><small>01   /   Before you start</small><h2>Choose the assigned route</h2><p>If you are testing on your own, choose any route. In a group of three, each reader should use a different one. No name, email or other personal details are collected.</p>
+<div class=buttonbar><label>Route <select id=route><option value=0>A</option><option value=1>B</option><option value=2>C</option></select></label><button class=primary id=start>Begin round 1</button><button id=restore hidden>Restore this tab</button></div></div>
+<div class=pane><small>02   /   What counts</small><h2>Correct, supported and in time</h2><p>Open the five source records relevant to the target order. The report separately tracks accuracy, first source opens, actions, elapsed time and unanswered questions. Late answers are locked. Questions use synthetic orders. The timer starts when you press Begin.</p><p class=caption>Results stay in this tab. Optional JSON export includes choices, source opens and timing. No external requests.</p></div></section>
+</div>
+<div id=run hidden>
+<div class="spread heading"><div><small id=routeLabel></small><h1 id=trialTitle></h1></div><div id=watch role=timer aria-label="Time remaining"></div></div>
+<div id=caseMeta class=cell></div>
+<section class=two><div class=pane id=archive><div class=spread><h3 id=method></h3><small id=count></small></div>
+<div id=records></div>
+<div id=original aria-live=polite></div>
+</div>
+<div class=pane><div class=spread><h3>Explain the decision</h3><small id=filled></small></div><form id=tasks></form>
+<div class=spread><span class=caption>Unanswered items count as misses.</span><button id=done class=primary>Finish round</button></div></div></section>
+</div>
+<div id=outcome hidden><section class=big><small id=stopTitle></small><h1 id=roundTitle></h1><p id=detail></p></section><section class=pane id=summary></section><div class=buttonbar><button class=primary id=next>Begin next round</button><button id=save>Save local JSON</button><button id=fresh>Start over</button></div></div>
+<footer><span>Practice comparison · Decision records use renamed examples from the recovered-attachment scenario</span><span>Local only · No external dispatch</span></footer>
+</main><script src=postgres-data.js></script><script src=evidence.js></script><script src=judge.js></script></body></html>

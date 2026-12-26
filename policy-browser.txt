@@ -1,0 +1,5 @@
+PASS 1440 px. All 21 raw source panels open and close. All nine table links reach the right records. Every displayed PO-09 SQL row links to its measured decision ID and status.
+PASS 768 px. All 21 raw source panels open and close. All nine table links reach the right records. Every displayed PO-09 SQL row links to its measured decision ID and status.
+PASS 390 px. All 21 raw source panels open and close. All nine table links reach the right records. Every displayed PO-09 SQL row links to its measured decision ID and status.
+PASS 320 px. All 21 raw source panels open and close. All nine table links reach the right records. Every displayed PO-09 SQL row links to its measured decision ID and status.
+PASS linked Korean review, unchanged score and English planned copy at all four widths. No page errors or page requests outside the local folder were observed. One ephemeral Chrome tab. These are scripted checks only.
